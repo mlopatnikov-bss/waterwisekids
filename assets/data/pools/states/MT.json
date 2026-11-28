@@ -103,8 +103,8 @@
     {
      "applies_to": "venue",
      "kind": "age",
-     "text": "Children 14 and younger must have an adult present to swim, per Montana Health Code.",
-     "source": "https://www.bozemanmt.gov/departments/parks-and-recreation/pools/swimming-lessons"
+     "text": "For a 14-year-old visiting for public swim, call 406-582-0806 to confirm the supervision rule.",
+     "source": "https://www.bozemanmt.gov/departments/parks-and-recreation/pools/bogert-pool-outdoor"
     },
     {
      "applies_to": "venue",
@@ -115,7 +115,11 @@
    ],
    "child_rules": [
     {
-     "text": "Children 14 and younger must have an adult present to swim.",
+     "text": "The city facility page says children under 14 must be supervised by an adult age 18 or older.",
+     "source": "https://www.bozemanmt.gov/departments/parks-and-recreation/pools/bogert-pool-outdoor"
+    },
+    {
+     "text": "The city swim lessons page says swimmers age 14 or younger need an adult present at both Bozeman pools.",
      "source": "https://www.bozemanmt.gov/departments/parks-and-recreation/pools/swimming-lessons"
     },
     {
@@ -170,7 +174,7 @@
      "https://www.bozemanmt.gov/departments/parks-and-recreation/pools/bogert-pool-outdoor"
     ]
    },
-   "last_verified": "2026-10-12",
+   "last_verified": "2026-11-28",
    "verification": "official operator website",
    "added_in": "WWK-POOLS-NATIONWIDE-025"
   },
@@ -226,7 +230,7 @@
     {
      "applies_to": "venue",
      "kind": "age",
-     "text": "Children under 14 must be supervised by an adult (18+) at all times, per Montana Health Code.",
+     "text": "For a 14-year-old visiting for public swim, call 406-582-2294 to confirm the supervision rule.",
      "source": "https://www.bozemanmt.gov/departments/parks-and-recreation/pools/swim-center-indoor"
     },
     {
@@ -244,12 +248,12 @@
    ],
    "child_rules": [
     {
-     "text": "All children under 14 must be supervised by an adult at all times.",
+     "text": "The city facility page says children under 14 must be supervised by an adult age 18 or older.",
      "source": "https://www.bozemanmt.gov/departments/parks-and-recreation/pools/swim-center-indoor"
     },
     {
-     "text": "Supervising adults must be at least 18.",
-     "source": "https://www.bozemanmt.gov/departments/parks-and-recreation/pools/swim-center-indoor"
+     "text": "The city swim lessons page says swimmers age 14 or younger need an adult present at both Bozeman pools.",
+     "source": "https://www.bozemanmt.gov/departments/parks-and-recreation/pools/swimming-lessons"
     }
    ],
    "offerings": {
@@ -289,7 +293,7 @@
      "https://www.bozemanmt.gov/departments/parks-and-recreation/pools/swim-center-indoor"
     ]
    },
-   "last_verified": "2026-10-12",
+   "last_verified": "2026-11-28",
    "verification": "official operator website",
    "added_in": "WWK-POOLS-NATIONWIDE-025"
   },
