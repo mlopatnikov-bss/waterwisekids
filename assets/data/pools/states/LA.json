@@ -214,8 +214,8 @@
     {
      "applies_to": "venue",
      "kind": "ticket",
-     "text": "The facility page asks visitors to make a reservation through the NORDC online calendar; call the pool to confirm before going.",
-     "source": "https://nordc.org/parks/gert-town-natatorium/"
+     "text": "Check the NORD calendar for Gert Town swim times. Call the pool at 504-658-3096 to confirm eligibility and whether you need a reservation.",
+     "source": "https://nordc.org/calendar/"
     },
     {
      "applies_to": "venue",
@@ -294,7 +294,7 @@
      "https://nordc.org/parks/gert-town-natatorium/"
     ]
    },
-   "last_verified": "2026-10-12",
+   "last_verified": "2026-11-28",
    "verification": "official operator website",
    "added_in": "WWK-POOLS-NATIONWIDE-025"
   },
