@@ -285,8 +285,8 @@
     "postal_code": null,
     "precision": "street_number"
    },
-   "official_url": "https://nextrec.essexjunction.org/parks-facilities/maple-street-pool",
-   "hours_fees_url": "https://nextrec.essexjunction.org/parks-facilities/maple-street-pool",
+   "official_url": "https://www.ejrp.org/parks-facilities/maple-street-pool",
+   "hours_fees_url": "https://www.ejrp.org/parks-facilities/maple-street-pool",
    "setting": "unknown",
    "season": "seasonal",
    "access": [
@@ -322,47 +322,47 @@
      "applies_to": "venue",
      "kind": "dates",
      "text": "Summer-only pool; the 2026 season ran June 20 to August 21 and it is closed now.",
-     "source": "https://nextrec.essexjunction.org/parks-facilities/maple-street-pool"
+     "source": "https://www.ejrp.org/parks-facilities/maple-street-pool"
     },
     {
      "applies_to": "venue",
      "kind": "capacity",
      "text": "The pool area has a maximum capacity.",
-     "source": "https://nextrec.essexjunction.org/fileadmin/files/Rec/Maple_Street_Pool_Rules_and_FAQs_.pdf"
+     "source": "https://www.ejrp.org/fileadmin/files/Rec/Maple_Street_Pool_Rules_and_FAQs_.pdf"
     },
     {
      "applies_to": "venue",
      "kind": "residency",
      "text": "The discounted resident rate is only for City of Essex Junction residents and needs proof of residency at entry; others pay the non-resident rate.",
-     "source": "https://nextrec.essexjunction.org/parks-facilities/maple-street-pool"
+     "source": "https://www.ejrp.org/parks-facilities/maple-street-pool"
     },
     {
      "applies_to": "venue",
      "kind": "other",
      "text": "Everyone entering the pool area pays admission or has a pass, even if not swimming.",
-     "source": "https://nextrec.essexjunction.org/fileadmin/files/Rec/Maple_Street_Pool_Rules_and_FAQs_.pdf"
+     "source": "https://www.ejrp.org/fileadmin/files/Rec/Maple_Street_Pool_Rules_and_FAQs_.pdf"
     },
     {
      "applies_to": "venue",
      "kind": "swim_test",
      "text": "Children must pass a swim test to swim in the large pool or use the diving boards.",
-     "source": "https://nextrec.essexjunction.org/fileadmin/files/Rec/Maple_Street_Pool_Rules_and_FAQs_.pdf"
+     "source": "https://www.ejrp.org/fileadmin/files/Rec/Maple_Street_Pool_Rules_and_FAQs_.pdf"
     },
     {
      "applies_to": "venue",
      "kind": "other",
      "text": "The pool is not heated.",
-     "source": "https://nextrec.essexjunction.org/parks-facilities/maple-street-pool"
+     "source": "https://www.ejrp.org/parks-facilities/maple-street-pool"
     }
    ],
    "child_rules": [
     {
      "text": "Children 8 and under must be accompanied by a responsible person at least 14 years old who stays at the pool.",
-     "source": "https://nextrec.essexjunction.org/fileadmin/files/Rec/Maple_Street_Pool_Rules_and_FAQs_.pdf"
+     "source": "https://www.ejrp.org/fileadmin/files/Rec/Maple_Street_Pool_Rules_and_FAQs_.pdf"
     },
     {
      "text": "During Family Swim, anyone 17 or under must be with a parent or guardian.",
-     "source": "https://nextrec.essexjunction.org/fileadmin/files/Rec/Maple_Street_Pool_Rules_and_FAQs_.pdf"
+     "source": "https://www.ejrp.org/fileadmin/files/Rec/Maple_Street_Pool_Rules_and_FAQs_.pdf"
     }
    ],
    "offerings": {
@@ -374,7 +374,7 @@
     "open_swim": [
      {
       "text": "During the scheduled Adult Swim breaks, children aged 3 to 17 must leave the water.",
-      "source": "https://nextrec.essexjunction.org/fileadmin/files/Rec/Maple_Street_Pool_Rules_and_FAQs_.pdf"
+      "source": "https://www.ejrp.org/fileadmin/files/Rec/Maple_Street_Pool_Rules_and_FAQs_.pdf"
      }
     ]
    },
@@ -382,32 +382,32 @@
    "sources": {
     "setting": [],
     "season": [
-     "https://nextrec.essexjunction.org/parks-facilities/maple-street-pool"
+     "https://www.ejrp.org/parks-facilities/maple-street-pool"
     ],
     "access": {
      "public_admission": [
-      "https://nextrec.essexjunction.org/fileadmin/files/Rec/Maple_Street_Pool_Rules_and_FAQs_.pdf",
-      "https://nextrec.essexjunction.org/parks-facilities/maple-street-pool"
+      "https://www.ejrp.org/fileadmin/files/Rec/Maple_Street_Pool_Rules_and_FAQs_.pdf",
+      "https://www.ejrp.org/parks-facilities/maple-street-pool"
      ],
      "residents": [
-      "https://nextrec.essexjunction.org/fileadmin/files/Rec/Maple_Street_Pool_Rules_and_FAQs_.pdf",
-      "https://nextrec.essexjunction.org/parks-facilities/maple-street-pool"
+      "https://www.ejrp.org/fileadmin/files/Rec/Maple_Street_Pool_Rules_and_FAQs_.pdf",
+      "https://www.ejrp.org/parks-facilities/maple-street-pool"
      ]
     },
     "offerings": {
      "open_swim": [
-      "https://nextrec.essexjunction.org/fileadmin/files/Rec/Maple_Street_Pool_Rules_and_FAQs_.pdf",
-      "https://nextrec.essexjunction.org/parks-facilities/maple-street-pool"
+      "https://www.ejrp.org/fileadmin/files/Rec/Maple_Street_Pool_Rules_and_FAQs_.pdf",
+      "https://www.ejrp.org/parks-facilities/maple-street-pool"
      ],
      "lap_swim": [
-      "https://nextrec.essexjunction.org/parks-facilities/maple-street-pool"
+      "https://www.ejrp.org/parks-facilities/maple-street-pool"
      ],
      "lessons": [
-      "https://nextrec.essexjunction.org/maple-street-pool/swim-lessons"
+      "https://www.ejrp.org/maple-street-pool/swim-lessons"
      ]
     },
     "address": [
-     "https://nextrec.essexjunction.org/parks-facilities/maple-street-pool"
+     "https://www.ejrp.org/parks-facilities/maple-street-pool"
     ]
    },
    "last_verified": "2026-10-12",
