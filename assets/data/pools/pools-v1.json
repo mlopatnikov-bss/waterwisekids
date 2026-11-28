@@ -16422,7 +16422,7 @@
     "precision": "street_number"
    },
    "official_url": "https://jcrec.recdesk.com/Community/Facility/Detail?facilityId=2",
-   "hours_fees_url": "https://jcrec.recdesk.com/Community/Facility/Detail?facilityId=2",
+   "hours_fees_url": "https://www.jerseycitynj.gov/cityhall/recreation/division_of_aquatics",
    "setting": "indoor",
    "season": "year_round",
    "access": [
@@ -16445,12 +16445,16 @@
      "type": "public_admission",
      "conditions": [
       {
-       "text": "No public entry on weekdays from 3:30 to 5:15 PM (swim programs).",
-       "source": "https://jcrec.recdesk.com/Community/Facility/Detail?facilityId=2"
+       "text": "The pool closes every Monday for maintenance.",
+       "source": "https://www.jerseycitynj.gov/cityhall/recreation/division_of_aquatics"
       },
       {
-       "text": "Weekdays 7 to 10 AM are Adult Swim.",
-       "source": "https://jcrec.recdesk.com/Community/Facility/Detail?facilityId=2"
+       "text": "Swim programs reserve the pool Tuesday through Friday from 3:30 to 5:15 p.m.",
+       "source": "https://www.jerseycitynj.gov/cityhall/recreation/division_of_aquatics"
+      },
+      {
+       "text": "Adult swim runs Tuesday through Friday from 7 to 10 a.m.",
+       "source": "https://www.jerseycitynj.gov/cityhall/recreation/division_of_aquatics"
       },
       {
        "text": "Adults 18+ show photo ID; the resident rate needs Jersey City proof of residency.",
@@ -16468,12 +16472,12 @@
    "offering_details": {
     "open_swim": [
      {
-      "text": "Family Swim runs only in set time blocks, such as weekdays 10 AM to noon.",
-      "source": "https://jcrec.recdesk.com/Community/Facility/Detail?facilityId=2"
+      "text": "Tuesday through Friday family swim runs from 10 a.m. to noon, 1 to 3 p.m. and 5:15 to 6:30 p.m.",
+      "source": "https://www.jerseycitynj.gov/cityhall/recreation/division_of_aquatics"
      },
      {
-      "text": "Weekend Family Swim runs in afternoon blocks.",
-      "source": "https://jcrec.recdesk.com/Community/Facility/Detail?facilityId=2"
+      "text": "Weekend family swim runs from 12:30 to 2:30 p.m. and 3 to 5 p.m.",
+      "source": "https://www.jerseycitynj.gov/cityhall/recreation/division_of_aquatics"
      }
     ]
    },
@@ -16483,16 +16487,17 @@
      "https://jcrec.recdesk.com/Community/Facility/Detail?facilityId=2"
     ],
     "season": [
-     "https://jerseycitynj.gov/news/mayor_unveils_retractable_roof_on_pershing_pool"
+     "https://www.jerseycitynj.gov/cityhall/recreation/division_of_aquatics"
     ],
     "access": {
      "public_admission": [
+      "https://www.jerseycitynj.gov/cityhall/recreation/division_of_aquatics",
       "https://jcrec.recdesk.com/Community/Facility/Detail?facilityId=2"
      ]
     },
     "offerings": {
      "open_swim": [
-      "https://jcrec.recdesk.com/Community/Facility/Detail?facilityId=2"
+      "https://www.jerseycitynj.gov/cityhall/recreation/division_of_aquatics"
      ],
      "lap_swim": [],
      "lessons": []
@@ -16501,7 +16506,7 @@
      "https://jcrec.recdesk.com/Community/Facility/Detail?facilityId=2"
     ]
    },
-   "last_verified": "2026-10-12",
+   "last_verified": "2026-11-28",
    "verification": "official operator website"
   },
   {
