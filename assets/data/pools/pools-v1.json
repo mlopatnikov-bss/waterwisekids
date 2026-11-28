@@ -19215,7 +19215,7 @@
    "official_url": "https://columbusrecparks.com/facilities/columbusaquaticscenter",
    "hours_fees_url": "https://columbusrecparks.com/facilities/aquatics/columbus-aquatics-center/indoorpasses/",
    "setting": "indoor",
-   "season": "unknown",
+   "season": "seasonal",
    "access": [
     "day_pass",
     "members"
@@ -19224,7 +19224,7 @@
     {
      "s": "indoor",
      "e": "conditional",
-     "season": "unknown",
+     "season": "seasonal",
      "o": {
       "open_swim": "public",
       "lap_swim": "public",
@@ -19248,7 +19248,7 @@
     {
      "applies_to": "venue",
      "kind": "closure",
-     "text": "Closed about 30 days in late summer for maintenance, and no public open or lap swim during the summer.",
+     "text": "The center operates 11 months a year and closes for about 30 days in late summer for maintenance. Outside the closure, the summer schedule lists lap swim Monday, Wednesday and Friday, 7–10 a.m. Check the current schedule before visiting.",
      "source": "https://columbusrecparks.com/facilities/aquatics/columbus-aquatics-center/faq/"
     },
     {
@@ -19305,7 +19305,10 @@
      "https://columbusrecparks.com/facilities/aquatics/columbus-aquatics-center/indoorpasses/",
      "https://columbusrecparks.com/facilities/aquatics/pools/pools-frequently-asked-questions/"
     ],
-    "season": [],
+    "season": [
+     "https://columbusrecparks.com/facilities/aquatics/columbus-aquatics-center/faq/",
+     "https://columbusrecparks.com/facilities/aquatics/columbus-aquatics-center/indoorpasses/"
+    ],
     "access": {
      "day_pass": [
       "https://columbusrecparks.com/facilities/aquatics/columbus-aquatics-center/faq/"
@@ -19330,7 +19333,7 @@
      "https://columbusrecparks.com/facilities/columbusaquaticscenter"
     ]
    },
-   "last_verified": "2026-10-12",
+   "last_verified": "2026-11-28",
    "verification": "official operator website",
    "added_in": "WWK-POOLS-NATIONWIDE-025"
   },
@@ -19354,7 +19357,7 @@
    "official_url": "https://columbusrecparks.com/facilities/aquatics/pools/",
    "hours_fees_url": "https://columbusrecparks.com/facilities/aquatics/pools/",
    "setting": "outdoor",
-   "season": "unknown",
+   "season": "seasonal",
    "access": [
     "public_admission"
    ],
@@ -19362,7 +19365,7 @@
     {
      "s": "outdoor",
      "e": "conditional",
-     "season": "unknown",
+     "season": "seasonal",
      "o": {
       "open_swim": "public"
      }
@@ -19380,7 +19383,7 @@
     {
      "applies_to": "venue",
      "kind": "closure",
-     "text": "Closed for the season now; check the city's pools page for next summer's opening.",
+     "text": "Tuttle operates seasonally. Check the city's outdoor pools page for current operating dates and closures.",
      "source": "https://columbusrecparks.com/facilities/aquatics/pools/"
     },
     {
@@ -19433,7 +19436,9 @@
     "setting": [
      "https://columbusrecparks.com/facilities/aquatics/pools/"
     ],
-    "season": [],
+    "season": [
+     "https://columbusrecparks.com/facilities/aquatics/pools/"
+    ],
     "access": {
      "public_admission": [
       "https://columbusrecparks.com/facilities/aquatics/pools/",
@@ -19451,7 +19456,7 @@
      "https://columbusrecparks.com/facilities/aquatics/pools/"
     ]
    },
-   "last_verified": "2026-10-12",
+   "last_verified": "2026-11-28",
    "verification": "official operator website",
    "added_in": "WWK-POOLS-NATIONWIDE-025"
   },
