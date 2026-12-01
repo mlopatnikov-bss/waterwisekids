@@ -209,6 +209,11 @@
     var vs = venueData[st + '|' + row.name];
     return !!(geo[st + '|' + row.name] || (vs && vs.some(function (v) { return !!venueUrl(row, v); })));
   }
+  function isManhattanRow(row) {
+    var zip = row.postalAddress && row.postalAddress.postalCode;
+    return row.state === 'NY' && (row.city === 'Manhattan' ||
+      (row.city === 'New York' && /^10[012]\d{2}$/.test(zip || '')));
+  }
 
   // ---- Results ----
   function formatPhone(p) { return /^\+1\d{10}$/.test(p) ? '(' + p.slice(2,5) + ') ' + p.slice(5,8) + '-' + p.slice(8) : p; }
@@ -291,7 +296,7 @@
     var manhattan = [], other = [];
     if (opts.manhattan) {
       near.forEach(function(n) {
-        if (n.row.state === 'NY' && n.row.city === 'Manhattan') {
+        if (isManhattanRow(n.row)) {
           var pools = venueData['NY|' + n.row.name] || [];
           if (pools.length) pools.forEach(function(v) {
             if (venueUrl(n.row, v)) manhattan.push({row: n.row, venue: v,
@@ -307,7 +312,7 @@
     opts.states.forEach(function (st) {
       (D[st] || []).forEach(function (row) {
         if (seen[st + '|' + row.name]) return;
-        if (opts.manhattan && !(st === 'NY' && row.city === 'Manhattan')) return;
+        if (opts.manhattan && !isManhattanRow(row)) return;
         var r = opts.point ? rowDistance(st, row, geo, opts.point) : null;
         rest.push({row: row, d: r ? r.d : null, venue: r ? r.venue : null});
       });
