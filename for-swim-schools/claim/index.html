@@ -86,7 +86,7 @@
     }
 
     .claim-alert{background:#fff7ed;border:2px solid #fb923c;border-radius:12px;padding:1rem 1.1rem;color:#7c2d12;margin-bottom:1.25rem}
-    .claim-form{display:grid;gap:1rem;border:1px solid #cbd5e1;border-radius:14px;padding:1.25rem;background:#fff}.claim-form label{font-weight:700;color:#0f172a}.claim-form input,.claim-form textarea{display:block;width:100%;box-sizing:border-box;margin-top:.35rem;border:1px solid #94a3b8;border-radius:8px;padding:.7rem;font:inherit;color:#0f172a;background:#fff}.claim-form small{display:block;color:#64748b;font-weight:400;margin-top:.3rem}.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:1rem}.claim-form .check{display:grid;grid-template-columns:auto 1fr;gap:.65rem;align-items:start;font-weight:500}.claim-form .check input{width:auto;margin:.2rem 0 0}.claim-form button{border:0;border-radius:999px;background:#0369a1;color:#fff;font:inherit;font-weight:800;padding:.85rem 1.25rem;cursor:pointer}.privacy-note{font-size:.88rem;color:#64748b;margin-top:1rem}
+    .claim-form{display:grid;gap:1rem;border:1px solid #cbd5e1;border-radius:14px;padding:1.25rem;background:#fff}.claim-form label{font-weight:700;color:#0f172a}.claim-form input,.claim-form textarea,.claim-form select{display:block;width:100%;box-sizing:border-box;margin-top:.35rem;border:1px solid #94a3b8;border-radius:8px;padding:.7rem;font:inherit;color:#0f172a;background:#fff}.claim-form small{display:block;color:#64748b;font-weight:400;margin-top:.3rem}.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:1rem}.claim-form .check{display:grid;grid-template-columns:auto 1fr;gap:.65rem;align-items:start;font-weight:500}.claim-form .check input{width:auto;margin:.2rem 0 0}.claim-form button{border:0;border-radius:999px;background:#0369a1;color:#fff;font:inherit;font-weight:800;padding:.85rem 1.25rem;cursor:pointer}.privacy-note{font-size:.88rem;color:#64748b;margin-top:1rem}
     @media(max-width:700px){.form-grid{grid-template-columns:1fr}.content{padding:2rem 1rem}.claim-form{padding:1rem}}
 
 </style>
@@ -170,10 +170,12 @@
   <!-- Content -->
   <main class="content" style="--v4-original-order: 3;">
 <div class="claim-alert"><strong>This is a review request, not instant verification.</strong> Submitting does not automatically change a listing, publish a claim, or award a badge. WWK checks identity, sources, conflicts, and completeness first.</div>
+<p><strong>Already listed?</strong> Use the same form to send an update. Families most often need to confirm the age band, actual first-month cost, available lesson days, make-up rules, and whether financial aid or adaptive instruction is offered. WWK dates each source-checked fact and leaves missing answers unstated.</p>
 <p>Use this form only if you are authorized to represent the school or facility. Do not send student names, health information, background-check reports, identity documents, payment information, passwords, or other sensitive records. Link to public policies where possible.</p>
 <form class="claim-form" method="POST" action="https://formspree.io/f/xzdkybrw">
   <input type="hidden" name="_subject" value="WWK listing claim and transparency review">
   <input type="hidden" name="request_type" value="listing_claim_transparency_v0.1">
+  <label>What are you requesting?<select name="submission_purpose" required><option value="">Select one</option><option value="claim">Claim an existing listing</option><option value="update">Update an existing listing</option><option value="add">Request a new listing</option></select></label>
   <label>School or facility name<input name="school_name" required maxlength="160" autocomplete="organization"></label>
   <label>Existing WWK listing URL, if available<input name="wwk_listing_url" type="url" placeholder="https://www.waterwisekids.com/..."></label>
   <label>Official school website<input name="official_website" type="url" required></label>
@@ -181,13 +183,18 @@
   <div class="form-grid"><label>Your name<input name="representative_name" required autocomplete="name"></label><label>Your role<input name="representative_role" required placeholder="Owner, director, authorized manager"></label></div>
   <label>Work email on the school domain<input name="email" type="email" required autocomplete="email"><small>A matching work domain helps establish authority. A nonmatching email may require follow-up.</small></label>
   <label>Public program / age information URL<input name="programs_source" type="url"></label>
+  <label>Public class schedule URL<input name="schedule_source" type="url" placeholder="https://..."><small>Include the current page for lesson days, age bands, and class lengths when available.</small></label>
   <label>Public pricing and required-fee URL<input name="pricing_source" type="url"></label>
   <label>Public policy URL (make-ups, cancellation, withdrawal)<input name="policy_source" type="url"></label>
+  <label>Current openings or waitlist source URL, if public<input name="availability_source" type="url"><small>WWK will not label a class open from an undated statement; openings change quickly.</small></label>
+  <label>Date the openings or schedule were checked<input name="availability_checked_on" type="date"></label>
   <label>Instructor credential or training disclosure<textarea name="instructor_credentials" rows="3" placeholder="Name the body or write Not stated. Do not upload individual certificates."></textarea></label>
   <label>Maximum class ratios by level<textarea name="class_ratios" rows="3" placeholder="Example: beginner 4:1; advanced 6:1 — or Not stated"></textarea></label>
   <label>Background-check policy and scope<textarea name="background_check_policy" rows="3" placeholder="Link or summarize the policy; do not send reports or personal records."></textarea></label>
   <label>Pool setting, season, and stated water temperature<textarea name="water_environment" rows="3" placeholder="Indoor/outdoor; year-round/seasonal; temperature or Not stated"></textarea></label>
   <label>Adaptive programming, accessibility, scholarships or aid<textarea name="access_and_aid" rows="3"></textarea></label>
+  <label>Public aid or adaptive-program source URL<input name="access_and_aid_source" type="url"></label>
+  <label>Other parent questions your public pages answer<textarea name="parent_questions" rows="3" placeholder="For example: parent in the water for toddler lessons, weekend class availability, or make-up limits. Link public sources above."></textarea></label>
   <label>Ownership, sponsorship, or other relationship with WaterWiseKids<textarea name="wwk_relationship" required rows="3" placeholder="Write None known or describe the relationship"></textarea></label>
   <label>Anything else WWK should verify<textarea name="notes" rows="4"></textarea></label>
   <label class="check"><input type="checkbox" name="authorized_attestation" value="yes" required> I am authorized to represent this school and the information I submitted is accurate to the best of my knowledge.</label>
