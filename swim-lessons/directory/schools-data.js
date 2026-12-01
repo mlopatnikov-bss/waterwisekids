@@ -1,4 +1,4 @@
-// WWK directory: 1213 U.S. listings; BSS venue import from official finder, checked 2026-12-01.
+// WWK directory: 1214 U.S. entries, including 478 BSS venue listings and the existing Manhattan franchise-area profile; checked 2026-12-01.
 const SWIM_SCHOOLS_DATA = {
   "AL": [
     {
@@ -14170,6 +14170,53 @@ const SWIM_SCHOOLS_DATA = {
     }
   ],
   "NY": [
+    {
+      "name": "British Swim School of Manhattan",
+      "chain": "British Swim School",
+      "city": "Manhattan",
+      "state": "NY",
+      "website": "https://britishswimschool.com/manhattan/",
+      "programs": [
+        "infant",
+        "toddler",
+        "preschool",
+        "school-age",
+        "adult"
+      ],
+      "indoor": true,
+      "yearRound": true,
+      "phone": "+12124666622",
+      "poolAddresses": [
+        {
+          "venue": "Upper East Side - Dwight School",
+          "address": "2116 1st Ave New York, NY 10029"
+        },
+        {
+          "venue": "St. Bart’s Church",
+          "address": "325 Park Avenue New York, NY 10022"
+        },
+        {
+          "venue": "BMCC (Borough of Manhattan Community College)",
+          "address": "77 Harrison Street New York, NY 10013"
+        },
+        {
+          "venue": "John Jay College",
+          "address": "524 West 59th St New York, NY 10019"
+        },
+        {
+          "venue": "Liberty Terrace",
+          "address": "380 Rector Pl New York, NY 10280"
+        },
+        {
+          "venue": "Wall Street",
+          "address": "88 Fulton St New York, NY 10038"
+        },
+        {
+          "venue": "The Continental",
+          "address": "885 6th Ave (between 31st and 32nd Streets) New York, NY 10001"
+        }
+      ]
+    },
     {
       "name": "British Swim School at LA Fitness – Bayshore",
       "chain": "British Swim School",
