@@ -720,6 +720,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
+  <url><loc>https://www.waterwisekids.com/swim-lessons/availability/</loc><lastmod>2026-12-01</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url>
     <loc>https://www.waterwisekids.com/swim-lessons/directory/</loc>
     <lastmod>2026-10-11</lastmod>
@@ -2914,6 +2915,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
+  <url><loc>https://www.waterwisekids.com/tools/water-day-brief.html</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url>
     <loc>https://www.waterwisekids.com/tools/family-water-safety-plan.html</loc>
     <lastmod>2026-08-30</lastmod>
