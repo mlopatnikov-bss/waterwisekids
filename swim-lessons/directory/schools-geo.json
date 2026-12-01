@@ -594,7 +594,7 @@
       "lon": -74.1714719,
       "uncertainty_mi": 0.15,
       "method": "operator_pin",
-      "address": "620 Rte 1 and 9 S, Newark, NJ 7114"
+      "address": "620 Rte 1 and 9 S, Newark, NJ 07114"
     },
     {
       "state": "NJ",
@@ -621,7 +621,7 @@
       "lon": -74.155442,
       "uncertainty_mi": 0.15,
       "method": "operator_pin",
-      "address": "199 Scoles Avenue, Clifton, NJ 7012"
+      "address": "199 Scoles Avenue, Clifton, NJ 07012"
     },
     {
       "state": "WA",
@@ -2385,7 +2385,7 @@
       "lon": -74.5249058,
       "uncertainty_mi": 0.15,
       "method": "operator_pin",
-      "address": "250 Davidson Avenue, Somerset, NJ 08873"
+      "address": "250 Davidson Ave, Somerset, NJ 08873"
     },
     {
       "state": "NJ",
@@ -3105,7 +3105,7 @@
       "lon": -74.21992639999999,
       "uncertainty_mi": 0.15,
       "method": "operator_pin",
-      "address": "90 Lanes Mill Road, Howell, NJ 7731"
+      "address": "90 Lanes Mill Road, Howell, NJ 07731"
     },
     {
       "state": "FL",
@@ -3204,7 +3204,7 @@
       "lon": -72.712673,
       "uncertainty_mi": 0.15,
       "method": "operator_pin",
-      "address": "2553 Berlin Tpke, Newington, CT 6111"
+      "address": "2553 Berlin Tpke, Newington, CT 06111"
     },
     {
       "state": "GA",

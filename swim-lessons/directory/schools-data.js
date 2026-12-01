@@ -4128,9 +4128,9 @@ const SWIM_SCHOOLS_DATA = {
         "streetAddress": "2553 Berlin Tpke",
         "addressLocality": "Newington",
         "addressRegion": "CT",
-        "postalCode": "6111"
+        "postalCode": "06111"
       },
-      "address": "2553 Berlin Tpke, Newington, CT 6111"
+      "address": "2553 Berlin Tpke, Newington, CT 06111"
     },
     {
       "name": "British Swim School at Hampton Inn and Suites by Hilton North Haven",
@@ -12858,9 +12858,9 @@ const SWIM_SCHOOLS_DATA = {
         "streetAddress": "199 Scoles Avenue",
         "addressLocality": "Clifton",
         "addressRegion": "NJ",
-        "postalCode": "7012"
+        "postalCode": "07012"
       },
-      "address": "199 Scoles Avenue, Clifton, NJ 7012",
+      "address": "199 Scoles Avenue, Clifton, NJ 07012",
       "phone": "+12016763630"
     },
     {
@@ -12995,9 +12995,9 @@ const SWIM_SCHOOLS_DATA = {
         "streetAddress": "90 Lanes Mill Road",
         "addressLocality": "Howell",
         "addressRegion": "NJ",
-        "postalCode": "7731"
+        "postalCode": "07731"
       },
-      "address": "90 Lanes Mill Road, Howell, NJ 7731",
+      "address": "90 Lanes Mill Road, Howell, NJ 07731",
       "phone": "+16092220000"
     },
     {
@@ -13163,9 +13163,9 @@ const SWIM_SCHOOLS_DATA = {
         "streetAddress": "620 Rte 1 and 9 S",
         "addressLocality": "Newark",
         "addressRegion": "NJ",
-        "postalCode": "7114"
+        "postalCode": "07114"
       },
-      "address": "620 Rte 1 and 9 S, Newark, NJ 7114",
+      "address": "620 Rte 1 and 9 S, Newark, NJ 07114",
       "phone": "+12016763630"
     },
     {
@@ -13284,12 +13284,13 @@ const SWIM_SCHOOLS_DATA = {
       "indoor": false,
       "yearRound": false,
       "postalAddress": {
-        "streetAddress": "250 Davidson Avenue",
+        "streetAddress": "250 Davidson Ave",
         "addressLocality": "Somerset",
         "addressRegion": "NJ",
         "postalCode": "08873"
       },
-      "address": "250 Davidson Avenue, Somerset, NJ 08873"
+      "address": "250 Davidson Ave, Somerset, NJ 08873",
+      "phone": "+17323393530"
     },
     {
       "name": "British Swim School at 24 Hour Fitness Springfield",
