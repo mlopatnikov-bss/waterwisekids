@@ -27,7 +27,7 @@
   'use strict';
 
   var ZIP_URL = '/assets/data/wwk-zip-points.json';
-  var GEO_URL = '/swim-lessons/directory/schools-geo.json?v=20261011d017';
+  var GEO_URL = '/swim-lessons/directory/schools-geo.json?v=20261201bssus';
   var RADIUS_MI = 60;          // verified-distance results shown within this straight-line radius
   var NEARBY_STATE_MI = 10;    // another state counts as "also near" if a ZIP area center is this close
   var OUTSIDE_MI = 150;        // farther than this from every ZIP area center: outside the U.S. areas we cover
