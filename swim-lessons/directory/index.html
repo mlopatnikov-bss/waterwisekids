@@ -31,6 +31,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,400&amp;display=swap" rel="stylesheet">
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is in the WaterWiseKids swim school directory?", "acceptedAnswer": {"@type": "Answer", "text": "This directory lists 799 swim schools we verified one by one. Choose your state below to see every school we list there, then filter by city or school name. Our directory covers 799 swim schools across 573 cities in all 50 states and Washington, D.C. Each listing shows the programs offered, whether the pool is indoor, and a direct link to the school so you can check current schedules and pricing yourself."}}, {"@type": "Question", "name": "Which swim school chains have the most locations?", "acceptedAnswer": {"@type": "Answer", "text": "Goldfish Swim School is the largest chain in our directory with 213 locations across 40 states, followed by SafeSplash with 147 locations in 31 states and Aqua-Tots with 140 locations in 27 states. Alongside the national brands we list 38 independent, locally owned swim schools, which are often the strongest option in smaller markets."}}, {"@type": "Question", "name": "What do the schools in this directory charge?", "acceptedAnswer": {"@type": "Answer", "text": "Prices vary by location and class type. Ask the school for the total cost, including any registration or membership fees, and the number and length of lessons included. See our swim lesson cost guide for published price examples and how to compare quotes."}}, {"@type": "Question", "name": "How do I choose the best swim school for my child?", "acceptedAnswer": {"@type": "Answer", "text": "Choose a swim school by checking four things you can verify yourself: instructor certification and how the school trains staff, the student-to-instructor ratio, whether the pool is heated and indoor so lessons run year round, and whether the curriculum teaches water competency — not just strokes. Watch a class before you enrol; a school that will not let you observe is telling you something."}}, {"@type": "Question", "name": "Do swim lessons actually reduce drowning risk?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Drowning is a leading cause of unintentional injury death for children ages 1–4 in the United States, and formal swim lessons are associated with a substantially lower risk of drowning in young children. The American Academy of Pediatrics recommends starting swim lessons after the first birthday. Lessons are one layer of protection alongside barriers, supervision and CPR training."}}]}</script>
   <link rel="stylesheet" href="/assets/css/main.css?v=20261013navflow2">
+  <link rel="stylesheet" href="/assets/css/wwk-school-compare.css?v=20261130p2">
   <style>
     /* ── Header ────────────────────────────────────────── */
     /* ── Hero ─────────────────────────────────────────── */
@@ -51,7 +52,7 @@
     }
     .search-row {
       display: grid;
-      grid-template-columns: 1fr 1fr 1fr;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
       gap: 1rem;
       margin-bottom: 1rem;
     }
@@ -392,6 +393,17 @@
           <select id="citySearch" aria-label="City"><option value="">All cities</option></select>
         </div>
         <div class="search-field">
+          <label for="programFilter">Age program</label>
+          <select id="programFilter">
+            <option value="">All programs</option>
+            <option value="infant">Infants</option>
+            <option value="toddler">Toddlers</option>
+            <option value="preschool">Preschool</option>
+            <option value="school-age">School-age</option>
+            <option value="adult">Adults</option>
+          </select>
+        </div>
+        <div class="search-field">
           <label for="schoolSearch">School Name</label>
           <input type="text" id="schoolSearch" placeholder="e.g. Goldfish, British..." aria-label="Search by school name">
         </div>
@@ -400,11 +412,20 @@
         <button class="btn-search" onclick="applySearch()">Search</button>
         <button class="btn-clear" onclick="clearSearch()">Clear</button>
       </div>
+      <p style="margin:.9rem 0 0;color:#475569;font-size:.9rem;">Filter by age program, then add up to three schools to a private side-by-side shortlist. Confirm current openings, prices, and placement with each school.</p>
     </div>
   </section>
 
   <!-- Results -->
   <section class="results-section" style="--v4-original-order: 9;">
+    <section id="comparePanel" class="wwk-compare-panel" aria-labelledby="compareTitle" hidden>
+      <h2 id="compareTitle">Compare your shortlist</h2>
+      <p>Choose up to three schools. Listed programs show age groups, not a confirmed class opening or placement. Add your own quotes and notes after checking each school directly; they stay on this page and are not sent to WWK.</p>
+      <p id="compareStatus" role="status" aria-live="polite"></p>
+      <div id="compareGrid" class="wwk-compare-grid"></div>
+      <p class="wwk-compare-disclosure">VTL Holding LLC owns WWK and British Swim School operations in Jersey Shore and Northwest Philadelphia. Enrollment there may benefit VTL. Standard listings are not ranked by payment. <a href="/ownership-disclosure/">Ownership and editorial disclosure</a>.</p>
+      <p><a href="/education/swim-lessons-cost.html">How to compare lesson quotes and required fees</a></p>
+    </section>
     <div id="resultsArea">
       <div class="results-prompt">
         <svg aria-hidden="true" focusable="false" width="48" height="48" fill="none" viewBox="0 0 24 24" stroke="#94a3b8" stroke-width="1.5">
@@ -632,12 +653,14 @@
       document.getElementById('schoolSearch').addEventListener('keydown', function(e) { if (e.key === 'Enter') applySearch(); });
       document.getElementById('citySearch').addEventListener('change', applySearch);
       document.getElementById('stateFilter').addEventListener('change', function() { populateCityFilter(); applySearch(); });
+      document.getElementById('programFilter').addEventListener('change', applySearch);
     }
 
     function clearSearch() {
       document.getElementById('schoolSearch').value = '';
       document.getElementById('citySearch').value = '';
       document.getElementById('stateFilter').value = '';
+      document.getElementById('programFilter').value = '';
       populateCityFilter();
       searchTriggered = false;
       document.getElementById('resultsArea').innerHTML =
@@ -652,6 +675,7 @@
       const schoolName = document.getElementById('schoolSearch').value.toLowerCase().trim();
       const city = document.getElementById('citySearch').value.toLowerCase().trim();
       const stateFilter = document.getElementById('stateFilter').value;
+      const programFilter = document.getElementById('programFilter').value;
 
       var schools = [];
       for (var state in SWIM_SCHOOLS_DATA) {
@@ -661,6 +685,7 @@
           var s = list[i];
           if (schoolName && s.name.toLowerCase().indexOf(schoolName) === -1 && s.chain.toLowerCase().indexOf(schoolName) === -1) continue;
           if (city && s.city.toLowerCase() !== city) continue;
+          if (programFilter && (!Array.isArray(s.programs) || s.programs.indexOf(programFilter) === -1)) continue;
           schools.push({ name: s.name, chain: s.chain, city: s.city, state: s.state, address: s.address, phone: s.phone, poolAddresses: s.poolAddresses, openingSoon: s.openingSoon, postalAddress: s.postalAddress, website: s.website, programs: s.programs, indoor: s.indoor, yearRound: s.yearRound, id: s.name + '-' + s.state });
         }
       }
@@ -692,6 +717,7 @@
         '</div>';
 
       area.innerHTML = header + '<div id="schoolsList">' + schools.map(renderSchoolCard).join('') + '</div>';
+      if (window.wwkCompareRefresh) window.wwkCompareRefresh();
     }
 
     function formatPhone(p) { return /^\+1\d{10}$/.test(p) ? '(' + p.slice(2,5) + ') ' + p.slice(5,8) + '-' + p.slice(8) : p; }
@@ -775,6 +801,8 @@
         reviewsHTML +
         '<div class="school-actions">' +
         '<a href="' + school.website + '" target="_blank" rel="noopener" class="visit-site-btn" aria-label="Visit the ' + safeAttr(school.name) + ' website (opens in a new tab)">Visit Website &rarr;</a>' +
+        '<button type="button" class="review-btn" data-wwk-compare-key="' + safeAttr(encodeURIComponent([school.state, school.city, school.name, school.website].join('|'))) + '" aria-pressed="false">Add to compare</button>' +
+        '<a class="wwk-compare-jump" href="#comparePanel" hidden>View shortlist ↑</a>' +
         '<button class="review-btn" onclick="openReviewModal(\'' + safeId + '\', \'' + safeName + '\')">Add Private Note</button>' +
         '</div></div>';
     }
@@ -830,6 +858,7 @@
     document.addEventListener('DOMContentLoaded', init);
   </script>
   <script src="/assets/js/main.js?v=20261013outcomes030"></script>
+  <script src="/assets/js/wwk-school-compare.js?v=20261130p2" defer></script>
   <script>
   /* Accepts ?city= handed over from the /swim-schools.html hero search and
      pre-filters this directory on arrival. */

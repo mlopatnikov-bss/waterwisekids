@@ -160,6 +160,11 @@ def render() -> str:
     </div>
     <div id="crosswalk-output" aria-live="polite"></div>
   </div>
+  <div class="crosswalk-card">
+    <h2>Ready to compare local programs?</h2>
+    <p>Use the translated skill band as a question for the receiving school. Find nearby listings by age program, compare up to three schools, and confirm exact class placement with each provider.</p>
+    <a href="/swim-lessons/directory/#find-near-you" style="display:inline-block;min-height:44px;padding:.7rem 1rem;border-radius:8px;background:#075985;color:#fff;font-weight:700;text-decoration:none;">Find and compare swim schools →</a>
+  </div>
 {render_skill_reference(dataset)}
   <h2 id="methodology">Methodology and guardrails</h2>
   <ul>
