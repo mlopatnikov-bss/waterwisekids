@@ -1,5 +1,5 @@
 {
-  "about": "Verified facility coordinates for WaterWiseKids directory rows that have them. Source: WWK-GROWTH-002 revision-2 geocode evidence (US Census Geocoder address interpolation, state/county official address points, one operator map pin), reviewed by Codex 2026-10-06. Rows without a verified address are not listed here and are shown without a distance. Venues (added 2026-10-09, WWK-NEAR-MANHATTAN-010): verified pool points for a directory row that has several pools; the row's distance is its nearest pool. A venue is used only when its row is in the public directory.",
+  "about": "Verified facility coordinates for WaterWiseKids directory rows that have them. Source: WWK-GROWTH-002 revision-2 geocode evidence (US Census Geocoder address interpolation, state/county official address points, one operator map pin), reviewed by Codex 2026-10-06. Rows without a verified address are not listed here and are shown without a distance. Venues (added 2026-10-09, WWK-NEAR-MANHATTAN-010): verified pool points for a directory row that has several pools; the row's distance is its nearest pool. A venue is used only when its row is in the public directory. BSS venue pins added from the operator finder on 2026-12-01; two extra Florida venue pages use Census address geocodes. These are not independently surveyed points.",
   "verified_on": "2026-10-06",
   "rows": [
     {
@@ -28,51 +28,6 @@
       "uncertainty_mi": 0.15,
       "method": "census",
       "address": "5901 Route 42 Unit 3 Turnersville, NJ 08012"
-    },
-    {
-      "state": "NJ",
-      "name": "British Swim School at Echelon Voorhees",
-      "lat": 39.85179,
-      "lon": -74.98473,
-      "uncertainty_mi": 0.15,
-      "method": "census",
-      "address": "Echelon Health and Fitness, 1160 White Horse Road, Voorhees Township, NJ 08043"
-    },
-    {
-      "state": "NJ",
-      "name": "British Swim School at LA Fitness Brick",
-      "lat": 40.05801,
-      "lon": -74.14076,
-      "uncertainty_mi": 0.25,
-      "method": "official_address_point",
-      "address": "1 Brick Plaza, Brick Township, NJ 08723"
-    },
-    {
-      "state": "NJ",
-      "name": "British Swim School at LA Fitness East Brunswick",
-      "lat": 40.45255,
-      "lon": -74.39903,
-      "uncertainty_mi": 0.15,
-      "method": "census",
-      "address": "341 State Route 18, East Brunswick, NJ 08816"
-    },
-    {
-      "state": "NJ",
-      "name": "British Swim School at LA Fitness Howell",
-      "lat": 40.1289,
-      "lon": -74.21669,
-      "uncertainty_mi": 0.35,
-      "method": "census",
-      "address": "90 Lanes Mill Rd, Howell, NJ 07731"
-    },
-    {
-      "state": "NJ",
-      "name": "British Swim School at LA Fitness Toms River",
-      "lat": 39.98516,
-      "lon": -74.17912,
-      "uncertainty_mi": 0.45,
-      "method": "census",
-      "address": "1207 Hooper Ave, Toms River, NJ 08753"
     },
     {
       "state": "NJ",
@@ -202,15 +157,6 @@
     },
     {
       "state": "PA",
-      "name": "British Swim School at LA Fitness Cheltenham",
-      "lat": 40.07305,
-      "lon": -75.154,
-      "uncertainty_mi": 0.1,
-      "method": "official_address_point",
-      "address": "2401 W Cheltenham Ave Ste M3, Philadelphia, PA 19150"
-    },
-    {
-      "state": "PA",
       "name": "Goldfish Swim School - Langhorne",
       "lat": 40.18178,
       "lon": -74.87646,
@@ -244,99 +190,4310 @@
       "uncertainty_mi": 0.1,
       "method": "operator_pin",
       "address": "180 East Mill Rd. Oaks, PA 19456"
+    },
+    {
+      "state": "WI",
+      "name": "British Swim School at Baymont by Wyndham Mequon",
+      "lat": 43.2059291,
+      "lon": -87.9232916,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "10330 N Port Washington Road, Mequon, WI 53092"
+    },
+    {
+      "state": "TX",
+      "name": "British Swim School at Float Hockley",
+      "lat": 30.0459214,
+      "lon": -95.8569111,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "18610 Kermier Rd, Hockley, TX 77447"
+    },
+    {
+      "state": "PA",
+      "name": "British Swim School at Sleep Inn – Carlisle",
+      "lat": 40.1872644,
+      "lon": -77.1888227,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "5 E Garland Drive, Carlisle, PA 17013"
+    },
+    {
+      "state": "OH",
+      "name": "British Swim School at LA Fitness Crocker Park Westlake",
+      "lat": 41.4571276,
+      "lon": -81.9503276,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "131 Market St, Westlake, OH 44145"
+    },
+    {
+      "state": "KY",
+      "name": "British Swim School at Comfort Suites – Keeneland",
+      "lat": 38.0130021,
+      "lon": -84.5567882,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "3060 Fieldstone Way, Lexington, KY 40513"
+    },
+    {
+      "state": "CA",
+      "name": "British Swim School at 24 Hour Fitness – Laguna Sport",
+      "lat": 38.4392983,
+      "lon": -121.4188148,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "8785 Center Parkway, Sacramento, CA 95823"
+    },
+    {
+      "state": "WA",
+      "name": "British Swim School at 24 Hour Fitness – Columbia Tech Center",
+      "lat": 45.6143711,
+      "lon": -122.4964849,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "800 SE Tech Center Dr, Vancouver, WA 98683"
+    },
+    {
+      "state": "TN",
+      "name": "British Swim School at Covenant Health Center",
+      "lat": 35.8992363,
+      "lon": -84.1192772,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "270 Fort Sanders W Blvd, Knoxville, TN 37922"
+    },
+    {
+      "state": "FL",
+      "name": "British Swim School at Holiday Inn Express NW Pensacola",
+      "lat": 30.5186627,
+      "lon": -87.3116088,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "130 Loblolly Lane, Pensacola, FL 32526"
+    },
+    {
+      "state": "NY",
+      "name": "British Swim School at Holiday Inn – Hawthorne",
+      "lat": 41.09232,
+      "lon": -73.81602,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "20 Saw Mill River Rd, Hawthorne, NY 10532"
+    },
+    {
+      "state": "GA",
+      "name": "British Swim School at The Westin Buckhead Atlanta",
+      "lat": 33.848543,
+      "lon": -84.365372,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "3391 Peachtree Rd NE, Atlanta, GA 30326"
+    },
+    {
+      "state": "CA",
+      "name": "British Swim School at Embassy Suites Hilton – Santa Clara Silicon Valley",
+      "lat": 37.38407585,
+      "lon": -121.9784925,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "2885 Lakeside Dr, Santa Clara, CA 95054"
+    },
+    {
+      "state": "MI",
+      "name": "British Swim School at LA Fitness – St. Clair Shores",
+      "lat": 42.4513142,
+      "lon": -82.91683619999999,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "20701 E Eight Mile Rd, St Clair Shores, MI 48080"
+    },
+    {
+      "state": "CA",
+      "name": "British Swim School at 24 Hour Fitness in The Collection",
+      "lat": 34.2380405,
+      "lon": -119.1761223,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "400 Town Center Dr, Oxnard, CA 93036"
+    },
+    {
+      "state": "TX",
+      "name": "British Swim School at LA Fitness- Aliana Richmond",
+      "lat": 29.6630763,
+      "lon": -95.723004,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "19409 W BELLFORT ST, Richmond, TX 77407"
+    },
+    {
+      "state": "FL",
+      "name": "British Swim School at Pembroke Pines",
+      "lat": 26.03289,
+      "lon": -80.41067009999999,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "6861 SW 196th Ave Suite 405, Pembroke Pines, FL 33332"
+    },
+    {
+      "state": "FL",
+      "name": "British Swim School at LA Fitness – North Miami Beach",
+      "lat": 25.9446476,
+      "lon": -80.16924279999999,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "1580 NE Miami Gardens Drive, Miami, FL 33179"
+    },
+    {
+      "state": "FL",
+      "name": "British Swim School of Hialeah",
+      "lat": 25.9376612,
+      "lon": -80.2950221,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "5730 NW 183rd St, Hialeah, FL 33015"
+    },
+    {
+      "state": "FL",
+      "name": "British Swim School at LA Fitness – Doral",
+      "lat": 25.812187,
+      "lon": -80.3599451,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "10055 NW 41st Street, Miami, FL 33178"
+    },
+    {
+      "state": "PA",
+      "name": "British Swim School at Fairfield Inn & Suites by Marriott Mechanicsburg",
+      "lat": 40.2661701,
+      "lon": -77.04182877,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "503 Winding Creek Blvd, Mechanicsburg, PA 17050"
+    },
+    {
+      "state": "PA",
+      "name": "British Swim School at LA Fitness – Camp Hill",
+      "lat": 40.23503697,
+      "lon": -76.9366578,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "3321 E Trindle Road, Camp Hill, PA 17011"
+    },
+    {
+      "state": "PA",
+      "name": "British Swim School at Country Inn & Suites – Harrisburg",
+      "lat": 40.2773232,
+      "lon": -76.8193866,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "1025 Peiffers Ln, Harrisburg, PA 17109"
+    },
+    {
+      "state": "MA",
+      "name": "British Swim School at Wells Ave Newton",
+      "lat": 42.2921993,
+      "lon": -71.1952581,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "135 Wells Ave, Newton, MA 02459"
+    },
+    {
+      "state": "MA",
+      "name": "British Swim School at LA Fitness – Stoneham",
+      "lat": 42.4940083,
+      "lon": -71.10239039999999,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "121 Main St, Stoneham, MA 02180"
+    },
+    {
+      "state": "MA",
+      "name": "British Swim School at LA Fitness – Saugus",
+      "lat": 42.45027770000001,
+      "lon": -71.0251688,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "1450 Broadway, Saugus, MA 01906"
+    },
+    {
+      "state": "CA",
+      "name": "British Swim School at 24 Hour Fitness – Orange",
+      "lat": 33.79596661,
+      "lon": -117.8918204,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "3600 W Orangewood Ave, Orange, CA 92868"
+    },
+    {
+      "state": "CA",
+      "name": "British Swim School at 24 Hour Fitness – Garden Grove",
+      "lat": 33.79014375,
+      "lon": -117.9661568,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "9561 Chapman Ave, Garden Grove, CA 92841"
+    },
+    {
+      "state": "TN",
+      "name": "British Swim School at Staybridge Suites – Johnson City",
+      "lat": 36.3526061,
+      "lon": -82.3837257,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "10 Mark Twain Ct, Johnson City, TN 37604"
+    },
+    {
+      "state": "TN",
+      "name": "British Swim School at Holiday Inn Express & Suites – Kingsport",
+      "lat": 36.5056099,
+      "lon": -82.5504972,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "1217 Stewball Cir, Kingsport, TN 37660"
+    },
+    {
+      "state": "GA",
+      "name": "British Swim School at Henry County Aquatic Center",
+      "lat": 33.4250908,
+      "lon": -84.15807699999999,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "1177 Henry Parkway Connector, McDonough, GA 30253"
+    },
+    {
+      "state": "CT",
+      "name": "British Swim School at Hampton Inn and Suites by Hilton North Haven",
+      "lat": 41.3598858,
+      "lon": -72.8721157,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "700 Universal Drive North, North Haven, CT 06473"
+    },
+    {
+      "state": "CT",
+      "name": "British Swim School at Residence Inn by Marriott New Haven Hamden",
+      "lat": 41.3821061,
+      "lon": -72.90414369999999,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "2312 Whitney Avenue, Hamden, CT 06518"
+    },
+    {
+      "state": "CA",
+      "name": "British Swim School at 24 Hour Fitness Anaheim Gateway",
+      "lat": 33.8554124,
+      "lon": -117.9191657,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "1430 N Lemon Street, Anaheim, CA 92801"
+    },
+    {
+      "state": "TX",
+      "name": "British Swim School at 24 HR – Copperfield",
+      "lat": 29.8803563,
+      "lon": -95.6424069,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "15542 Fm 529, Houston, TX 77095"
+    },
+    {
+      "state": "IN",
+      "name": "British Swim School at Hancock Wellness Center – McCordsville",
+      "lat": 39.9059986,
+      "lon": -85.9200935,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "8505 N Clearview Dr, McCordsville, IN 46055"
+    },
+    {
+      "state": "TX",
+      "name": "British Swim School at Clear Lake Recreation Center",
+      "lat": 29.5605669,
+      "lon": -95.1200813,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "16511 Diana Ln, Houston, TX 77062"
+    },
+    {
+      "state": "GA",
+      "name": "British Swim School at Onelife Fitness – Holly Springs",
+      "lat": 34.1465463,
+      "lon": -84.514004,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "4512 Holly Springs Pkwy, Holly Springs, GA 30115"
+    },
+    {
+      "state": "FL",
+      "name": "British Swim School at LA Fitness – Valrico",
+      "lat": 27.9393011,
+      "lon": -82.2556985,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "1930 State Road 60 E, Valrico, FL 33594"
+    },
+    {
+      "state": "NJ",
+      "name": "British Swim School at Cliffside Park",
+      "lat": 40.82756990000001,
+      "lon": -73.9775966,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "700 Palisadium Dr, Cliffside Park, NJ 07010"
+    },
+    {
+      "state": "NJ",
+      "name": "British Swim School at Xchange Secaucus",
+      "lat": 40.7640185,
+      "lon": -74.0838579,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "6252 Riverside Station Blvd, Secaucus, NJ 07094"
+    },
+    {
+      "state": "NJ",
+      "name": "British Swim School at Winchester Gardens Maplewood",
+      "lat": 40.7269522,
+      "lon": -74.25375439999999,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "333 Elmwood Avenue, Maplewood, NJ 07040"
+    },
+    {
+      "state": "NJ",
+      "name": "British Swim School at PS27 Jersey City Heights",
+      "lat": 40.75417936,
+      "lon": -74.0504404,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "201 North St, Jersey City, NJ 07307"
+    },
+    {
+      "state": "NJ",
+      "name": "British Swim School at PS22 Jersey City Bergen-Lafayette",
+      "lat": 40.71382044,
+      "lon": -74.06147684,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "264 Van Horne St, Jersey City, NJ 07304"
+    },
+    {
+      "state": "NJ",
+      "name": "British Swim School at PS16 Jersey City Paulus Hook",
+      "lat": 40.7147698,
+      "lon": -74.0384347,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "96 Sussex Street, Jersey City, NJ 07302"
+    },
+    {
+      "state": "NJ",
+      "name": "British Swim School at Home2 Suites Newark",
+      "lat": 40.7095795,
+      "lon": -74.1714719,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "620 Rte 1 and 9 S, Newark, NJ 7114"
+    },
+    {
+      "state": "NJ",
+      "name": "British Swim School at JCC Bayonne",
+      "lat": 40.6822912,
+      "lon": -74.11092,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "1050 John F. Kennedy Blvd., Bayonne, NJ 07002"
+    },
+    {
+      "state": "NJ",
+      "name": "British Swim School at Fairfield Route 46",
+      "lat": 40.885783,
+      "lon": -74.28596999999999,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "461 US-46, Fairfield, NJ 07004"
+    },
+    {
+      "state": "NJ",
+      "name": "British Swim School at Clifton Sport & Fitness",
+      "lat": 40.8527281,
+      "lon": -74.155442,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "199 Scoles Avenue, Clifton, NJ 7012"
+    },
+    {
+      "state": "WA",
+      "name": "British Swim School at The Retreat at Bothell",
+      "lat": 47.7597641,
+      "lon": -122.1718602,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "18112 126th Ave NE, Bothell, WA 98011"
+    },
+    {
+      "state": "WA",
+      "name": "British Swim School at West Seattle Health Club",
+      "lat": 47.5679978,
+      "lon": -122.3674222,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "2629 SW Andover Street, Seattle, WA 98126"
+    },
+    {
+      "state": "WA",
+      "name": "British Swim School at LA Fitness – West Seattle",
+      "lat": 47.56134999,
+      "lon": -122.381896,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "3900 SW Alaska St, Seattle, WA 98116"
+    },
+    {
+      "state": "WA",
+      "name": "British Swim School at LA Fitness – Burien",
+      "lat": 47.469269,
+      "lon": -122.3409587,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "14905 4th Ave SW, Burien, WA 98166"
+    },
+    {
+      "state": "WA",
+      "name": "British Swim School at 24 Hour Fitness – Northgate",
+      "lat": 47.70802837,
+      "lon": -122.3228611,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "507 NE Northgate Way, Seattle, WA 98125"
+    },
+    {
+      "state": "WA",
+      "name": "British Swim School at 24 Hour Fitness – Lynnwood",
+      "lat": 47.82662937,
+      "lon": -122.2738775,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "18930 29th Ave W, Lynnwood, WA 98036"
+    },
+    {
+      "state": "WA",
+      "name": "British Swim School at 24 Hour Fitness – Bothell",
+      "lat": 47.7589503,
+      "lon": -122.1729289,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "18006 120th Ave NE, Bothell, WA 98011"
+    },
+    {
+      "state": "WA",
+      "name": "British Swim School at LA Fitness – Ballard",
+      "lat": 47.6625078,
+      "lon": -122.374855,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "1416 NW Ballard Way, Seattle, WA 98107"
+    },
+    {
+      "state": "NC",
+      "name": "British Swim School at Hampton Inn and Suites – Winston-Salem",
+      "lat": 36.1880287,
+      "lon": -80.27338139999999,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "309 Summit Square Ct, Winston-Salem, NC 27105"
+    },
+    {
+      "state": "TX",
+      "name": "British Swim School at LA Fitness – Center Palm Valley",
+      "lat": 30.520549,
+      "lon": -97.6567402,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "1000 North A.W. Grimes Blvd., Round Rock, TX 78665"
+    },
+    {
+      "state": "TX",
+      "name": "British Swim School at LA Fitness – Cedar Park",
+      "lat": 30.5193943,
+      "lon": -97.8387542,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "825 W. Whitestone Blvd., Cedar Park, TX 78613"
+    },
+    {
+      "state": "TX",
+      "name": "British Swim School at 24 Hour Fitness – West Houston",
+      "lat": 29.7343848,
+      "lon": -95.6045675,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "12553 Westheimer Rd, Houston, TX 77077"
+    },
+    {
+      "state": "TX",
+      "name": "British Swim School at EoS Fitness – Katy",
+      "lat": 29.76231399,
+      "lon": -95.84020329,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "1719 Spring Green Blvd, Katy, TX 77494"
+    },
+    {
+      "state": "CA",
+      "name": "British Swim School at Hilton Garden Inn LAX/El Segundo",
+      "lat": 33.9227071,
+      "lon": -118.3884228,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "2100 East Mariposa Ave, El Segundo, CA 90245"
+    },
+    {
+      "state": "CA",
+      "name": "British Swim School at Hampton Inn & Suites LAX El Segundo",
+      "lat": 33.92840290000001,
+      "lon": -118.3959902,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "888 North Pacific Coast Highway, El Segundo, CA 90245"
+    },
+    {
+      "state": "OR",
+      "name": "British Swim School at 24 Hour Fitness – Tanasbourne Super Sport",
+      "lat": 45.52787428,
+      "lon": -122.8373827,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "1265 NW Waterhouse Ave, Beaverton, OR 97006"
+    },
+    {
+      "state": "OR",
+      "name": "British Swim School at 24 Hour Fitness – Hillsboro",
+      "lat": 45.5002875,
+      "lon": -122.9197198,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "6095 SE Tualatin Valley Hwy, Hillsboro, OR 97123"
+    },
+    {
+      "state": "VA",
+      "name": "British Swim School at SpringHill Suites – Richmond Northwest",
+      "lat": 37.638523,
+      "lon": -77.5703754,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "9960 Independence Park Drive, Richmond, VA 23233"
+    },
+    {
+      "state": "VA",
+      "name": "British Swim School at Gold’s Gym – Westchester Commons",
+      "lat": 37.51709279,
+      "lon": -77.69379638,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "345 Schofield Dr, Midlothian, VA 23113"
+    },
+    {
+      "state": "FL",
+      "name": "British Swim School of Wellington",
+      "lat": 26.6336918,
+      "lon": -80.2277833,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "3141 Fortune Way, Units 21 & 22, Wellington, FL 33414"
+    },
+    {
+      "state": "PA",
+      "name": "British Swim School at Courtyard Marriott – Washington / Meadowlands",
+      "lat": 40.2186525,
+      "lon": -80.2091336,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "1800 Tanger Blvd, Washington, PA 15301"
+    },
+    {
+      "state": "PA",
+      "name": "British Swim School at Fairfield Inn & Suites – Washington Casino Area",
+      "lat": 40.22157572,
+      "lon": -80.20843116,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "451 Race Track Rd, Washington, PA 15301"
+    },
+    {
+      "state": "UT",
+      "name": "British Swim School at EoS Fitness – Sandy",
+      "lat": 40.5628993,
+      "lon": -111.8506171,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "10365 S 1300 E, Sandy, UT 84094"
+    },
+    {
+      "state": "UT",
+      "name": "British Swim School at EoS Fitness – Syracuse / Clearfield",
+      "lat": 41.08829490000001,
+      "lon": -112.0491228,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "1207 W 1700 S, Syracuse, UT 84075"
+    },
+    {
+      "state": "UT",
+      "name": "British Swim School at Embassy Suites – South Jordan / Sandy",
+      "lat": 40.5644942,
+      "lon": -111.9026275,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "10333 S Jordan Gateway, South Jordan, UT 84095"
+    },
+    {
+      "state": "UT",
+      "name": "British Swim School at Northern Utah Dermatology – Syracuse / West Point",
+      "lat": 41.10301703,
+      "lon": -112.0651256,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "736 S 2000 W, Syracuse, UT 84075"
+    },
+    {
+      "state": "UT",
+      "name": "British Swim School at EoS Fitness – Bountiful / North Salt Lake",
+      "lat": 40.8631737,
+      "lon": -111.893655,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "2399 S Main Street, Bountiful, UT 84010"
+    },
+    {
+      "state": "MD",
+      "name": "British Swim School at LA Fitness – Waldorf / St. Charles",
+      "lat": 38.62955941,
+      "lon": -76.91067109,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "2916 Festival Way, Waldorf, MD 20601"
+    },
+    {
+      "state": "OR",
+      "name": "British Swim School at 24 Hour Fitness – Portland McLoughlin",
+      "lat": 45.4893598,
+      "lon": -122.6521394,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "4546 SE McLoughlin Blvd, Portland, OR 97202"
+    },
+    {
+      "state": "WA",
+      "name": "British Swim School at Hampton Inn & Suites",
+      "lat": 45.6192391,
+      "lon": -122.5252531,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "315 SE Olympia Dr, Vancouver, WA 98684"
+    },
+    {
+      "state": "WA",
+      "name": "British Swim School of Vancouver",
+      "lat": 45.6005644,
+      "lon": -122.5077596,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "2911 SE Village Loop, Vancouver, WA 98683"
+    },
+    {
+      "state": "CA",
+      "name": "British Swim School at Hayward",
+      "lat": 37.6537063,
+      "lon": -122.0914271,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "24727 Amador St, Hayward, CA 94544"
+    },
+    {
+      "state": "CA",
+      "name": "British Swim School at San Leandro",
+      "lat": 37.7023726,
+      "lon": -122.1440515,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "567 Floresta Blvd, San Leandro, CA 94578"
+    },
+    {
+      "state": "CA",
+      "name": "British Swim School at Manteca",
+      "lat": 37.81153200000001,
+      "lon": -121.2154132,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "1090 N Main St, Manteca, CA 95336, Manteca, CA 95336"
+    },
+    {
+      "state": "CA",
+      "name": "British Swim School at Tracy",
+      "lat": 37.7329006,
+      "lon": -121.4747159,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "3200 Jaguar Run, Tracy, CA 95377"
+    },
+    {
+      "state": "CA",
+      "name": "British Swim School at Livermore",
+      "lat": 37.69947270000001,
+      "lon": -121.8145344,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "2650 Kitty Hawk Road, Livermore, CA 94551"
+    },
+    {
+      "state": "CA",
+      "name": "British Swim School at Pleasanton",
+      "lat": 37.69796030000001,
+      "lon": -121.8989057,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "4770 Willow Rd, Pleasanton, CA 94588"
+    },
+    {
+      "state": "CA",
+      "name": "British Swim School at San Ramon",
+      "lat": 37.7740754,
+      "lon": -121.9697063,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "4450 Norris Canyon Rd, San Ramon, CA 94583"
+    },
+    {
+      "state": "FL",
+      "name": "British Swim School at LA Fitness – St. Lucie West Blvd",
+      "lat": 27.31792215,
+      "lon": -80.39079755,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "1367 St. Lucie W Blvd, Port St. Lucie, FL 34986"
+    },
+    {
+      "state": "TX",
+      "name": "British Swim School at 24 Hour Fitness – The Woodlands",
+      "lat": 30.16631027,
+      "lon": -95.46213372,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "1800 Lake Woodlands Dr, The Woodlands, TX 77380"
+    },
+    {
+      "state": "AZ",
+      "name": "British Swim School at EoS Fitness – Ocotillo and S. Gilbert",
+      "lat": 33.2455602,
+      "lon": -111.7880343,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "4185 S Gilbert Rd., Chandler, AZ 85249"
+    },
+    {
+      "state": "AZ",
+      "name": "British Swim School at EoS Fitness – Chandler – Ray and Rural",
+      "lat": 33.3179368,
+      "lon": -111.9271907,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "4949 W Ray Rd, Chandler, AZ 85226"
+    },
+    {
+      "state": "AZ",
+      "name": "British Swim School at EoS Fitness – Gilbert – S. Higley and Pecos",
+      "lat": 33.2909459,
+      "lon": -111.7228989,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "3300 S Higley Road, Gilbert, AZ 85297"
+    },
+    {
+      "state": "FL",
+      "name": "British Swim School at EoS Fitness – Carrollwood",
+      "lat": 28.0819315,
+      "lon": -82.5401006,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "5320 Erlich Road, Tampa, FL 33624"
+    },
+    {
+      "state": "FL",
+      "name": "British Swim School at LA Fitness – West Hillsborough",
+      "lat": 28.0099914,
+      "lon": -82.61013779999999,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "11252 West Hillsborough Ave, Tampa, FL 33635"
+    },
+    {
+      "state": "FL",
+      "name": "British Swim School at LA Fitness – South Tampa",
+      "lat": 27.9416443,
+      "lon": -82.5060974,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "301 South Dale Mabry Hwy, Tampa, FL 33609"
+    },
+    {
+      "state": "FL",
+      "name": "British Swim School at LA Fitness – Tyrone Square",
+      "lat": 27.79110875,
+      "lon": -82.73632666,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "7044 22nd Ave N, St. Petersburg, FL 33710"
+    },
+    {
+      "state": "FL",
+      "name": "British Swim School at LA Fitness – Missouri Ave",
+      "lat": 27.9296284,
+      "lon": -82.7891678,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "1229 Missouri Ave N, Largo, FL 33770"
+    },
+    {
+      "state": "FL",
+      "name": "British Swim School at LA Fitness – Gulf to Bay",
+      "lat": 27.961783,
+      "lon": -82.7488654,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "2134 Gulf to Bay Blvd, Clearwater, FL 33765"
+    },
+    {
+      "state": "FL",
+      "name": "British Swim School at LA Fitness – East Bay Dr",
+      "lat": 27.9181523,
+      "lon": -82.7313846,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "5320 E Bay Dr, Clearwater, FL 33764"
+    },
+    {
+      "state": "SC",
+      "name": "British Swim School at Fiddleback (Hewing Farms Residents Only)",
+      "lat": 33.0497331,
+      "lon": -80.1156235,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "256 Fiddleback Drive, Summerville, SC 29486"
+    },
+    {
+      "state": "SC",
+      "name": "British Swim School at The Lido – Goose Creek",
+      "lat": 33.0311544,
+      "lon": -80.02130729999999,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "208 Donatella Drive, Goose Creek, SC 29445"
+    },
+    {
+      "state": "ID",
+      "name": "British Swim School at College of Idaho",
+      "lat": 43.65506509999999,
+      "lon": -116.6766744,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "2112 Cleveland Blvd, Caldwell, ID 83605"
+    },
+    {
+      "state": "MA",
+      "name": "British Swim School at Hart Center Pool at the Luth Athletic Complex",
+      "lat": 42.2367466,
+      "lon": -71.8101878,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "1 College Street, Worcester, MA 01610"
+    },
+    {
+      "state": "MA",
+      "name": "British Swim School at Soccer Asylum – Sport Performance Center",
+      "lat": 42.3052845,
+      "lon": -71.9244591,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "603 Pleasant Street, Paxton, MA 01612"
+    },
+    {
+      "state": "CA",
+      "name": "British Swim School of Richmond",
+      "lat": 37.98457684,
+      "lon": -122.3172711,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "4100 Klose Way, Richmond, CA 94806"
+    },
+    {
+      "state": "CA",
+      "name": "British Swim School at 24 Hour Fitness – Walnut Creek Super-Sport Gym",
+      "lat": 37.92472438,
+      "lon": -122.0616366,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "2800 N. Main St., Walnut Creek, CA 94597"
+    },
+    {
+      "state": "CA",
+      "name": "British Swim School at 24 Hour Fitness – El Cerrito Super-Sport Gym",
+      "lat": 37.91233495,
+      "lon": -122.3077535,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "10636 San Pablo Ave, El Cerrito, CA 94530"
+    },
+    {
+      "state": "IL",
+      "name": "British Swim School at Crowne Plaza Burr Ridge",
+      "lat": 41.7534432,
+      "lon": -87.9214268,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "300 S Frontage Rd, Burr Ridge, IL 60527"
+    },
+    {
+      "state": "MA",
+      "name": "British Swim School at Fairfield Inn and Suites – Milford",
+      "lat": 42.161692,
+      "lon": -71.50656169999999,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "1 Fortune Boulevard, Milford, MA 01757"
+    },
+    {
+      "state": "MA",
+      "name": "British Swim School at DoubleTree Hilton – Milford",
+      "lat": 42.1515016,
+      "lon": -71.4878233,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "11 Beaver St, Milford, MA 01757"
+    },
+    {
+      "state": "MO",
+      "name": "British Swim School at The Heights – St. Louis",
+      "lat": 38.62899274,
+      "lon": -90.33109477,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "8001 Dale Ave, St. Louis, MO 63117"
+    },
+    {
+      "state": "MO",
+      "name": "British Swim School at Pallottine Retreat & Conference Center – Florissant",
+      "lat": 38.83018334,
+      "lon": -90.28489611,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "15270 Old Halls Ferry Rd, Florissant, MO 63034"
+    },
+    {
+      "state": "MO",
+      "name": "British Swim School at Laclede Groves – St. Louis",
+      "lat": 38.5766411,
+      "lon": -90.33983593,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "723 S Laclede Station Rd, St Louis, MO 63119"
+    },
+    {
+      "state": "MO",
+      "name": "British Swim School at The J Chesterfield",
+      "lat": 38.6608875,
+      "lon": -90.5828019,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "16801 Baxter Rd 63005, Chesterfield, MO 63005"
+    },
+    {
+      "state": "MO",
+      "name": "British Swim School at Cape Albeon",
+      "lat": 38.56526608,
+      "lon": -90.47849626,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "3380 Lake Bend Dr, Valley Park, MO 63088"
+    },
+    {
+      "state": "FL",
+      "name": "British Swim School at LA Fitness – North Wickham Road",
+      "lat": 28.1464155,
+      "lon": -80.66963141,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "2447 N Wickham Rd #102, West Melbourne, FL 32935"
+    },
+    {
+      "state": "FL",
+      "name": "British Swim School at LA Fitness – Palm Bay",
+      "lat": 28.03702943,
+      "lon": -80.65382597,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "4454 Hollywood Blvd, West Melbourne, FL 32904"
+    },
+    {
+      "state": "FL",
+      "name": "British Swim School at Holiday Inn Express St Augustine – Vilano Beach",
+      "lat": 29.9169828,
+      "lon": -81.2941203,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "140 Vilano Road, St. Augustine, FL 32084"
+    },
+    {
+      "state": "FL",
+      "name": "British Swim School at LA Fitness – Jacksonville-Old Augustine",
+      "lat": 30.1705905,
+      "lon": -81.60504279999999,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "11250 Old St. Augustine Road, Jacksonville, FL 32257"
+    },
+    {
+      "state": "OR",
+      "name": "British Swim School at 24 Hour Fitness – Gladstone",
+      "lat": 45.3755463,
+      "lon": -122.5999543,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "465 W. Arlington Street, Gladstone, OR 97027"
+    },
+    {
+      "state": "NY",
+      "name": "British Swim School at Hilton Garden Inn – Dobbs Ferry",
+      "lat": 41.0034273,
+      "lon": -73.8579129,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "201 Ogden Ave, Dobbs Ferry, NY 10522"
+    },
+    {
+      "state": "WA",
+      "name": "British Swim School at LA Fitness – Auburn",
+      "lat": 47.3201064,
+      "lon": -122.224164,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "1347 Auburn Way North, Auburn, WA 98002"
+    },
+    {
+      "state": "WA",
+      "name": "British Swim School at LA Fitness – Covington",
+      "lat": 47.3565879,
+      "lon": -122.1118279,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "27245 172nd Avenue SE, Covington, WA 98042"
+    },
+    {
+      "state": "FL",
+      "name": "British Swim School at LA Fitness – Waterford Lakes",
+      "lat": 28.5569742,
+      "lon": -81.20340146,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "815 Alafaya Trail, Orlando, FL 32828"
+    },
+    {
+      "state": "FL",
+      "name": "British Swim School at Hunters Creek",
+      "lat": 28.3807999,
+      "lon": -81.4060904,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "12700 South Orange Blossom Trail, Orlando, FL 32837"
+    },
+    {
+      "state": "FL",
+      "name": "British Swim School at Lake Nona",
+      "lat": 28.3787131,
+      "lon": -81.24136519999999,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "12922 Sunstone Ave, Orlando, FL 32832"
+    },
+    {
+      "state": "GA",
+      "name": "British Swim School at LA Fitness – College Park",
+      "lat": 33.5817652,
+      "lon": -84.47173409999999,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "6385 Old National Highway, Atlanta, GA 30349"
+    },
+    {
+      "state": "CA",
+      "name": "British Swim School at 24 Hour Fitness Woodland Hills at Topanga Village",
+      "lat": 34.1835937,
+      "lon": -118.604864,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "6220 North Topanga Blvd, Woodlands Hills, CA 91367"
+    },
+    {
+      "state": "FL",
+      "name": "British Swim School of Pembroke Pines",
+      "lat": 26.0125759,
+      "lon": -80.2497416,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "350 N University Dr, Pembroke Pines, FL 33024"
+    },
+    {
+      "state": "TN",
+      "name": "British Swim School at National Fitness Center – Morristown",
+      "lat": 36.20838342,
+      "lon": -83.31845667,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "1950 W Andrew Johnson Hwy, Morristown, TN 37814"
+    },
+    {
+      "state": "TN",
+      "name": "British Swim School at National Fitness Center – North Knoxville",
+      "lat": 36.02723764,
+      "lon": -83.92204134,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "3030 Tazewell Pk, Knoxville, TN 37918"
+    },
+    {
+      "state": "TN",
+      "name": "British Swim School at National Fitness Center – Signature Club",
+      "lat": 35.9263765,
+      "lon": -84.06495559999999,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "8511 Walbrook Drive, Knoxville, TN 37923"
+    },
+    {
+      "state": "TN",
+      "name": "British Swim School at National Fitness Center – Oak Ridge",
+      "lat": 36.02555284,
+      "lon": -84.23112005,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "750 Briarcliff Ave, Oak Ridge, TN 37830"
+    },
+    {
+      "state": "TN",
+      "name": "British Swim School at National Fitness Center – Maryville",
+      "lat": 35.73700666,
+      "lon": -83.98958386,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "1644 W Broadway Ave, Maryville, TN 37801"
+    },
+    {
+      "state": "TN",
+      "name": "British Swim School at National Fitness Center – Sevierville",
+      "lat": 35.8652916,
+      "lon": -83.5422473,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "950 Dolly Parton Parkway, Sevierville, TN 37862"
+    },
+    {
+      "state": "MD",
+      "name": "British Swim School at LA Fitness – Hyattsville",
+      "lat": 38.965928,
+      "lon": -76.95529069999999,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "2970 Belcrest Center Dr, Hyattsville, MD 20782"
+    },
+    {
+      "state": "CA",
+      "name": "British Swim School at Pinehurst Cabana Club",
+      "lat": 37.2727116,
+      "lon": -121.8686025,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "886 Lewiston Dr, San Jose, CA 95136"
+    },
+    {
+      "state": "CA",
+      "name": "British Swim School at 24 Hour Fitness – Santa Teresa",
+      "lat": 37.23620418,
+      "lon": -121.8019688,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "6223 Santa Teresa Blvd, San Jose, CA 95119"
+    },
+    {
+      "state": "CA",
+      "name": "British Swim School at 24 Hour Fitness – Santa Cruz",
+      "lat": 36.98262152,
+      "lon": -122.0092174,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "1261 Soquel Ave, Santa Cruz, CA 95062"
+    },
+    {
+      "state": "CA",
+      "name": "British Swim School at 24 Hour Fitness – Capitol Expressway San Jose",
+      "lat": 37.3130064,
+      "lon": -121.810085,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "2920 Aborn Sq, San Jose, CA 95121"
+    },
+    {
+      "state": "CA",
+      "name": "British Swim School at 24 Hour Fitness – Auto Mall Parkway",
+      "lat": 37.509246,
+      "lon": -121.9581764,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "4500 Auto Mall Pkwy, Fremont, CA 94538"
+    },
+    {
+      "state": "CA",
+      "name": "British Swim School at 24 Hour Fitness – McKee Road East Side San Jose",
+      "lat": 37.36721981,
+      "lon": -121.8501576,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "2323 McKee Rd, San Jose, CA 95116"
+    },
+    {
+      "state": "CA",
+      "name": "British Swim School at 24 Hour Fitness – Eastridge San Jose",
+      "lat": 37.3251627,
+      "lon": -121.8133422,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "2200 Eastridge Loop Suite 1428, San Jose, CA 95122"
+    },
+    {
+      "state": "CA",
+      "name": "British Swim School at 24 Hour Fitness – Newpark Mall",
+      "lat": 37.52289436,
+      "lon": -122.0011521,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "2086 Newpark Mall Rd Ste 1001, Newark, CA 94560"
+    },
+    {
+      "state": "NJ",
+      "name": "British Swim School at Bethany Community Center",
+      "lat": 40.9926268,
+      "lon": -74.06085949999999,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "605 Pascack Rd, Township of Washington, NJ 07676"
+    },
+    {
+      "state": "NY",
+      "name": "British Swim School at New York Sports Club – Garnerville",
+      "lat": 41.20087232,
+      "lon": -74.00679375,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "20 W Ramapo Rd, Garnerville, NY 10923"
+    },
+    {
+      "state": "NJ",
+      "name": "British Swim School at LA Fitness – Paramus",
+      "lat": 40.9356038,
+      "lon": -74.0689331,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "240 Rt 17 N, Paramus, NJ 07652"
+    },
+    {
+      "state": "NJ",
+      "name": "British Swim School at 24 HR Fitness – Englewood Cliffs",
+      "lat": 40.87057875,
+      "lon": -73.95702503,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "150 Sylvan Ave, Englewood Cliffs, NJ 07632"
+    },
+    {
+      "state": "NY",
+      "name": "British Swim School at Rockland Community College",
+      "lat": 41.13452717,
+      "lon": -74.08625278,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "145 College Rd, Suffern, NY 10901"
+    },
+    {
+      "state": "NY",
+      "name": "British Swim School at 24 HR Fitness – Nanuet Super Sport",
+      "lat": 41.09563771,
+      "lon": -74.01736062,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "5205 Fashion Drive, Nanuet, NY 10954"
+    },
+    {
+      "state": "WI",
+      "name": "British Swim School at Quality Inn Edgerton",
+      "lat": 42.8349014,
+      "lon": -89.02398649999999,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "11102 North Goede Road, Edgerton, WI 53534"
+    },
+    {
+      "state": "WI",
+      "name": "British Swim School at Tru by Hilton – Janesville",
+      "lat": 42.7153689,
+      "lon": -88.98693709999999,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "2702 Pontiac Place, Janesville, WI 53545"
+    },
+    {
+      "state": "NY",
+      "name": "British Swim School at St. Ann’s Community at Chapel Oaks",
+      "lat": 43.1950165,
+      "lon": -77.5784195,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "1550 Portland Ave, Rochester, NY 14621"
+    },
+    {
+      "state": "NY",
+      "name": "British Swim School at Valley Manor",
+      "lat": 43.14844790000001,
+      "lon": -77.5624201,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "1570 East Ave, Rochester, NY 14610"
+    },
+    {
+      "state": "NY",
+      "name": "British Swim School at St. John Meadows",
+      "lat": 43.1221967,
+      "lon": -77.5999083,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "1 Johnsarbor Dr. W, Rochester, NY 14620"
+    },
+    {
+      "state": "VA",
+      "name": "British Swim School at Sweet Briar College",
+      "lat": 37.554684,
+      "lon": -79.0805646,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "134 Chapel Road, Sweet Briar, VA 24595"
+    },
+    {
+      "state": "VA",
+      "name": "British Swim School at Brandon Oaks",
+      "lat": 37.2626554,
+      "lon": -80.01169259999999,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "3804 Brandon Ave SW, Roanoke, VA 24018"
+    },
+    {
+      "state": "VA",
+      "name": "British Swim School at Randolph College",
+      "lat": 37.43762330000001,
+      "lon": -79.1697538,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "139 Norfolk Ave, Lynchburg, VA 24503"
+    },
+    {
+      "state": "VA",
+      "name": "British Swim School of Roanoke",
+      "lat": 37.316604,
+      "lon": -79.9559979,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "5002 Airport Rd NW, Roanoke, VA 24012"
+    },
+    {
+      "state": "VA",
+      "name": "British Swim School at The Glebe",
+      "lat": 37.4211898,
+      "lon": -79.91420169999999,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "200 Glebe Rd, Daleville, VA 24083"
+    },
+    {
+      "state": "CA",
+      "name": "British Swim School at 24 Hour Fitness – Moreno Valley",
+      "lat": 33.9367705,
+      "lon": -117.2752353,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "12660 Day St., Moreno Valley, CA 92553"
+    },
+    {
+      "state": "CA",
+      "name": "British Swim School at 24 Hour Fitness – Riverside",
+      "lat": 33.9356738,
+      "lon": -117.4061952,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "3490 Madison St, Riverside, CA 92504"
+    },
+    {
+      "state": "NV",
+      "name": "British Swim School at Sports West Athletic Club",
+      "lat": 39.5085132,
+      "lon": -119.8067313,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "1575 S Virginia St, Reno, NV 89502"
+    },
+    {
+      "state": "NV",
+      "name": "British Swim School at Plaza Resort Club Hotel",
+      "lat": 39.52597472,
+      "lon": -119.8157434,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "121 West St, Reno, NV 89501"
+    },
+    {
+      "state": "NC",
+      "name": "British Swim School at Clarion Pointe",
+      "lat": 35.98407359999999,
+      "lon": -78.5392796,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "12401 Wake Union Church Rd, Wake Forest, NC 27587"
+    },
+    {
+      "state": "NC",
+      "name": "British Swim School at Celebration at Six Forks",
+      "lat": 35.8797996,
+      "lon": -78.6473626,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "7337 Six Forks Rd, Raleigh, NC 27615"
+    },
+    {
+      "state": "CA",
+      "name": "British Swim School at 24 Hour Fitness – Walnut",
+      "lat": 34.0255256,
+      "lon": -117.8356303,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "21560 Valley Blvd, City of Industry, CA 91789"
+    },
+    {
+      "state": "CA",
+      "name": "British Swim School at 24 Hour Fitness – Glendora Sport",
+      "lat": 34.1166453,
+      "lon": -117.8348034,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "1357 E. Gladstone St., Glendora, CA 91741"
+    },
+    {
+      "state": "PA",
+      "name": "British Swim School at LA Fitness – Bridgeville",
+      "lat": 40.3683049,
+      "lon": -80.10586649999999,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "1155 Washington Pike, Bridgeville, PA 15017"
+    },
+    {
+      "state": "PA",
+      "name": "British Swim School at Aqua Active at Woodlands Foundation – Wexford",
+      "lat": 40.6430968647892,
+      "lon": -80.07937014907378,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "134 Shenot Road, Wexford, PA 15090"
+    },
+    {
+      "state": "PA",
+      "name": "British Swim School at Residence Inn – Monroeville",
+      "lat": 40.431658,
+      "lon": -79.8114445,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "3455 William Penn Hwy, Pittsburgh, PA 15235"
+    },
+    {
+      "state": "PA",
+      "name": "British Swim School at St. Barnabas Crystal Conservatories – Valencia",
+      "lat": 40.6747887,
+      "lon": -79.9895022,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "100 Conservatories Court, Valencia, PA 16059"
+    },
+    {
+      "state": "PA",
+      "name": "British Swim School at DoubleTree by Hilton – Moon",
+      "lat": 40.50943289,
+      "lon": -80.2243448,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "8402 University Blvd, Moon Twp, PA 15108"
+    },
+    {
+      "state": "PA",
+      "name": "British Swim School at Hyatt House – Shadyside",
+      "lat": 40.45699460000001,
+      "lon": -79.93898899999999,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "5335 Baum Blvd, Pittsburgh, PA 15224"
+    },
+    {
+      "state": "PA",
+      "name": "British Swim School at Woodlands Foundation – Wexford",
+      "lat": 40.6430989,
+      "lon": -80.07940769999999,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "134 Shenot Road, Wexford, PA 15090"
+    },
+    {
+      "state": "PA",
+      "name": "British Swim School at Kingsley Association – East Liberty",
+      "lat": 40.4614258,
+      "lon": -79.91529,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "6435 Frankstown Avenue, Pittsburgh, PA 15206"
+    },
+    {
+      "state": "PA",
+      "name": "British Swim School at Wildwood-Hampton Township",
+      "lat": 40.59291134,
+      "lon": -79.97468747,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "2344 Wildwood Rd, Gibsonia, PA 15044"
+    },
+    {
+      "state": "TX",
+      "name": "British Swim School at LA Fitness – Pearland",
+      "lat": 29.5550851,
+      "lon": -95.2656273,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "2850 Pearland Pkwy, Pearland, TX 77581"
+    },
+    {
+      "state": "TX",
+      "name": "British Swim School at 24 Hour Fitness – Pearland Super Sport",
+      "lat": 29.558062,
+      "lon": -95.3749353,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "10011 Broadway St Suite 107, Pearland, TX 77584"
+    },
+    {
+      "state": "CA",
+      "name": "British Swim School at 24 Hour Fitness – Mountain View",
+      "lat": 37.4020705,
+      "lon": -122.1091901,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "550 Showers Drive, Mounatin View, CA 94040"
+    },
+    {
+      "state": "CA",
+      "name": "British Swim School at Kona Kai Swim and Racquet Club",
+      "lat": 37.3347054,
+      "lon": -122.0013257,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "680 Hubbard Ave, Santa Clara, CA 95051"
+    },
+    {
+      "state": "CA",
+      "name": "British Swim School at 24 Hour Fitness – Redwood City",
+      "lat": 37.4874342,
+      "lon": -122.2110519,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "1050 Broadway, Redwood City, CA 94063"
+    },
+    {
+      "state": "CA",
+      "name": "British Swim School at 24 Hour Fitness – Sunnyvale",
+      "lat": 37.3644608,
+      "lon": -122.0308257,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "762 Sunnyvale Saratoga Road, Sunnyvale, CA 94087"
+    },
+    {
+      "state": "FL",
+      "name": "British Swim School at LA Fitness – Donald Ross Road",
+      "lat": 26.8806245,
+      "lon": -80.1153061,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "5260 Donald Ross Rd, Palm Beach Gardens, FL 33418"
+    },
+    {
+      "state": "IL",
+      "name": "British Swim School at LA Fitness – Lake Zurich",
+      "lat": 42.1835192,
+      "lon": -88.0901386,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "825 S Rand Rd, Lake Zurich, IL 60047"
+    },
+    {
+      "state": "IL",
+      "name": "British Swim School at Grand at Twin Lakes",
+      "lat": 42.1021223,
+      "lon": -88.02086899999999,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "920 E Northwest Highway, Palatine, IL 60074"
+    },
+    {
+      "state": "MD",
+      "name": "British Swim School at Holiday Inn Express & Suites – Owings Mills",
+      "lat": 39.4321818,
+      "lon": -76.8153748,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "11509 Red Run Blvd, Owings Mills, MD 21117"
+    },
+    {
+      "state": "UT",
+      "name": "British Swim School at EoS Fitness – University Pkwy",
+      "lat": 40.2722019,
+      "lon": -111.6939316,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "52 E. University Parkway, Orem, UT 84058"
+    },
+    {
+      "state": "IL",
+      "name": "British Swim School at LA Fitness – Lyons",
+      "lat": 41.8193663,
+      "lon": -87.8040734,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "3940 S Harlem Ave, Lyons, IL 60534"
+    },
+    {
+      "state": "IL",
+      "name": "British Swim School at Oakbrook Terrace/Villa Park",
+      "lat": 41.8604868,
+      "lon": -87.9771521,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "10 E Roosevelt Rd, Villa Park, IL 60181"
+    },
+    {
+      "state": "IL",
+      "name": "British Swim School at Residence Inn – Chicago Midway",
+      "lat": 41.7716141,
+      "lon": -87.74627916,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "6638 S Cicero Ave, Chicago, IL 60638"
+    },
+    {
+      "state": "IL",
+      "name": "British Swim School at LA Fitness – Oak Lawn",
+      "lat": 41.71965216,
+      "lon": -87.72337039,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "4081 W 95th St, Oak Lawn, IL 60453"
+    },
+    {
+      "state": "MI",
+      "name": "British Swim School at Fairfield Inn – Farmington Hills",
+      "lat": 42.4978495,
+      "lon": -83.3553001,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "27777 Stansbury Blvd., Farmington Hills, MI 48334"
+    },
+    {
+      "state": "MI",
+      "name": "British Swim School at Residence Inn – Novi",
+      "lat": 42.492755,
+      "lon": -83.4878035,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "27477 Cabaret Drive, Novi, MI 48377"
+    },
+    {
+      "state": "MI",
+      "name": "British Swim School at Holiday Inn Express – Wixom",
+      "lat": 42.50016362,
+      "lon": -83.53341657,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "48953 Alpha Dr., Wixom, MI 48393"
+    },
+    {
+      "state": "TX",
+      "name": "British Swim School at 24 HR Fitness – Houston Heights",
+      "lat": 29.8025901,
+      "lon": -95.4284041,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "1513 W 18th St, Houston, TX 77008"
+    },
+    {
+      "state": "TX",
+      "name": "British Swim School at LA Fitness – Houston N Shepherd at 43rd",
+      "lat": 29.82897327,
+      "lon": -95.40970909,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "4412 N Shepherd Dr, Houston, TX 77018"
+    },
+    {
+      "state": "TX",
+      "name": "British Swim School at LA Fitness – Houston Yale and Katy Freeway",
+      "lat": 29.77515615,
+      "lon": -95.40028246,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "195 Yale St, Houston, TX 77007"
+    },
+    {
+      "state": "PA",
+      "name": "British Swim School at LA Fitness Cheltenham",
+      "lat": 40.07329615,
+      "lon": -75.15484472,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "2401 Cheltenham Avenue Ste M3, Cheltenham, PA 19150"
+    },
+    {
+      "state": "FL",
+      "name": "British Swim School at EoS Fitness – Orlando",
+      "lat": 28.6153284,
+      "lon": -81.4776072,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "5732 N Hiawassee Rd, Orlando, FL 32810"
+    },
+    {
+      "state": "FL",
+      "name": "British Swim School at LA Fitness Altamonte Springs at Montgomery",
+      "lat": 28.68580139,
+      "lon": -81.40352299,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "1074 Montgomery Road Suite A, Altamonte Springs, FL 32714"
+    },
+    {
+      "state": "TX",
+      "name": "British Swim School at 24 Hour Fitness – Castle Hills",
+      "lat": 33.0650332,
+      "lon": -96.8822127,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "4866 TX-121, Lewisville, TX 75056"
+    },
+    {
+      "state": "TX",
+      "name": "British Swim School at LA Fitness – Highland Village",
+      "lat": 33.07599616,
+      "lon": -97.08052715,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "3198 Justin Rd FM 407, Highland Village, TX 75077"
+    },
+    {
+      "state": "TX",
+      "name": "British Swim School at LA Fitness – Denton",
+      "lat": 33.19737591,
+      "lon": -97.09404787,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "1350 S Loop 288, Denton, TX 76205"
+    },
+    {
+      "state": "DE",
+      "name": "British Swim School at Newark Senior Center",
+      "lat": 39.6752605,
+      "lon": -75.7312089,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "200 Whitechapel Drive, Newark, DE 19713"
+    },
+    {
+      "state": "DE",
+      "name": "British Swim School at Modern Maturity Center – Dover",
+      "lat": 39.1602706,
+      "lon": -75.5473213,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "1121 Forrest Ave., Dover, DE 19904"
+    },
+    {
+      "state": "DE",
+      "name": "British Swim School at LA Fitness – Bear",
+      "lat": 39.63400526,
+      "lon": -75.65794349,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "900 Eden Circle, Bear, DE 19701"
+    },
+    {
+      "state": "IL",
+      "name": "British Swim School at Hampton Inn and Suites – Rosemont",
+      "lat": 41.9927879,
+      "lon": -87.86225979999999,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "9480 W Higgins Rd, Rosemont, IL 60018"
+    },
+    {
+      "state": "IL",
+      "name": "British Swim School at LA Fitness Chicago – Foster",
+      "lat": 41.97443536,
+      "lon": -87.74600381,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "4705 W Foster Ave, Chicago, IL 60630"
+    },
+    {
+      "state": "MD",
+      "name": "British Swim School at Harford Community College",
+      "lat": 39.55897787,
+      "lon": -76.28425359,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "401 Thomas Run Rd, Bel Air, MD 21015"
+    },
+    {
+      "state": "MD",
+      "name": "British Swim School at Onelife Fitness – Hunt Valley",
+      "lat": 39.49797385,
+      "lon": -76.65546507,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "126 Shawan Rd Suite 300, Cockeysville, MD 21030"
+    },
+    {
+      "state": "MD",
+      "name": "British Swim School at LA Fitness- Perry Hall",
+      "lat": 39.3737438,
+      "lon": -76.5086724,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "7927 BELAIR RD NOTTINGHAM, Nottingham, MD 21236"
+    },
+    {
+      "state": "MD",
+      "name": "British Swim School at LA Fitness – Towson",
+      "lat": 39.4002709,
+      "lon": -76.6028182,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "435 York Road, Towson, MD 21204"
+    },
+    {
+      "state": "FL",
+      "name": "British Swim School at LA Fitness – Lake Mary",
+      "lat": 28.7545687,
+      "lon": -81.35755809999999,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "3851 Lake Emma Road, Lake Mary, FL 32746"
+    },
+    {
+      "state": "FL",
+      "name": "British Swim School at LA Fitness – Sanford",
+      "lat": 28.758368,
+      "lon": -81.288792,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "300 W Lake Mary Blvd, Sanford, FL 32773"
+    },
+    {
+      "state": "FL",
+      "name": "British Swim School of Sunrise",
+      "lat": 26.1506288,
+      "lon": -80.25651529999999,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "2084 North University Drive, Sunrise, FL 33322"
+    },
+    {
+      "state": "DC",
+      "name": "British Swim School at Hyatt Place Washington DC/Georgetown/West End",
+      "lat": 38.9056005,
+      "lon": -77.0481424,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "2121 M Street, NW,, Washington, DC 20037"
+    },
+    {
+      "state": "VA",
+      "name": "British Swim School at Onelife Fitness – Falls Church",
+      "lat": 38.8738019,
+      "lon": -77.1583126,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "1000 E Broad St, Falls Church, VA 22046"
+    },
+    {
+      "state": "VA",
+      "name": "British Swim School at Onelife Fitness – Burke",
+      "lat": 38.77792623,
+      "lon": -77.26363365,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "9250 Old Keene Mill Rd, Burke, VA 22015"
+    },
+    {
+      "state": "DC",
+      "name": "British Swim School at Edlavitch Jewish Community Center",
+      "lat": 38.91104049,
+      "lon": -77.03584898,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "1529 16th St NW, Washington, DC 20036"
+    },
+    {
+      "state": "AZ",
+      "name": "British Swim School at LA Fitness Oro Valley",
+      "lat": 32.3671701,
+      "lon": -110.9674127,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "8850 N Oracle Rd, Oro Valley, AZ 85704"
+    },
+    {
+      "state": "AZ",
+      "name": "British Swim School at Hampton Inn & Suites – Tucson / Marana",
+      "lat": 32.3780564,
+      "lon": -111.1000659,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "6300 Marana Center Blvd, Tucson, AZ 85742"
+    },
+    {
+      "state": "FL",
+      "name": "British Swim School at EoS Fitness – Land O’ Lakes",
+      "lat": 28.186796,
+      "lon": -82.412415,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "2194 Argosy Drive, Land O' Lakes, FL 34639"
+    },
+    {
+      "state": "FL",
+      "name": "British Swim School at EoS Fitness – Lutz",
+      "lat": 28.192278,
+      "lon": -82.52441759999999,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "17634 Harpers Run, Lutz, FL 33558"
+    },
+    {
+      "state": "FL",
+      "name": "British Swim School at Esporta Fitness – Cypress Preserve",
+      "lat": 28.1080377,
+      "lon": -82.38543287,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "5225 CYPRESS PRESERVE DRIVE, Tampa, FL 33647"
+    },
+    {
+      "state": "TX",
+      "name": "British Swim School of San Antonio",
+      "lat": 29.598081,
+      "lon": -98.4213975,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "17138 Autry Pond Rd, San Antonio, TX 78247"
+    },
+    {
+      "state": "TX",
+      "name": "British Swim School at LA Fitness – Leon Valley",
+      "lat": 29.48176218,
+      "lon": -98.59600808,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "5601 Bandera Rd, Leon Valley, TX 78238"
+    },
+    {
+      "state": "TX",
+      "name": "British Swim School at LA Fitness San Antonio – W. Loop 1604",
+      "lat": 29.4379218,
+      "lon": -98.7089908,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "522 West 1604 North, San Antonio, TX 78251"
+    },
+    {
+      "state": "AZ",
+      "name": "British Swim School at EoS Fitness – Phoenix – 1-17 and W Bell Rd",
+      "lat": 33.6415647,
+      "lon": -112.1195696,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "2814 W Bell Rd, Phoenix, AZ 85053"
+    },
+    {
+      "state": "NJ",
+      "name": "British Swim School at LA Fitness North Brunswick",
+      "lat": 40.4649394,
+      "lon": -74.45194959999999,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "536 Milltown Road, North Brunswick, NJ 08902"
+    },
+    {
+      "state": "NJ",
+      "name": "British Swim School at Pingry School Basking Ridge",
+      "lat": 40.6201574,
+      "lon": -74.5681077,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "131 Martinsville Rd, Basking Ridge, NJ 07920"
+    },
+    {
+      "state": "NJ",
+      "name": "British Swim School at LA Fitness Kearny",
+      "lat": 40.76011531,
+      "lon": -74.16162475,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "175 Passaic Ave., Kearny, NJ 07032"
+    },
+    {
+      "state": "NJ",
+      "name": "British Swim School at LA Fitness Edison",
+      "lat": 40.51750896,
+      "lon": -74.37440793,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "905 US Rt 1, Edison, NJ 08817"
+    },
+    {
+      "state": "NJ",
+      "name": "British Swim School at LA Fitness East Brunswick",
+      "lat": 40.45105855,
+      "lon": -74.40063089,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "341 State Route 18, East Brunswick, NJ 08816"
+    },
+    {
+      "state": "NJ",
+      "name": "British Swim School at Crunch Fitness Morristown",
+      "lat": 40.8004274,
+      "lon": -74.4813672,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "118 Headquarters Plaza, Morristown, NJ 07960"
+    },
+    {
+      "state": "NJ",
+      "name": "British Swim School at 24 Hour Fitness Piscataway",
+      "lat": 40.55349409999999,
+      "lon": -74.4389149,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "1327 Centennial Ave, Piscataway, NJ 08854"
+    },
+    {
+      "state": "MN",
+      "name": "British Swim School at Hilton Garden Inn – Maple Grove",
+      "lat": 45.0700239,
+      "lon": -93.4485165,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "6350 Vinewood Ln N, Maple Grove, MN 55311"
+    },
+    {
+      "state": "KY",
+      "name": "British Swim School at Comfort Suites – Georgetown",
+      "lat": 38.2232745,
+      "lon": -84.54184939999999,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "121 Darby Dr, Georgetown, KY 40324"
+    },
+    {
+      "state": "IL",
+      "name": "British Swim School at Crestwood Recreation & Wellness Center",
+      "lat": 41.6462955,
+      "lon": -87.7511796,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "5331 W 135th St, Crestwood, IL 60445"
+    },
+    {
+      "state": "GA",
+      "name": "British Swim School at LA Fitness – Johns Creek",
+      "lat": 34.0673527,
+      "lon": -84.17054999999999,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "11720 Medlock Bridge Rd., Duluth, GA 30097"
+    },
+    {
+      "state": "GA",
+      "name": "British Swim School at LA Fitness – Sugar Hill",
+      "lat": 34.1225952,
+      "lon": -84.0782311,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "6025 Cumming Hwy NE, Sugar Hill, GA 30518"
+    },
+    {
+      "state": "TX",
+      "name": "British Swim School at LA Fitness – Frisco",
+      "lat": 33.13003072,
+      "lon": -96.73582691,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "6345 Custer Bridge Rd., Frisco, TX 75035"
+    },
+    {
+      "state": "OH",
+      "name": "British Swim School at Wesley Glen Wellness Center",
+      "lat": 40.06735198,
+      "lon": -83.02092236,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "5155 N. High St., Columbus, OH 43214"
+    },
+    {
+      "state": "OH",
+      "name": "British Swim School at Esporta Fitness Columbus – Goodale Blvd",
+      "lat": 39.9748999,
+      "lon": -83.02704425,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "850 Goodale Blvd, Columbus, OH 43212"
+    },
+    {
+      "state": "NJ",
+      "name": "British Swim School at Marriott Courtyard Somerset",
+      "lat": 40.5341756,
+      "lon": -74.5249058,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "250 Davidson Avenue, Somerset, NJ 08873"
+    },
+    {
+      "state": "NJ",
+      "name": "British Swim School at 24 Hour Fitness Springfield",
+      "lat": 40.68665382,
+      "lon": -74.31450528,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "75 US-22, Springfield, NJ 07081"
+    },
+    {
+      "state": "NJ",
+      "name": "British Swim School at Pinnacle Hillsborough",
+      "lat": 40.50036573,
+      "lon": -74.63025977,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "30 Brower Ln, Hillsborough Township, NJ 08844"
+    },
+    {
+      "state": "NJ",
+      "name": "British Swim School at Pennington",
+      "lat": 40.32687014,
+      "lon": -74.79442297,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "112 W Delaware Ave, Pennington, NJ 08534"
+    },
+    {
+      "state": "NJ",
+      "name": "British Swim School at MCCC West Windsor",
+      "lat": 40.25313743,
+      "lon": -74.65065896,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "1200 Old Trenton Rd, West Windsor Township, NJ 08550"
+    },
+    {
+      "state": "TX",
+      "name": "British Swim School at LA Fitness – Las Colinas",
+      "lat": 32.8866698,
+      "lon": -96.9633926,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "5550 N MacArthur Blvd, Irving, TX 75038"
+    },
+    {
+      "state": "TX",
+      "name": "British Swim School at LA Fitness – Euless",
+      "lat": 32.8755321,
+      "lon": -97.0963242,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "2600 Highway 121, Euless, TX 76039"
+    },
+    {
+      "state": "GA",
+      "name": "British Swim School at Onelife Fitness – Woodstock",
+      "lat": 34.08531809999999,
+      "lon": -84.4671985,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "301 Gold Creek Trail, Woodstock, GA 30188"
+    },
+    {
+      "state": "GA",
+      "name": "British Swim School at Onelife Fitness – Vickery",
+      "lat": 34.1802411,
+      "lon": -84.217867,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "6045 Post Road, Cumming, GA 30040"
+    },
+    {
+      "state": "GA",
+      "name": "British Swim School at Onelife Fitness – Dawsonville",
+      "lat": 34.34680247,
+      "lon": -84.05425492,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "534 Marketplace Pkwy, Dawsonville, GA 30534"
+    },
+    {
+      "state": "GA",
+      "name": "British Swim School at Country Inn & Suites – Cumming",
+      "lat": 34.17819933,
+      "lon": -84.13258177,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "915 Buford Hwy, Cumming, GA 30041"
+    },
+    {
+      "state": "GA",
+      "name": "British Swim School at LA Fitness – North Lake Tucker",
+      "lat": 33.8425378,
+      "lon": -84.24630839999999,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "1990 W Exchange Place, Tucker, GA 30084"
+    },
+    {
+      "state": "LA",
+      "name": "British Swim School at Dryades YMCA – New Orleans / Central City",
+      "lat": 29.9363526,
+      "lon": -90.0836564,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "2220 Oretha Castle Haley Blvd C, New Orleans, LA 70113"
+    },
+    {
+      "state": "LA",
+      "name": "British Swim School at Lambeth House – Uptown New Orleans / Audubon",
+      "lat": 29.929792,
+      "lon": -90.1332021,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "150 Broadway St, New Orleans, LA 70118"
+    },
+    {
+      "state": "TN",
+      "name": "British Swim School at South Wind Apartments – Franklin",
+      "lat": 35.9117074,
+      "lon": -86.83687119999999,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "549 Southwinds Drive, Franklin, TN 37064"
+    },
+    {
+      "state": "TN",
+      "name": "British Swim School at Fitness 1440 – South Nashville / Antioch",
+      "lat": 36.0879757,
+      "lon": -86.6967288,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "411 Metroplex Drive, Nashville, TN 37211"
+    },
+    {
+      "state": "PA",
+      "name": "British Swim School at Courtyard Marriott – Collegeville",
+      "lat": 40.15945749999999,
+      "lon": -75.4732466,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "600 Campus Dr, Collegeville, PA 19426"
+    },
+    {
+      "state": "PA",
+      "name": "British Swim School at LA Fitness – Pottstown",
+      "lat": 40.265863,
+      "lon": -75.6579611,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "120 Upland Square Drive Ste 120, Pottstown, PA 19464"
+    },
+    {
+      "state": "MN",
+      "name": "British Swim School at Hampton Inn Minnetonka",
+      "lat": 44.9732364,
+      "lon": -93.414941,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "10600 Wayzata Blvd, Hopkins, MN 55305"
+    },
+    {
+      "state": "MN",
+      "name": "British Swim School at Hampton Inn Eden Prairie",
+      "lat": 44.8613895,
+      "lon": -93.4266775,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "11825 Technology Dr., Eden Prairie,, MN 55344"
+    },
+    {
+      "state": "MN",
+      "name": "British Swim School at LA Fitness – Richfield",
+      "lat": 44.88496753,
+      "lon": -93.28532832,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "6501 Lyndale Avenue South, Minneapolis, MN 55423"
+    },
+    {
+      "state": "WI",
+      "name": "British Swim School at South Shore Athletic Club – Cudahy",
+      "lat": 42.9307645,
+      "lon": -87.8686701,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "3244 E College Ave, Cudahy, WI 53110"
+    },
+    {
+      "state": "WI",
+      "name": "British Swim School at St. John’s Northwestern Academies",
+      "lat": 43.0644975,
+      "lon": -88.4047447,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "1101 N Genesee St, Delafield, WI 53108"
+    },
+    {
+      "state": "TX",
+      "name": "British Swim School of McKinney",
+      "lat": 33.21441024,
+      "lon": -96.66264762,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "1601 N. Hardin Blvd, McKinney, TX 75071"
+    },
+    {
+      "state": "MA",
+      "name": "British Swim School at Teamworks – Acton",
+      "lat": 42.4731989,
+      "lon": -71.4095274,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "30 Great Rd, Acton, MA 01720"
+    },
+    {
+      "state": "MA",
+      "name": "British Swim School at Atkinson Pool – Sudbury",
+      "lat": 42.3927142,
+      "lon": -71.44334409999999,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "40 Fairbank Cir, Sudbury, MA 01776"
+    },
+    {
+      "state": "MA",
+      "name": "British Swim School at Wayland Community Pool",
+      "lat": 42.34220226,
+      "lon": -71.37113836,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "258 Old Connecticut Path, Wayland, MA 01778"
+    },
+    {
+      "state": "MA",
+      "name": "British Swim School at Wayside Athletic Club – Marlborough",
+      "lat": 42.34197241,
+      "lon": -71.51048839,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "80 Broadmeadow St, Marlborough, MA 01752"
+    },
+    {
+      "state": "NY",
+      "name": "British Swim School at Upper East Side – Dwight School",
+      "lat": 40.791643,
+      "lon": -73.9382504,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "2116 1st Ave, New York, NY 10029"
+    },
+    {
+      "state": "NY",
+      "name": "British Swim School at St. Bart’s Church",
+      "lat": 40.7572236,
+      "lon": -73.9731084,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "325 Park Avenue, New York, NY 10022"
+    },
+    {
+      "state": "NY",
+      "name": "British Swim School at East Village",
+      "lat": 40.7259317,
+      "lon": -73.9761247,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "710 E 11th Street, New York, NY 10009"
+    },
+    {
+      "state": "NY",
+      "name": "British Swim School at BMCC (Borough of Manhattan Community College)",
+      "lat": 40.7188576,
+      "lon": -74.01182039999999,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "77 Harrison Street, New York, NY 10013"
+    },
+    {
+      "state": "NY",
+      "name": "British Swim School at John Jay College",
+      "lat": 40.7707042,
+      "lon": -73.989257,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "524 West 59th Street, New York, NY 10019"
+    },
+    {
+      "state": "NY",
+      "name": "British Swim School at Liberty Terrace",
+      "lat": 40.7092869,
+      "lon": -74.01801490000001,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "380 Rector Place, New York, NY 10280"
+    },
+    {
+      "state": "NY",
+      "name": "British Swim School at Wall Street",
+      "lat": 40.7091089,
+      "lon": -74.0058052,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "88 Fulton Street, New York, NY 10038"
+    },
+    {
+      "state": "NY",
+      "name": "British Swim School at The Continental",
+      "lat": 40.748454,
+      "lon": -73.9890863,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "885 Sixth Avenue (between 31st and 32nd Streets), New York, NY 10001"
+    },
+    {
+      "state": "NH",
+      "name": "British Swim School at Hilton Garden Inn – Manchester Downtown",
+      "lat": 42.98221909999999,
+      "lon": -71.46587509999999,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "101 South Commercial Street, Manchester, NH 03101"
+    },
+    {
+      "state": "NH",
+      "name": "British Swim School at Courtyard – Nashua",
+      "lat": 42.7866816,
+      "lon": -71.4968031,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "2200 Southwood Dr, Nashua, NH 03063"
+    },
+    {
+      "state": "MI",
+      "name": "British Swim School at LA Fitness – Shelby",
+      "lat": 42.713044,
+      "lon": -83.0388579,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "7500 26 Mile Road, Shelby Township, MI 48038"
+    },
+    {
+      "state": "VA",
+      "name": "British Swim School at OneLife Fitness – Sterling",
+      "lat": 39.0355814,
+      "lon": -77.3990085,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "46262 Cranston St, Sterling, VA 20165"
+    },
+    {
+      "state": "VA",
+      "name": "British Swim School at Aloft Dulles Airport North – Ashburn",
+      "lat": 38.99773345,
+      "lon": -77.48235484,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "22390 Flagstaff Plaza, Ashburn, VA 20148"
+    },
+    {
+      "state": "NY",
+      "name": "British Swim School at Hampton Inn Farmingdale",
+      "lat": 40.730168,
+      "lon": -73.42472699999999,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "1030 Broad Hollow Road, Farmingdale, NY 11735"
+    },
+    {
+      "state": "NY",
+      "name": "British Swim School at LA Fitness – Levittown",
+      "lat": 40.7274405,
+      "lon": -73.5033043,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "3601-C Hempstead Turnpike Nassau Mall, Levittown, NY 11756"
+    },
+    {
+      "state": "NY",
+      "name": "British Swim School at LA Fitness – Lindenhurst",
+      "lat": 40.6865583,
+      "lon": -73.35336939999999,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "455 Park Avenue, Lindenhurst, NY 11757"
+    },
+    {
+      "state": "NY",
+      "name": "British Swim School at LA Fitness – Bayshore",
+      "lat": 40.7368089,
+      "lon": -73.247878,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "1675 Sunrise Highway, Bayshore, NY 11706"
+    },
+    {
+      "state": "PA",
+      "name": "British Swim School at Holiday Inn Express & Suites – Bethlehem",
+      "lat": 40.5937576,
+      "lon": -75.3385279,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "2201 Cherry Lane, Bethlehem, PA 18015"
+    },
+    {
+      "state": "PA",
+      "name": "British Swim School at LA Fitness – Allentown",
+      "lat": 40.6186297,
+      "lon": -75.4980661,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "1515 Mauch Chunk Road, Allentown, PA 18102"
+    },
+    {
+      "state": "UT",
+      "name": "British Swim School at Dive Addicts",
+      "lat": 40.5259378,
+      "lon": -111.8665235,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "12356 S 900 E  #102, Draper, UT 84020"
+    },
+    {
+      "state": "NY",
+      "name": "British Swim School at LA Fitness – Richmond Ave",
+      "lat": 40.5599246,
+      "lon": -74.1685851,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "3231 Richmond Ave, Staten Island, NY 10312"
+    },
+    {
+      "state": "NY",
+      "name": "British Swim School at LA Fitness – Forest Ave",
+      "lat": 40.6253134,
+      "lon": -74.13950249999999,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "1565 Forest Ave, Staten Island, NY 10302"
+    },
+    {
+      "state": "NC",
+      "name": "British Swim School at UNC Charlotte Belk Gym",
+      "lat": 35.3054182,
+      "lon": -80.73579819999999,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "8911 University Road, Charlotte, NC 28262"
+    },
+    {
+      "state": "NC",
+      "name": "British Swim School at Sleep Inn Northlake",
+      "lat": 35.3052384,
+      "lon": -80.8504233,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "6300 Banner Elk Dr., Charlotte, NC 28216"
+    },
+    {
+      "state": "NC",
+      "name": "British Swim School at Matthews/Arboretum Providence HS",
+      "lat": 35.1104674,
+      "lon": -80.763616,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "1800 Pineville Matthews Rd, Charlotte, NC 28270"
+    },
+    {
+      "state": "NC",
+      "name": "British Swim School at Matthews-Holiday Inn Express",
+      "lat": 35.13735219,
+      "lon": -80.71698754,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "9420 E Independence Blvd, Matthews, NC 28105"
+    },
+    {
+      "state": "SC",
+      "name": "British Swim School at LA Fitness – Rock Hill",
+      "lat": 34.9599839,
+      "lon": -81.04383021,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "745 Arden Lane, Rock Hill, SC 29732"
+    },
+    {
+      "state": "NC",
+      "name": "British Swim School at LA Fitness Northeast Charlotte/Concord",
+      "lat": 35.34354691,
+      "lon": -80.76960847,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "3024 Prosperity Church Rd, Charlotte, NC 28269"
+    },
+    {
+      "state": "NC",
+      "name": "British Swim School at East Charlotte – Aldersgate",
+      "lat": 35.23199697,
+      "lon": -80.77017347,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "3200 Bishops Way Lane, Charlotte, NC 28215"
+    },
+    {
+      "state": "NC",
+      "name": "British Swim School at LA Fitness – Ballantyne",
+      "lat": 35.06910799,
+      "lon": -80.8444658,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "12325 Copper Way, Charlotte, NC 28277"
+    },
+    {
+      "state": "CA",
+      "name": "British Swim School at 24 Hour Fitness – Irvine Marketplace",
+      "lat": 33.72063139999999,
+      "lon": -117.7910668,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "13692 Jamboree Road, Irvine, CA 92606"
+    },
+    {
+      "state": "CA",
+      "name": "British Swim School at LA Fitness – Woodbury Town Center",
+      "lat": 33.6978371,
+      "lon": -117.7406795,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "6400 Irvine Blvd, Irvine, CA 92620"
+    },
+    {
+      "state": "CA",
+      "name": "British Swim School at 24 Hour Fitness – Bonita",
+      "lat": 32.6367506,
+      "lon": -117.0191894,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "870 Amena Ct, Chula Vista,, CA 91910"
+    },
+    {
+      "state": "CA",
+      "name": "British Swim School at 24 Hour Fitness – Kearny Mesa",
+      "lat": 32.8206797,
+      "lon": -117.1582762,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "7715 Balboa Ave, San Diego, CA 92111"
+    },
+    {
+      "state": "CA",
+      "name": "British Swim School at 24 Hour Fitness – Santee",
+      "lat": 32.8413414,
+      "lon": -116.9794474,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "9906 Mission Gorge Road, Santee, CA 92071"
+    },
+    {
+      "state": "CA",
+      "name": "British Swim School at 24 Hour Fitness – UTC Mall",
+      "lat": 32.865419,
+      "lon": -117.2137782,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "8148 Genesee Ave, San Diego, CA 92122"
+    },
+    {
+      "state": "CA",
+      "name": "British Swim School at LA Fitness – Temecula",
+      "lat": 33.480488,
+      "lon": -117.1377549,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "29920 Temecula Pkwy, Temecula, CA 92592"
+    },
+    {
+      "state": "CA",
+      "name": "British Swim School at LA Fitness – Murrieta",
+      "lat": 33.5689989,
+      "lon": -117.2076295,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "40985 California Oaks Rd, Murrieta, CA 92562"
+    },
+    {
+      "state": "CA",
+      "name": "British Swim School at 24 Hour Fitness – Escondido",
+      "lat": 33.1140089,
+      "lon": -117.0966538,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "400 La Terraza Blvd, Escondido, CA 92025"
+    },
+    {
+      "state": "CA",
+      "name": "British Swim School at 24 Hour Fitness – Rancho Peñasquitos",
+      "lat": 32.9600967,
+      "lon": -117.111939,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "10025 Carmel Mountain Rd, San Diego, CA 92129"
+    },
+    {
+      "state": "CA",
+      "name": "British Swim School at 24 Hour Fitness – El Cajon",
+      "lat": 32.7963152,
+      "lon": -116.9640858,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "198 W Main St, El Cajon, CA 92020"
+    },
+    {
+      "state": "PA",
+      "name": "British Swim School of Lancaster",
+      "lat": 40.0483739,
+      "lon": -76.3553171,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "625 Community Way, Lancaster, PA 17603"
+    },
+    {
+      "state": "PA",
+      "name": "British Swim School at Willow Valley – Lancaster/Willow Street",
+      "lat": 39.9807429,
+      "lon": -76.2710284,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "900 Willow Valley Lakes Dr., Willow Street, PA 17584"
+    },
+    {
+      "state": "PA",
+      "name": "British Swim School at Brethren Village – Lancaster/Lititz",
+      "lat": 40.1106839,
+      "lon": -76.3044908,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "3001 Lititz Pike, Lititz, PA 17543"
+    },
+    {
+      "state": "PA",
+      "name": "British Swim School at PA Fitness – York Galleria",
+      "lat": 39.9894492,
+      "lon": -76.6757415,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "2899 Whiteford Road Bldg F, York, PA 17402"
+    },
+    {
+      "state": "OH",
+      "name": "British Swim School at Hampton Inn – Madison",
+      "lat": 41.7600486,
+      "lon": -81.0492828,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "171 Water Tower Dr, Madison, OH 44057"
+    },
+    {
+      "state": "IL",
+      "name": "British Swim School at LA Fitness – Round Lake Beach",
+      "lat": 42.381554,
+      "lon": -88.070489,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "540 E Rollins Rd, Round Lake Beach, IL 60073"
+    },
+    {
+      "state": "IL",
+      "name": "British Swim School at Centre Club – Libertyville",
+      "lat": 42.2723134,
+      "lon": -87.9549712,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "200 W Golf Rd, Libertyville, IL 60048"
+    },
+    {
+      "state": "IL",
+      "name": "British Swim School at Vernon Hills Park District – Lakeview Fitness",
+      "lat": 42.236869,
+      "lon": -87.9573066,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "700 Lakeview Pkwy, Vernon Hills, IL 60061"
+    },
+    {
+      "state": "GA",
+      "name": "British Swim School at LA Fitness – McDonough",
+      "lat": 33.4640608,
+      "lon": -84.2082303,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "95 Foster Drive, McDonough, GA 30253"
+    },
+    {
+      "state": "NJ",
+      "name": "British Swim School at LA Fitness Brick",
+      "lat": 40.0567,
+      "lon": -74.1392149,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "1 Brick Plaza, Brick Township, NJ 08723"
+    },
+    {
+      "state": "NJ",
+      "name": "British Swim School at LA Fitness Toms River",
+      "lat": 39.9841997,
+      "lon": -74.1782242,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "1207 Hooper Ave, Toms River, NJ 08753"
+    },
+    {
+      "state": "NJ",
+      "name": "British Swim School at LA Fitness Howell",
+      "lat": 40.1285098,
+      "lon": -74.21992639999999,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "90 Lanes Mill Road, Howell, NJ 7731"
+    },
+    {
+      "state": "FL",
+      "name": "British Swim School at LA Fitness – East Arlington",
+      "lat": 30.322155,
+      "lon": -81.4931131,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "11901 Atlantic Blvd, Jacksonville, FL 32225"
+    },
+    {
+      "state": "FL",
+      "name": "British Swim School at LA Fitness – Blanding",
+      "lat": 30.1480781,
+      "lon": -81.7544321,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "661 Blanding Blvd ste 800, Orange Park, FL 32073"
+    },
+    {
+      "state": "GA",
+      "name": "British Swim School at Jefferson Parks & Rec – Jefferson, GA",
+      "lat": 34.1238758,
+      "lon": -83.6208492,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "2489 Old Pendergrass Road, Jefferson, GA 30549"
+    },
+    {
+      "state": "GA",
+      "name": "British Swim School at Fairfield Inn & Suites – Gainesville, GA",
+      "lat": 34.2831805,
+      "lon": -83.8460192,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "1755 Browns Bridge Road, Gainesville, GA 30501"
+    },
+    {
+      "state": "ID",
+      "name": "British Swim School at Gold’s Gym Pocatello",
+      "lat": 42.9078929,
+      "lon": -112.4500401,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "1800 Flandro Dr, Pocatello, ID 83202"
+    },
+    {
+      "state": "ID",
+      "name": "British Swim School at Rigby Swim Venue",
+      "lat": 43.6291239,
+      "lon": -111.9327315,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "17 N Landmark Ln, Rigby, ID 83442"
+    },
+    {
+      "state": "ID",
+      "name": "British Swim School at Gold’s Gym – Ammon",
+      "lat": 43.4763267,
+      "lon": -111.981812,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "2363 Eagle Dr, Idaho Falls, ID 83406"
+    },
+    {
+      "state": "NY",
+      "name": "British Swim School at Comfort Suites – Fishkill",
+      "lat": 41.52695,
+      "lon": -73.91995,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "835 NY-52, Fishkill, NY 12524"
+    },
+    {
+      "state": "NY",
+      "name": "British Swim School at Poughkeepsie Pool",
+      "lat": 41.6983181,
+      "lon": -73.9004645,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "44 Springside Ave, Suite 1, Poughkeepsie, NY 12603"
+    },
+    {
+      "state": "CT",
+      "name": "British Swim School at LA Fitness – Farmington",
+      "lat": 41.71647362,
+      "lon": -72.76433266,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "1600 SE Rd, Farmington, CT 06032"
+    },
+    {
+      "state": "CT",
+      "name": "British Swim School at Holiday Inn Express Newington – Hartford",
+      "lat": 41.680997,
+      "lon": -72.712673,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "2553 Berlin Tpke, Newington, CT 6111"
+    },
+    {
+      "state": "GA",
+      "name": "British Swim School at Onelife Fitness – Hamilton Mill/Dacula",
+      "lat": 34.0324444,
+      "lon": -83.9096426,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "1221 Dacula Rd., Dacula, GA 30019"
+    },
+    {
+      "state": "GA",
+      "name": "British Swim School at LA Fitness – Sugarloaf",
+      "lat": 33.97523994,
+      "lon": -84.07763489,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "1860 Duluth Hwy, Lawrenceville, GA 30043"
+    },
+    {
+      "state": "GA",
+      "name": "British Swim School at LA Fitness – Buford",
+      "lat": 34.07618293,
+      "lon": -83.98687781,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "3420 Buford Drive NE, Buford, GA 30519"
+    },
+    {
+      "state": "NJ",
+      "name": "British Swim School at Echelon Voorhees",
+      "lat": 39.8525676,
+      "lon": -74.985215,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "1160 White Horse Road, Voorhees Township, NJ 08043"
+    },
+    {
+      "state": "CA",
+      "name": "British Swim School at Hilton Garden Inn – Burbank",
+      "lat": 34.1780942,
+      "lon": -118.3057374,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "401 S San Fernando Blvd, Burbank, CA 91502"
+    },
+    {
+      "state": "CA",
+      "name": "British Swim School at Chevy Chase Country Club",
+      "lat": 34.17211172,
+      "lon": -118.2033113,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "3067 E Chevy Chase, Glendale, CA 91206"
+    },
+    {
+      "state": "CA",
+      "name": "British Swim School at 24 Hour Fitness – Glendale",
+      "lat": 34.15291152,
+      "lon": -118.2548108,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "450 North Brand Blvd, Glendale, CA 91203"
+    },
+    {
+      "state": "CA",
+      "name": "British Swim School at 24 Hour Fitness – Burbank",
+      "lat": 34.19258597,
+      "lon": -118.3317127,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "1903 Empire Ave, Burbank, CA 91504"
+    },
+    {
+      "state": "TX",
+      "name": "British Swim School at LA Fitness – Rowlett",
+      "lat": 32.9090489,
+      "lon": -96.5605405,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "4401 Lakeview Pkwy, Rowlett, TX 75088"
+    },
+    {
+      "state": "MD",
+      "name": "British Swim School at Onelife Fitness – North Frederick",
+      "lat": 39.44831341,
+      "lon": -77.39447096,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "2500 Osprey Way, Frederick, MD 21701"
+    },
+    {
+      "state": "TX",
+      "name": "British Swim School at LA Fitness Keller",
+      "lat": 32.9010757,
+      "lon": -97.2561595,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "1861 Main St, Keller, TX 76248"
+    },
+    {
+      "state": "CA",
+      "name": "British Swim School at 24 Hour Fitness – Eastvale",
+      "lat": 33.973642,
+      "lon": -117.5527949,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "12354 Limonite Ave, Eastvale, CA 91752"
+    },
+    {
+      "state": "CA",
+      "name": "British Swim School at LA Fitness – Fontana",
+      "lat": 34.1373564,
+      "lon": -117.4499976,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "16289 Sierra Lakes Pkwy, Fontana, CA 92336"
+    },
+    {
+      "state": "CA",
+      "name": "British Swim School at 24 Hour Fitness – Fontana Super Sport",
+      "lat": 34.06582717,
+      "lon": -117.4297613,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "17204 Slover Ave., Fontana, CA 92337"
+    },
+    {
+      "state": "CO",
+      "name": "British Swim School at Denver Marriott Westminster",
+      "lat": 39.8838055,
+      "lon": -105.0745677,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "7000 Church Ranch Boulevard, Westminster, CO 80021"
+    },
+    {
+      "state": "CO",
+      "name": "British Swim School at 24 Hour Fitness – North Boulder",
+      "lat": 40.03526242,
+      "lon": -105.2558617,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "2900 Iris Ave, Boulder, CO 80301"
+    },
+    {
+      "state": "CO",
+      "name": "British Swim School at 24 Hour Fitness – Arvada West",
+      "lat": 39.8118695,
+      "lon": -105.1415113,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "12680 West 64th Avenue, Arvada, CO 80004"
+    },
+    {
+      "state": "CO",
+      "name": "British Swim School at 24 Hour Fitness – Lafayette",
+      "lat": 40.00940682,
+      "lon": -105.1052292,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "851 US-287, Lafayette, CO 80026"
+    },
+    {
+      "state": "CA",
+      "name": "British Swim School at City Sports Club – Elk Grove / Vineyard",
+      "lat": 38.4506885,
+      "lon": -121.3732506,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "8438 Elk Grove Florin Road, Elk Grove, CA 95624"
+    },
+    {
+      "state": "CO",
+      "name": "British Swim School at Courtyard by Marriott – Colorado Springs South",
+      "lat": 38.79666395,
+      "lon": -104.813941,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "2570 Tenderfoot Hill St, Colorado Springs, CO 80906"
+    },
+    {
+      "state": "WA",
+      "name": "British Swim School at 24 Hour Fitness – Issaquah / Black Nugget",
+      "lat": 47.5504356,
+      "lon": -122.0397427,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "5712 E Lake Sammamish Pkwy, Issaquah, WA 98029"
+    },
+    {
+      "state": "WA",
+      "name": "British Swim School at Mercer Island – Mary Wayte Pool",
+      "lat": 47.57425885,
+      "lon": -122.2209388,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "8815 SE 40th St, Mercer Island, WA 98040"
+    },
+    {
+      "state": "WA",
+      "name": "British Swim School at Sonesta Select – Bellevue",
+      "lat": 47.6355333,
+      "lon": -122.1462915,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "14615 NE 29th Place, Bellevue, WA 98007"
+    },
+    {
+      "state": "WA",
+      "name": "British Swim School at Redmond Pool",
+      "lat": 47.6924757,
+      "lon": -122.1060614,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "17535 NE 104th St, Redmond, WA 98052"
+    },
+    {
+      "state": "OH",
+      "name": "British Swim School at The Harcum Fitness & Aquatic Center",
+      "lat": 39.9383762,
+      "lon": -82.7929745,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "2227 Taylor Park Drive, Reynoldsburg, OH 43068"
+    },
+    {
+      "state": "CA",
+      "name": "British Swim School at 24h Fitness – Arcadia",
+      "lat": 34.14203036,
+      "lon": -118.0287526,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "125 N First Ave, Arcadia, CA 91006"
+    },
+    {
+      "state": "CA",
+      "name": "British Swim School at LA Fitness – Hastings Ranch Pasadena",
+      "lat": 34.15255323,
+      "lon": -118.0773773,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "355 N Rosemead Blvd, Pasadena, CA 91107"
+    },
+    {
+      "state": "VA",
+      "name": "British Swim School at Wingate by Wyndham – Chantilly / Dulles",
+      "lat": 38.89722662,
+      "lon": -77.43304209,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "3940 Centerview Dr, Chantilly, VA 20151"
+    },
+    {
+      "state": "FL",
+      "name": "British Swim School at LA Fitness – Pompano Beach",
+      "lat": 26.2435505,
+      "lon": -80.1012196,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "1000 North Federal Highway, Pompano Beach, FL 33062"
+    },
+    {
+      "state": "FL",
+      "name": "British Swim School at LA Fitness – Boca Raton East",
+      "lat": 26.3918884,
+      "lon": -80.10182859999999,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "4950 Technology Way, Boca Raton, FL 33431"
+    },
+    {
+      "state": "IL",
+      "name": "British Swim School at AmericInn – Oswego",
+      "lat": 41.7049087,
+      "lon": -88.31576869999999,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "1050 Douglas Road, Oswego, IL 60543"
+    },
+    {
+      "state": "IL",
+      "name": "British Swim School at LA Fitness – South Elgin",
+      "lat": 41.977763,
+      "lon": -88.3427552,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "488 Randall Road, South Elgin, IL 60177"
+    },
+    {
+      "state": "IL",
+      "name": "British Swim School of Naperville",
+      "lat": 41.70859135,
+      "lon": -88.203874,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "3116 Illinois Rte 59 Ste 160, Naperville, IL 60564"
+    },
+    {
+      "state": "IL",
+      "name": "British Swim School at Holiday Inn & Suites – Carol Stream",
+      "lat": 41.9021761,
+      "lon": -88.12212219999999,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "150 S Gary Avenue, Carol Stream, IL 60188"
+    },
+    {
+      "state": "IL",
+      "name": "British Swim School at LA Fitness – Arlington Heights",
+      "lat": 42.10752964,
+      "lon": -87.9783439,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "345 E Palatine Rd, Arlington Heights, IL 60004"
+    },
+    {
+      "state": "TX",
+      "name": "British Swim School at The Blue Triangle Community Center",
+      "lat": 29.7358991,
+      "lon": -95.3572785,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "3005 McGowen St, Houston, TX 77004"
+    },
+    {
+      "state": "TX",
+      "name": "British Swim School of Houston",
+      "lat": 29.71943,
+      "lon": -95.4173553,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "2500 Dunstan Rd, Houston, TX 77005"
+    },
+    {
+      "state": "IL",
+      "name": "British Swim School at LA Fitness – Chicago / Hyde Park",
+      "lat": 41.80078,
+      "lon": -87.58739,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "5224 S Lake Park Ave, Chicago, IL 60615"
+    },
+    {
+      "state": "IL",
+      "name": "British Swim School at FFC Gold Coast – Chicago / Near North Side",
+      "lat": 41.90149,
+      "lon": -87.63177,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "1030 N Clark Street, Chicago, IL 60610"
+    },
+    {
+      "state": "IL",
+      "name": "British Swim School of Chicago",
+      "lat": 41.94609,
+      "lon": -87.64446,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "3657 N Pine Grove Ave, Chicago, IL 60613"
+    },
+    {
+      "state": "IL",
+      "name": "British Swim School at North Harbor Tower – Chicago / Lakeshore East",
+      "lat": 41.88543,
+      "lon": -87.61532,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "175 N Harbor Drive, Chicago, IL 60601"
+    },
+    {
+      "state": "IL",
+      "name": "British Swim School at Hyatt Place – Downtown Chicago",
+      "lat": 41.882755,
+      "lon": -87.6356806,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "28 North Franklin St., Chicago, IL 60606"
+    },
+    {
+      "state": "IL",
+      "name": "British Swim School at Skokie",
+      "lat": 42.02604,
+      "lon": -87.72668,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "3919 Oakton St, Skokie, IL 60076"
+    },
+    {
+      "state": "MI",
+      "name": "British Swim School at LA Fitness Allen Park",
+      "lat": 42.28145869999999,
+      "lon": -83.20512819999999,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "3223 Fairlane Drive, Allen Park, MI 48101"
+    },
+    {
+      "state": "NY",
+      "name": "British Swim School at 24 Hour Fitness – East Northport / Commack",
+      "lat": 40.8390989,
+      "lon": -73.3152325,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "4000 Jericho Turnpike, East Northport, NY 11731"
+    },
+    {
+      "state": "PA",
+      "name": "British Swim School at Holiday Inn Express & Suites – West Chester / Dilworthtown",
+      "lat": 39.9048642,
+      "lon": -75.5677078,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "1310 Wilmington Pike, West Chester, PA 19382"
+    },
+    {
+      "state": "PA",
+      "name": "British Swim School at LA Fitness – Downingtown / Ackworth",
+      "lat": 40.0173323,
+      "lon": -75.6712481,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "109 Quarry Road, Downingtown, PA 19335"
+    },
+    {
+      "state": "MI",
+      "name": "British Swim School at Dearborn Heights",
+      "lat": 42.3185762,
+      "lon": -83.29124589999999,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "922 N Beech Daly Road, Dearborn Heights, MI 48127"
+    },
+    {
+      "state": "MI",
+      "name": "British Swim School at South Lyon",
+      "lat": 42.4431661,
+      "lon": -83.6517978,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "22185 Pontiac Trail, South Lyon, MI 48178"
+    },
+    {
+      "state": "CO",
+      "name": "British Swim School at 24 Hour Fitness – Alameda Ave",
+      "lat": 39.7108919,
+      "lon": -104.9394329,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "4120 E Alameda Ave, Denver, CO 80246"
+    },
+    {
+      "state": "CO",
+      "name": "British Swim School at Hilton Garden Inn – Denver / Highlands Ranch",
+      "lat": 39.5565317,
+      "lon": -104.9992366,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "1050 Plaza Dr, Highlands Ranch, CO 80126"
+    },
+    {
+      "state": "CO",
+      "name": "British Swim School at Gold’s Gym Greeley",
+      "lat": 40.3878363,
+      "lon": -104.7165234,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "3001 23rd Ave, Greeley, CO 80631"
+    },
+    {
+      "state": "CO",
+      "name": "British Swim School at 24 Hour Fitness – Fort Collins",
+      "lat": 40.52500832,
+      "lon": -105.0368292,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "2208 E Harmony Rd, Fort Collins, CO 80528"
+    },
+    {
+      "state": "TX",
+      "name": "British Swim School at LA Fitness – Cypress",
+      "lat": 29.9544919,
+      "lon": -95.6693665,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "12304 Barker Cypress Rd, Cypress, TX 77429"
+    },
+    {
+      "state": "TX",
+      "name": "British Swim School at 24 HR – Spring Energy",
+      "lat": 30.09650551,
+      "lon": -95.43968451,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "1000 Lake Plaza Dr., Spring, TX 77389"
+    },
+    {
+      "state": "CO",
+      "name": "British Swim School at Spark by Hilton – Colorado Springs",
+      "lat": 38.9355746,
+      "lon": -104.8144032,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "7245 Commerce Center Drive, Colorado Springs, CO 80919"
+    },
+    {
+      "state": "CO",
+      "name": "British Swim School at 24Hr Fitness – Parker",
+      "lat": 39.50853247,
+      "lon": -104.7670552,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "11445 Twenty Mile Rd., Parker, CO 80134"
+    },
+    {
+      "state": "CO",
+      "name": "British Swim School at Residence Inn – Colorado Springs North/Interquest",
+      "lat": 38.98724873,
+      "lon": -104.8034239,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "9805 Federal Dr, Colorado Springs, CO 80921"
+    },
+    {
+      "state": "SC",
+      "name": "British Swim School at Onelife Fitness – Forest Acres",
+      "lat": 34.02066102,
+      "lon": -80.98132537,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "4114 Forest Dr, Columbia, SC 29206"
+    },
+    {
+      "state": "SC",
+      "name": "British Swim School at Still Hopes Retirement Center",
+      "lat": 33.98583993,
+      "lon": -81.06257984,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "1 Still Hopes Drive, West Columbia, SC 29169"
+    },
+    {
+      "state": "OH",
+      "name": "British Swim School at Cuyahoga Community College – Cleveland Metro",
+      "lat": 41.4941937,
+      "lon": -81.6686114,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "2900 Community College Ave, Cleveland, OH 44115"
+    },
+    {
+      "state": "MA",
+      "name": "British Swim School at DoubleTree Suites by Hilton – Boston / Cambridge",
+      "lat": 42.360259,
+      "lon": -71.11832,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "400 Soldiers Fld Rd, Boston, MA 02134"
+    },
+    {
+      "state": "MA",
+      "name": "British Swim School at Hilton Garden Inn – Boston / Brookline",
+      "lat": 42.3320918,
+      "lon": -71.1140453,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "700 Brookline Ave, Brookline, MA, Brookline, MA 02446"
+    },
+    {
+      "state": "MA",
+      "name": "British Swim School at South End Fitness Center – Boston / South End",
+      "lat": 42.33413466,
+      "lon": -71.07425272,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "785 Albany St, Boston, MA 02118"
+    },
+    {
+      "state": "MA",
+      "name": "British Swim School at Boston Sports Club – Boston / Back Bay",
+      "lat": 42.3512052,
+      "lon": -71.0745225,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "505 Boylston St, Boston, MA 02116"
+    },
+    {
+      "state": "MD",
+      "name": "British Swim School at Cloppers Mill Village – Germantown",
+      "lat": 39.14822663,
+      "lon": -77.27264348,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "18050 Mateny Rd., Germantown, MD 20874"
+    },
+    {
+      "state": "MD",
+      "name": "British Swim School at Hilton Garden Inn – Silver Spring / Calverton",
+      "lat": 39.0566165,
+      "lon": -76.9648132,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "2200 Broadbirch Dr., Silver Spring, MD 20904"
+    },
+    {
+      "state": "MD",
+      "name": "British Swim School at Hilton Garden Inn – Annapolis / Parole",
+      "lat": 38.97513600000001,
+      "lon": -76.55436680000001,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "305 S Harry Truman Pky, Annapolis, MD 21401"
+    },
+    {
+      "state": "MD",
+      "name": "British Swim School at LA Fitness – Crofton / Gambrills",
+      "lat": 39.0390127,
+      "lon": -76.6776362,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "2625 Brandermill Blvd, Gambrills, MD 21054"
+    },
+    {
+      "state": "MD",
+      "name": "British Swim School at LA Fitness – Severn",
+      "lat": 39.14294242,
+      "lon": -76.65032554,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "7858-A Quarterfield Rd, Severn, MD 21144"
+    },
+    {
+      "state": "MD",
+      "name": "British Swim School of Bethesda",
+      "lat": 38.9838869,
+      "lon": -77.0896423,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "4400 Montgomery Ave, Bethesda, MD 20814"
+    },
+    {
+      "state": "MD",
+      "name": "British Swim School at BWI Airport Marriott – Linthicum Heights",
+      "lat": 39.19636939999999,
+      "lon": -76.6826734,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "1743 W Nursery Rd, Linthicum Heights, MD 21090"
+    },
+    {
+      "state": "GA",
+      "name": "British Swim School at LA Fitness – Austell / Wesley Station",
+      "lat": 33.8562514,
+      "lon": -84.59884579999999,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "3999 Austell Rd Ste 101, Austell, GA 30106"
+    },
+    {
+      "state": "IN",
+      "name": "British Swim School at The Stratford",
+      "lat": 39.973602,
+      "lon": -86.203965,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "2460 Glebe St, Carmel, IN 46032"
+    },
+    {
+      "state": "IN",
+      "name": "British Swim School at Hampton Inn & Suites – Avon",
+      "lat": 39.76604167,
+      "lon": -86.35987054,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "193 Angelina Way, Avon, IN 46123"
+    },
+    {
+      "state": "IN",
+      "name": "British Swim School at Hancock Wellness Center – New Palestine",
+      "lat": 39.7189419,
+      "lon": -85.8844328,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "4055 Roy Wilson Way, New Palestine, IN 46163"
+    },
+    {
+      "state": "IN",
+      "name": "British Swim School at LivRite Fitness – Fishers",
+      "lat": 39.983031,
+      "lon": -86.001638,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "13454 Parkside Dr., Fishers, IN 46038"
+    },
+    {
+      "state": "IN",
+      "name": "British Swim School at Hancock Wellness Center – Greenfield",
+      "lat": 39.81462226,
+      "lon": -85.78229035,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "888 W New Rd, Greenfield, IN 46140"
+    },
+    {
+      "state": "IN",
+      "name": "British Swim School of Indianapolis",
+      "lat": 39.87015988,
+      "lon": -86.08165877,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "6220 N. Butler Ave, Indianapolis, IN 46220"
+    },
+    {
+      "state": "CA",
+      "name": "British Swim School at 24 Hour Fitness – Oceanside",
+      "lat": 33.2368883,
+      "lon": -117.2978217,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "4655 Frazee Rd, Oceanside, CA 92057"
+    },
+    {
+      "state": "CA",
+      "name": "British Swim School at 24 Hour Fitness – Carlsbad Super Sport",
+      "lat": 33.1822859,
+      "lon": -117.3301201,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "2501 El Camino Real, Carlsbad, CA 92008"
+    },
+    {
+      "state": "CA",
+      "name": "British Swim School at 24 Hour Fitness – Carlsbad",
+      "lat": 33.12301205,
+      "lon": -117.2981888,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "1265 Laurel Tree Ln, Suite 100, Carlsbad, CA 92011"
+    },
+    {
+      "state": "VA",
+      "name": "British Swim School at Onelife Fitness – Gainesville / Haymarket",
+      "lat": 38.8023291,
+      "lon": -77.60407409999999,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "7201 Heritage Village Plaza, Gainesville, VA 20155"
+    },
+    {
+      "state": "VA",
+      "name": "British Swim School at Onelife Fitness – Manassas / Bull Run",
+      "lat": 38.7814103,
+      "lon": -77.5099862,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "8025 Sudley Rd, Manassas, VA 20109"
+    },
+    {
+      "state": "NY",
+      "name": "British Swim School at Fox Run – Orchard Park / Buffalo",
+      "lat": 42.7630178,
+      "lon": -78.77370839999999,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "One Fox Run Lane, Orchard Park, NY 14127"
+    },
+    {
+      "state": "NY",
+      "name": "British Swim School at LA Fitness – Lawrence",
+      "lat": 40.6263352,
+      "lon": -73.73840799999999,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "345 Rockaway Tpke, Lawrence, NY 11559"
+    },
+    {
+      "state": "NY",
+      "name": "British Swim School at LA Fitness – Howard Beach",
+      "lat": 40.6717389,
+      "lon": -73.8593442,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "133-40 79th St., Howard Beach, NY 11414"
+    },
+    {
+      "state": "NY",
+      "name": "British Swim School at LA Fitness – Lake Success",
+      "lat": 40.75512801,
+      "lon": -73.70069246,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "1111 Marcus Ave, New Hyde Park, NY 11042"
+    },
+    {
+      "state": "NY",
+      "name": "British Swim School at 24 Hour Fitness – Valley Stream",
+      "lat": 40.66287562,
+      "lon": -73.72716543,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "750 Sunrise Hwy, Valley Stream, NY 11581"
+    },
+    {
+      "state": "NY",
+      "name": "British Swim School at 904 Pacific – Brooklyn",
+      "lat": 40.6798379,
+      "lon": -73.96368199999999,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "904 Pacific Street, Brooklyn, NY 11238"
+    },
+    {
+      "state": "MI",
+      "name": "British Swim School at Hamburg Fitness Center and Camp – Brighton",
+      "lat": 42.4778569,
+      "lon": -83.8066072,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "8540 Hamburg Road, Brighton, MI 48116"
+    },
+    {
+      "state": "CA",
+      "name": "British Swim School at 24 Hour Fitness – Antioch Super-Sport Gym",
+      "lat": 38.00116999999999,
+      "lon": -121.84176,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "2520 Somersville Road, Antioch, CA 94509"
+    },
+    {
+      "state": "CA",
+      "name": "British Swim School at 24 Hour Fitness – Brentwood Super-Sport Gym",
+      "lat": 37.9587368,
+      "lon": -121.7428986,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "5961 Lone Tree Way, Brentwood, CA 94513"
+    },
+    {
+      "state": "IN",
+      "name": "British Swim School at Home2 Suites – Bloomington",
+      "lat": 39.17965583,
+      "lon": -86.53305254,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "1410 N Walnut St, Bloomington, IN 47404"
+    },
+    {
+      "state": "TX",
+      "name": "British Swim School at Austin South/Buda – Holiday Inn Express",
+      "lat": 30.0903167,
+      "lon": -97.8158908,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "15295 I-35, Buda, TX 78610"
+    },
+    {
+      "state": "TX",
+      "name": "British Swim School at Paragon Prep – Austin",
+      "lat": 30.3234116,
+      "lon": -97.7292609,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "831 Houston St, Austin, TX 78756"
+    },
+    {
+      "state": "TX",
+      "name": "British Swim School at San Marcos – Rio Vista Pool",
+      "lat": 29.8787815,
+      "lon": -97.9344309,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "555 Cheatham St., San Marcos, TX 78666"
+    },
+    {
+      "state": "TX",
+      "name": "British Swim School at Sunfield – Buda",
+      "lat": 30.0761497,
+      "lon": -97.8109667,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "1328 Sunbright Blvd, Buda, TX 78610"
+    },
+    {
+      "state": "TX",
+      "name": "British Swim School at James Adkins Pool – City of Kyle",
+      "lat": 29.99003739999999,
+      "lon": -97.8840254,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "1100 W Center St, Kyle, TX 78640"
+    },
+    {
+      "state": "TX",
+      "name": "British Swim School at Courtyard – Austin Parmer/Tech Ridge",
+      "lat": 30.4012797,
+      "lon": -97.6756002,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "12330 N Interstate Hwy 35, Austin, TX 78753"
+    },
+    {
+      "state": "TX",
+      "name": "British Swim School at Wingate – New Braunfels",
+      "lat": 29.7306481,
+      "lon": -98.0814164,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "245 FM306, New Braunfels, TX 78130"
+    },
+    {
+      "state": "TX",
+      "name": "British Swim School at San Marcos Academy",
+      "lat": 29.9010639,
+      "lon": -97.9965856,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "2801 Ranch Rd 12, San Marcos, TX 78666"
+    },
+    {
+      "state": "TX",
+      "name": "British Swim School at 24 Hour Fitness – Austin NW",
+      "lat": 30.3974276,
+      "lon": -97.7478665,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "10616 Research Blvd, Austin, TX 78759"
+    },
+    {
+      "state": "TX",
+      "name": "British Swim School at 24-Hour Fitness – Hancock Center",
+      "lat": 30.3014469,
+      "lon": -97.72053809,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "1000 East 41st St, Austin, TX 78751"
+    },
+    {
+      "state": "TX",
+      "name": "British Swim School at LA Fitness – South Lamar",
+      "lat": 30.23498949,
+      "lon": -97.7917649,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "4001 S Lamar Blvd, Austin, TX 78704"
+    },
+    {
+      "state": "GA",
+      "name": "British Swim School at Hampton Inn & Suites – Dunwoody",
+      "lat": 33.9277427,
+      "lon": -84.3359675,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "4565 Ashford Dunwoody Rd, Dunwoody, GA 30346"
+    },
+    {
+      "state": "GA",
+      "name": "British Swim School at Onelife Fitness – Atlanta / Dunwoody",
+      "lat": 33.9201701,
+      "lon": -84.34163193,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "1181 Hammond Dr, Dunwoody, GA 30346"
+    },
+    {
+      "state": "GA",
+      "name": "British Swim School at Roswell Adult Aquatic Center",
+      "lat": 34.0216995,
+      "lon": -84.3475509,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "200 Frank Lewis Drive, Roswell, GA 30075"
+    },
+    {
+      "state": "GA",
+      "name": "British Swim School at LA Fitness – Atlanta / Buckhead",
+      "lat": 33.8443928,
+      "lon": -84.3741653,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "3232 Peachtree Road NE #A, Atlanta, GA 30305"
+    },
+    {
+      "state": "NC",
+      "name": "British Swim School at Givens Estates",
+      "lat": 35.507155,
+      "lon": -82.51452479999999,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "2360 Sweeten Creek Road, Asheville, NC 28803"
+    },
+    {
+      "state": "NC",
+      "name": "British Swim School at Gold’s Gym Oakley",
+      "lat": 35.569828,
+      "lon": -82.5021772,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "801 Fairview Road, Asheville, NC 28803"
+    },
+    {
+      "state": "NC",
+      "name": "British Swim School at East Asheville Recreation Club",
+      "lat": 35.6035741,
+      "lon": -82.5004606,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "40 Bell Rd, Asheville, NC 28805"
+    },
+    {
+      "state": "NC",
+      "name": "British Swim School at Home2 Suites – Hendersonville / Willow Brook",
+      "lat": 35.3415191,
+      "lon": -82.43548059999999,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "146 Sugarloaf Rd, Hendersonville, NC 28792"
+    },
+    {
+      "state": "NC",
+      "name": "British Swim School at DoubleTree by Hilton – Asheville / Biltmore",
+      "lat": 35.5630263,
+      "lon": -82.5431498,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "115 Hendersonville Road, Asheville, NC 28803"
+    },
+    {
+      "state": "NC",
+      "name": "British Swim School at Wingate by Wyndham – Fletcher / Asheville Airport",
+      "lat": 35.43696263,
+      "lon": -82.53422735,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "31 Airport Park Rd, Fletcher, NC 28732"
+    },
+    {
+      "state": "TX",
+      "name": "British Swim School at Mansfield 24 Hour Fitness",
+      "lat": 32.5841729,
+      "lon": -97.1334261,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "1101 N Walnut Creek Dr, Mansfield, TX 76063"
+    },
+    {
+      "state": "TX",
+      "name": "British Swim School at Arlington LA Fitness – Little Road",
+      "lat": 32.6707342,
+      "lon": -97.2042877,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "4850 Little Road, Arlington, TX 76017"
+    },
+    {
+      "state": "TX",
+      "name": "British Swim School at Grand Prairie LA Fitness",
+      "lat": 32.67611,
+      "lon": -97.0521,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "2803 West Interstate Highway 20, Grand Prairie, TX 75052"
+    },
+    {
+      "state": "MI",
+      "name": "British Swim School at TownePlace Suites – Ann Arbor",
+      "lat": 42.2380181,
+      "lon": -83.7491431,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "1301 Briarwood Circle, Ann Arbor, MI 48108"
+    },
+    {
+      "state": "GA",
+      "name": "British Swim School at Holiday Inn Express Alpharetta – Roswell",
+      "lat": 34.0382407,
+      "lon": -84.2974181,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "2950 Mansell Road, Alpharetta, GA 30022"
+    },
+    {
+      "state": "GA",
+      "name": "British Swim School at Onelife Fitness – Crabapple",
+      "lat": 34.0825816,
+      "lon": -84.355848,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "12315 Crabapple Road, Alpharetta, GA 30004"
+    },
+    {
+      "state": "CA",
+      "name": "British Swim School at 24 Hour Fitness – Lakewood / Long Beach",
+      "lat": 33.84765951,
+      "lon": -118.1362933,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "4821Del Amo Blvd, Lakewood, CA 90712"
+    },
+    {
+      "state": "CA",
+      "name": "British Swim School at 24 Hour Fitness – Cerritos / Artesia",
+      "lat": 33.86785125,
+      "lon": -118.098277,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "17970 Studebaker Rd., Cerritos, CA 90703"
+    },
+    {
+      "state": "CA",
+      "name": "British Swim School at 24 Hour Fitness – Cypress / Los Alamitos",
+      "lat": 33.8039688,
+      "lon": -118.0457787,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "4951 Katella Avenue, Los Alamitos, CA 90720"
+    },
+    {
+      "state": "VA",
+      "name": "British Swim School at Virginia Wesleyan University",
+      "lat": 36.8695817,
+      "lon": -76.18673249999999,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "Soon to be Batten University,, Virginia Beach, VA 23455"
+    },
+    {
+      "state": "VA",
+      "name": "British Swim School at Alanton Baycliff Recreation Center",
+      "lat": 36.8850145,
+      "lon": -76.03003389999999,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "1500 Stephens Road, Virginia Beach, VA 23454"
+    },
+    {
+      "state": "VA",
+      "name": "British Swim School at Onelife Fitness – Virginia Beach Boulevard",
+      "lat": 36.84578339,
+      "lon": -76.06948946,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "2844 Virginia Beach Blvd, Virginia Beach, VA 23452"
+    },
+    {
+      "state": "VA",
+      "name": "British Swim School at Onelife Fitness – Chesapeake Square",
+      "lat": 36.8203353,
+      "lon": -76.43636577,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "4628 Portsmouth Blvd, Chesapeake, VA 23321"
+    },
+    {
+      "state": "VA",
+      "name": "British Swim School at Norfolk Academy",
+      "lat": 36.873175,
+      "lon": -76.1939052,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "1585 Wesleyan Drive, Norfolk, VA 23502"
+    },
+    {
+      "state": "CA",
+      "name": "British Swim School at 24 Hour Fitness – Hermosa Beach",
+      "lat": 33.8670086,
+      "lon": -118.394314,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "1601 Pacific Coast Hwy Suite 100, Hermosa Beach, CA 90254"
+    },
+    {
+      "state": "CA",
+      "name": "British Swim School at City Sports Club – Vallejo",
+      "lat": 38.1317911,
+      "lon": -122.2161942,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "105 Plaza Drive, Vallejo, CA 94591"
+    },
+    {
+      "state": "CA",
+      "name": "British Swim School at Millbrae Meadows Swim Club",
+      "lat": 37.6035779,
+      "lon": -122.4214881,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "1225 Helen Dr, Millbrae, CA 94030"
+    },
+    {
+      "state": "CA",
+      "name": "British Swim School at Holiday Inn – Windsor",
+      "lat": 38.545666,
+      "lon": -122.8062174,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "8755 Old Redwood Hwy, Windsor, CA 95492"
+    },
+    {
+      "state": "CA",
+      "name": "British Swim School of South San Francisco",
+      "lat": 37.6554383,
+      "lon": -122.4008882,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "250 Gateway Boulevard, South San Francisco, CA 94080"
+    },
+    {
+      "state": "CA",
+      "name": "British Swim School at 24 Hour Fitness – Santa Rosa Super Sport",
+      "lat": 38.4760975,
+      "lon": -122.7363161,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "3550 Industrial Drive, Santa Rosa, CA 95403"
+    },
+    {
+      "state": "CA",
+      "name": "British Swim School at 24 Hour Fitness – Rohnert Park Super Sport",
+      "lat": 38.3466367,
+      "lon": -122.7111667,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "6345 Commerce Boulevard, Rohnert Park, CA 94928"
+    },
+    {
+      "state": "CA",
+      "name": "British Swim School at 24 Hour Fitness – San Mateo Super Sport",
+      "lat": 37.5497565,
+      "lon": -122.3147377,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "93 Bovet Road, San Mateo, CA 94402"
+    },
+    {
+      "state": "CA",
+      "name": "British Swim School at 24 Hour Fitness – Potrero Hill",
+      "lat": 37.7666527,
+      "lon": -122.4101366,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "1645 Bryant Street, San Francisco, CA 94103"
+    },
+    {
+      "state": "CA",
+      "name": "British Swim School at Aloft Hotel – Millbrae",
+      "lat": 37.6031423,
+      "lon": -122.3773875,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "401 East Millbrae Avenue, Millbrae, CA 94030"
+    },
+    {
+      "state": "CA",
+      "name": "British Swim School at City Sports Club – Petaluma",
+      "lat": 38.2536222,
+      "lon": -122.6380775,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "477 North McDowell Boulevard, Petaluma, CA 94954"
+    },
+    {
+      "state": "CA",
+      "name": "British Swim School of San Francisco",
+      "lat": 37.7253822,
+      "lon": -122.4620495,
+      "uncertainty_mi": 0.15,
+      "method": "operator_pin",
+      "address": "1850 Ocean Avenue, San Francisco, CA 94112"
+    },
+    {
+      "state": "FL",
+      "name": "British Swim School at LA Fitness – Kendall",
+      "lat": 25.688526525604,
+      "lon": -80.391795935966,
+      "uncertainty_mi": 0.15,
+      "method": "census",
+      "address": "8555 SW 124th Ave, Miami, FL 33183"
+    },
+    {
+      "state": "FL",
+      "name": "British Swim School at EoS Fitness – Kissimmee",
+      "lat": 28.340479483743,
+      "lon": -81.383502299003,
+      "uncertainty_mi": 0.15,
+      "method": "census",
+      "address": "1345 E Osceola Parkway, Kissimmee, FL 34744"
     }
   ],
   "venues_verified_on": "2026-10-09",
-  "venues": [
-    {
-      "state": "NY",
-      "name": "British Swim School of Manhattan",
-      "venue": "Upper East Side \u2013 Dwight School",
-      "url": "https://britishswimschool.com/manhattan/location/upper-east-side-dwight-school/",
-      "lat": 40.791389,
-      "lon": -73.937589,
-      "uncertainty_mi": 0.1,
-      "method": "nyc_pad_address_point",
-      "address": "2116 1st Ave New York, NY 10029"
-    },
-    {
-      "state": "NY",
-      "name": "British Swim School of Manhattan",
-      "venue": "St. Bart\u2019s Church",
-      "url": "https://britishswimschool.com/manhattan/location/st-barts/",
-      "lat": 40.757222,
-      "lon": -73.973003,
-      "uncertainty_mi": 0.05,
-      "method": "nyc_pad_address_point",
-      "address": "325 Park Avenue New York, NY 10022"
-    },
-    {
-      "state": "NY",
-      "name": "British Swim School of Manhattan",
-      "venue": "East Village",
-      "url": "https://britishswimschool.com/manhattan/location/east-village/",
-      "lat": 40.726352,
-      "lon": -73.976389,
-      "uncertainty_mi": 0.1,
-      "method": "nyc_pad_address_point",
-      "address": "",
-      "postalCode": "10009",
-      "contact_note": "Street address withheld: current operator page contains conflicting710/720 street numbers."
-    },
-    {
-      "state": "NY",
-      "name": "British Swim School of Manhattan",
-      "venue": "BMCC (Borough of Manhattan Community College)",
-      "url": "https://britishswimschool.com/manhattan/location/bmcc/",
-      "lat": 40.718857,
-      "lon": -74.011849,
-      "uncertainty_mi": 0.05,
-      "method": "nyc_pad_address_point",
-      "address": "77 Harrison Street New York, NY 10013"
-    },
-    {
-      "state": "NY",
-      "name": "British Swim School of Manhattan",
-      "venue": "John Jay College",
-      "url": "https://britishswimschool.com/manhattan/location/john-jay-college/",
-      "lat": 40.770887,
-      "lon": -73.989726,
-      "uncertainty_mi": 0.05,
-      "method": "nyc_pad_address_point",
-      "address": "524 West 59th St New York, NY 10019"
-    },
-    {
-      "state": "NY",
-      "name": "British Swim School of Manhattan",
-      "venue": "Liberty Terrace",
-      "url": "https://britishswimschool.com/manhattan/location/liberty-terrace/",
-      "lat": 40.709184,
-      "lon": -74.018032,
-      "uncertainty_mi": 0.05,
-      "method": "nyc_pad_address_point",
-      "address": "380 Rector Pl New York, NY 10280"
-    },
-    {
-      "state": "NY",
-      "name": "British Swim School of Manhattan",
-      "venue": "Wall Street",
-      "url": "https://britishswimschool.com/manhattan/location/wall-street/",
-      "lat": 40.708954,
-      "lon": -74.006017,
-      "uncertainty_mi": 0.05,
-      "method": "nyc_pad_address_point",
-      "address": "88 Fulton St New York, NY 10038"
-    },
-    {
-      "state": "NY",
-      "name": "British Swim School of Manhattan",
-      "venue": "The Continental",
-      "url": "https://britishswimschool.com/manhattan/location/the-continental/",
-      "lat": 40.74843,
-      "lon": -73.989282,
-      "uncertainty_mi": 0.05,
-      "method": "nyc_pad_address_point",
-      "address": "885 6th Ave (between 31st and 32nd Streets) New York, NY 10001"
-    }
-  ]
+  "venues": []
 }

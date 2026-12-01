@@ -1,4 +1,4 @@
-// WWK directory:799 existing listings preserved; source-reviewed contact display.
+// WWK directory: 1213 U.S. listings; BSS venue import from official finder, checked 2026-12-01.
 const SWIM_SCHOOLS_DATA = {
   "AL": [
     {
@@ -229,6 +229,108 @@ const SWIM_SCHOOLS_DATA = {
     }
   ],
   "AZ": [
+    {
+      "name": "British Swim School at EoS Fitness – Chandler – Ray and Rural",
+      "chain": "British Swim School",
+      "city": "Chandler",
+      "state": "AZ",
+      "website": "https://britishswimschool.com/the-valley/location/eos-fitness-chandler-ray-and-rural/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "4949 W Ray Rd",
+        "addressLocality": "Chandler",
+        "addressRegion": "AZ",
+        "postalCode": "85226"
+      },
+      "address": "4949 W Ray Rd, Chandler, AZ 85226"
+    },
+    {
+      "name": "British Swim School at EoS Fitness – Ocotillo and S. Gilbert",
+      "chain": "British Swim School",
+      "city": "Chandler",
+      "state": "AZ",
+      "website": "https://britishswimschool.com/the-valley/location/eos-fitness-ocotillo-and-s-gilbert/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "4185 S Gilbert Rd.",
+        "addressLocality": "Chandler",
+        "addressRegion": "AZ",
+        "postalCode": "85249"
+      },
+      "address": "4185 S Gilbert Rd., Chandler, AZ 85249"
+    },
+    {
+      "name": "British Swim School at EoS Fitness – Gilbert – S. Higley and Pecos",
+      "chain": "British Swim School",
+      "city": "Gilbert",
+      "state": "AZ",
+      "website": "https://britishswimschool.com/the-valley/location/eos-fitness-gilbert/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "3300 S Higley Road",
+        "addressLocality": "Gilbert",
+        "addressRegion": "AZ",
+        "postalCode": "85297"
+      },
+      "address": "3300 S Higley Road, Gilbert, AZ 85297"
+    },
+    {
+      "name": "British Swim School at LA Fitness Oro Valley",
+      "chain": "British Swim School",
+      "city": "Oro Valley",
+      "state": "AZ",
+      "website": "https://britishswimschool.com/north-tucson/location/la-fitness-oro-valley/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "8850 N Oracle Rd",
+        "addressLocality": "Oro Valley",
+        "addressRegion": "AZ",
+        "postalCode": "85704"
+      },
+      "address": "8850 N Oracle Rd, Oro Valley, AZ 85704"
+    },
+    {
+      "name": "British Swim School at EoS Fitness – Phoenix – 1-17 and W Bell Rd",
+      "chain": "British Swim School",
+      "city": "Phoenix",
+      "state": "AZ",
+      "website": "https://britishswimschool.com/north-phoenix-scottsdale/location/eos-fitness-phoenix-1-17-and-w-bell-rd/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "2814 W Bell Rd",
+        "addressLocality": "Phoenix",
+        "addressRegion": "AZ",
+        "postalCode": "85053"
+      },
+      "address": "2814 W Bell Rd, Phoenix, AZ 85053"
+    },
+    {
+      "name": "British Swim School at Hampton Inn & Suites – Tucson / Marana",
+      "chain": "British Swim School",
+      "city": "Tucson",
+      "state": "AZ",
+      "website": "https://britishswimschool.com/north-tucson/location/hampton-inn-suites-tucson-marana/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "6300 Marana Center Blvd",
+        "addressLocality": "Tucson",
+        "addressRegion": "AZ",
+        "postalCode": "85742"
+      },
+      "address": "6300 Marana Center Blvd, Tucson, AZ 85742"
+    },
     {
       "name": "Aqua-Tots - Ahwatukee",
       "chain": "Aqua-Tots",
@@ -755,20 +857,786 @@ const SWIM_SCHOOLS_DATA = {
   ],
   "CA": [
     {
-      "name": "British Swim School of Daly City",
+      "name": "British Swim School at 24 Hour Fitness Anaheim Gateway",
       "chain": "British Swim School",
-      "city": "Daly City",
+      "city": "Anaheim",
       "state": "CA",
-      "website": "https://britishswimschool.com/",
-      "programs": [
-        "infant",
-        "toddler",
-        "preschool",
-        "school-age",
-        "adult"
-      ],
-      "indoor": true,
-      "yearRound": true
+      "website": "https://britishswimschool.com/greater-anaheim/location/24hr-fitness-anaheim-gateway/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "1430 N Lemon Street",
+        "addressLocality": "Anaheim",
+        "addressRegion": "CA",
+        "postalCode": "92801"
+      },
+      "address": "1430 N Lemon Street, Anaheim, CA 92801"
+    },
+    {
+      "name": "British Swim School at 24 Hour Fitness – Antioch Super-Sport Gym",
+      "chain": "British Swim School",
+      "city": "Antioch",
+      "state": "CA",
+      "website": "https://britishswimschool.com/brentwood-antioch/location/24-hour-fitness-antioch-super-sport-gym/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "2520 Somersville Road",
+        "addressLocality": "Antioch",
+        "addressRegion": "CA",
+        "postalCode": "94509"
+      },
+      "address": "2520 Somersville Road, Antioch, CA 94509"
+    },
+    {
+      "name": "British Swim School at 24h Fitness – Arcadia",
+      "chain": "British Swim School",
+      "city": "Arcadia",
+      "state": "CA",
+      "website": "https://britishswimschool.com/east-pasadena/location/24h-fitness-arcadia/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "125 N First Ave",
+        "addressLocality": "Arcadia",
+        "addressRegion": "CA",
+        "postalCode": "91006"
+      },
+      "address": "125 N First Ave, Arcadia, CA 91006"
+    },
+    {
+      "name": "British Swim School at 24 Hour Fitness – Brentwood Super-Sport Gym",
+      "chain": "British Swim School",
+      "city": "Brentwood",
+      "state": "CA",
+      "website": "https://britishswimschool.com/brentwood-antioch/location/24-hour-fitness-brentwood-super-sport-gym/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "5961 Lone Tree Way",
+        "addressLocality": "Brentwood",
+        "addressRegion": "CA",
+        "postalCode": "94513"
+      },
+      "address": "5961 Lone Tree Way, Brentwood, CA 94513"
+    },
+    {
+      "name": "British Swim School at 24 Hour Fitness – Burbank",
+      "chain": "British Swim School",
+      "city": "Burbank",
+      "state": "CA",
+      "website": "https://britishswimschool.com/glendale-burbank/location/24-hour-fitness-burbank/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "1903 Empire Ave",
+        "addressLocality": "Burbank",
+        "addressRegion": "CA",
+        "postalCode": "91504"
+      },
+      "address": "1903 Empire Ave, Burbank, CA 91504"
+    },
+    {
+      "name": "British Swim School at Hilton Garden Inn – Burbank",
+      "chain": "British Swim School",
+      "city": "Burbank",
+      "state": "CA",
+      "website": "https://britishswimschool.com/glendale-burbank/location/hilton-garden-inn-burbank/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "401 S San Fernando Blvd",
+        "addressLocality": "Burbank",
+        "addressRegion": "CA",
+        "postalCode": "91502"
+      },
+      "address": "401 S San Fernando Blvd, Burbank, CA 91502"
+    },
+    {
+      "name": "British Swim School at 24 Hour Fitness – Carlsbad",
+      "chain": "British Swim School",
+      "city": "Carlsbad",
+      "state": "CA",
+      "website": "https://britishswimschool.com/carlsbad-encinitas/location/24-hour-fitness-carlsbad/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "1265 Laurel Tree Ln, Suite 100",
+        "addressLocality": "Carlsbad",
+        "addressRegion": "CA",
+        "postalCode": "92011"
+      },
+      "address": "1265 Laurel Tree Ln, Suite 100, Carlsbad, CA 92011"
+    },
+    {
+      "name": "British Swim School at 24 Hour Fitness – Carlsbad Super Sport",
+      "chain": "British Swim School",
+      "city": "Carlsbad",
+      "state": "CA",
+      "website": "https://britishswimschool.com/carlsbad-encinitas/location/24-hour-fitness-carlsbad-super-sport/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "2501 El Camino Real",
+        "addressLocality": "Carlsbad",
+        "addressRegion": "CA",
+        "postalCode": "92008"
+      },
+      "address": "2501 El Camino Real, Carlsbad, CA 92008"
+    },
+    {
+      "name": "British Swim School at 24 Hour Fitness – Cerritos / Artesia",
+      "chain": "British Swim School",
+      "city": "Cerritos",
+      "state": "CA",
+      "website": "https://britishswimschool.com/alamitosbay-loscerritos/location/24-hour-fitness-cerritos/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "17970 Studebaker Rd.",
+        "addressLocality": "Cerritos",
+        "addressRegion": "CA",
+        "postalCode": "90703"
+      },
+      "address": "17970 Studebaker Rd., Cerritos, CA 90703"
+    },
+    {
+      "name": "British Swim School at 24 Hour Fitness – Bonita",
+      "chain": "British Swim School",
+      "city": "Chula Vista,",
+      "state": "CA",
+      "website": "https://britishswimschool.com/san-diego-temecula-valley/location/24-hour-fitness-bonita/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "870 Amena Ct",
+        "addressLocality": "Chula Vista,",
+        "addressRegion": "CA",
+        "postalCode": "91910"
+      },
+      "address": "870 Amena Ct, Chula Vista,, CA 91910"
+    },
+    {
+      "name": "British Swim School at 24 Hour Fitness – Walnut",
+      "chain": "British Swim School",
+      "city": "City of Industry",
+      "state": "CA",
+      "website": "https://britishswimschool.com/pomona-valley/location/24-hour-fitness-walnut/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "21560 Valley Blvd",
+        "addressLocality": "City of Industry",
+        "addressRegion": "CA",
+        "postalCode": "91789"
+      },
+      "address": "21560 Valley Blvd, City of Industry, CA 91789"
+    },
+    {
+      "name": "British Swim School at 24 Hour Fitness – Eastvale",
+      "chain": "British Swim School",
+      "city": "Eastvale",
+      "state": "CA",
+      "website": "https://britishswimschool.com/fontana-eastvale/location/24-hour-fitness-eastvale/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "12354 Limonite Ave",
+        "addressLocality": "Eastvale",
+        "addressRegion": "CA",
+        "postalCode": "91752"
+      },
+      "address": "12354 Limonite Ave, Eastvale, CA 91752"
+    },
+    {
+      "name": "British Swim School at 24 Hour Fitness – El Cajon",
+      "chain": "British Swim School",
+      "city": "El Cajon",
+      "state": "CA",
+      "website": "https://britishswimschool.com/san-diego-temecula-valley/location/24-hour-fitness-el-cajon/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "198 W Main St",
+        "addressLocality": "El Cajon",
+        "addressRegion": "CA",
+        "postalCode": "92020"
+      },
+      "address": "198 W Main St, El Cajon, CA 92020"
+    },
+    {
+      "name": "British Swim School at 24 Hour Fitness – El Cerrito Super-Sport Gym",
+      "chain": "British Swim School",
+      "city": "El Cerrito",
+      "state": "CA",
+      "website": "https://britishswimschool.com/eastbay-north/location/24-hour-fitness-el-cerrito-super-sport-gym/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "10636 San Pablo Ave",
+        "addressLocality": "El Cerrito",
+        "addressRegion": "CA",
+        "postalCode": "94530"
+      },
+      "address": "10636 San Pablo Ave, El Cerrito, CA 94530"
+    },
+    {
+      "name": "British Swim School at Hampton Inn & Suites LAX El Segundo",
+      "chain": "British Swim School",
+      "city": "El Segundo",
+      "state": "CA",
+      "website": "https://britishswimschool.com/westside-los-angeles-hawthorne/location/hampton-inn-suites-lax-el-segundo/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "888 North Pacific Coast Highway",
+        "addressLocality": "El Segundo",
+        "addressRegion": "CA",
+        "postalCode": "90245"
+      },
+      "address": "888 North Pacific Coast Highway, El Segundo, CA 90245"
+    },
+    {
+      "name": "British Swim School at Hilton Garden Inn LAX/El Segundo",
+      "chain": "British Swim School",
+      "city": "El Segundo",
+      "state": "CA",
+      "website": "https://britishswimschool.com/westside-los-angeles-hawthorne/location/hilton-garden-inn-lax-el-segundo/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "2100 East Mariposa Ave",
+        "addressLocality": "El Segundo",
+        "addressRegion": "CA",
+        "postalCode": "90245"
+      },
+      "address": "2100 East Mariposa Ave, El Segundo, CA 90245"
+    },
+    {
+      "name": "British Swim School at City Sports Club – Elk Grove / Vineyard",
+      "chain": "British Swim School",
+      "city": "Elk Grove",
+      "state": "CA",
+      "website": "https://britishswimschool.com/elk-grove/location/city-sports-elk-grove-calvine-road/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "8438 Elk Grove Florin Road",
+        "addressLocality": "Elk Grove",
+        "addressRegion": "CA",
+        "postalCode": "95624"
+      },
+      "address": "8438 Elk Grove Florin Road, Elk Grove, CA 95624"
+    },
+    {
+      "name": "British Swim School at 24 Hour Fitness – Escondido",
+      "chain": "British Swim School",
+      "city": "Escondido",
+      "state": "CA",
+      "website": "https://britishswimschool.com/san-diego-temecula-valley/location/24-hr-fitness-escondido/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "400 La Terraza Blvd",
+        "addressLocality": "Escondido",
+        "addressRegion": "CA",
+        "postalCode": "92025"
+      },
+      "address": "400 La Terraza Blvd, Escondido, CA 92025"
+    },
+    {
+      "name": "British Swim School at 24 Hour Fitness – Fontana Super Sport",
+      "chain": "British Swim School",
+      "city": "Fontana",
+      "state": "CA",
+      "website": "https://britishswimschool.com/fontana-eastvale/location/24-hour-fitness-fontana-super-sport/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "17204 Slover Ave.",
+        "addressLocality": "Fontana",
+        "addressRegion": "CA",
+        "postalCode": "92337"
+      },
+      "address": "17204 Slover Ave., Fontana, CA 92337"
+    },
+    {
+      "name": "British Swim School at LA Fitness – Fontana",
+      "chain": "British Swim School",
+      "city": "Fontana",
+      "state": "CA",
+      "website": "https://britishswimschool.com/fontana-eastvale/location/la-fitness-fontana/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "16289 Sierra Lakes Pkwy",
+        "addressLocality": "Fontana",
+        "addressRegion": "CA",
+        "postalCode": "92336"
+      },
+      "address": "16289 Sierra Lakes Pkwy, Fontana, CA 92336"
+    },
+    {
+      "name": "British Swim School at 24 Hour Fitness – Auto Mall Parkway",
+      "chain": "British Swim School",
+      "city": "Fremont",
+      "state": "CA",
+      "website": "https://britishswimschool.com/sanjose-fremont/location/24-hour-fitness-auto-mall-parkway/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "4500 Auto Mall Pkwy",
+        "addressLocality": "Fremont",
+        "addressRegion": "CA",
+        "postalCode": "94538"
+      },
+      "address": "4500 Auto Mall Pkwy, Fremont, CA 94538"
+    },
+    {
+      "name": "British Swim School at 24 Hour Fitness – Garden Grove",
+      "chain": "British Swim School",
+      "city": "Garden Grove",
+      "state": "CA",
+      "website": "https://britishswimschool.com/greater-anaheim/location/24-hour-fitness-garden-grove/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "9561 Chapman Ave",
+        "addressLocality": "Garden Grove",
+        "addressRegion": "CA",
+        "postalCode": "92841"
+      },
+      "address": "9561 Chapman Ave, Garden Grove, CA 92841"
+    },
+    {
+      "name": "British Swim School at 24 Hour Fitness – Glendale",
+      "chain": "British Swim School",
+      "city": "Glendale",
+      "state": "CA",
+      "website": "https://britishswimschool.com/glendale-burbank/location/24-hour-fitness-glendale/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "450 North Brand Blvd",
+        "addressLocality": "Glendale",
+        "addressRegion": "CA",
+        "postalCode": "91203"
+      },
+      "address": "450 North Brand Blvd, Glendale, CA 91203"
+    },
+    {
+      "name": "British Swim School at Chevy Chase Country Club",
+      "chain": "British Swim School",
+      "city": "Glendale",
+      "state": "CA",
+      "website": "https://britishswimschool.com/glendale-burbank/location/chevy-chase-country-club/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "3067 E Chevy Chase",
+        "addressLocality": "Glendale",
+        "addressRegion": "CA",
+        "postalCode": "91206"
+      },
+      "address": "3067 E Chevy Chase, Glendale, CA 91206"
+    },
+    {
+      "name": "British Swim School at 24 Hour Fitness – Glendora Sport",
+      "chain": "British Swim School",
+      "city": "Glendora",
+      "state": "CA",
+      "website": "https://britishswimschool.com/pomona-valley/location/24-hour-fitness-glendora-sport/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "1357 E. Gladstone St.",
+        "addressLocality": "Glendora",
+        "addressRegion": "CA",
+        "postalCode": "91741"
+      },
+      "address": "1357 E. Gladstone St., Glendora, CA 91741"
+    },
+    {
+      "name": "British Swim School at Hayward",
+      "chain": "British Swim School",
+      "city": "Hayward",
+      "state": "CA",
+      "website": "https://britishswimschool.com/tri-valley-castro-valley/location/hayward/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "24727 Amador St",
+        "addressLocality": "Hayward",
+        "addressRegion": "CA",
+        "postalCode": "94544"
+      },
+      "address": "24727 Amador St, Hayward, CA 94544"
+    },
+    {
+      "name": "British Swim School at 24 Hour Fitness – Hermosa Beach",
+      "chain": "British Swim School",
+      "city": "Hermosa Beach",
+      "state": "CA",
+      "website": "https://britishswimschool.com/torrance/location/24-hour-fitness-hermosa-beach/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "1601 Pacific Coast Hwy Suite 100",
+        "addressLocality": "Hermosa Beach",
+        "addressRegion": "CA",
+        "postalCode": "90254"
+      },
+      "address": "1601 Pacific Coast Hwy Suite 100, Hermosa Beach, CA 90254"
+    },
+    {
+      "name": "British Swim School at 24 Hour Fitness – Irvine Marketplace",
+      "chain": "British Swim School",
+      "city": "Irvine",
+      "state": "CA",
+      "website": "https://britishswimschool.com/san-diego-temecula-valley/location/24-hr-fitness-irvine-marketplace/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "13692 Jamboree Road",
+        "addressLocality": "Irvine",
+        "addressRegion": "CA",
+        "postalCode": "92606"
+      },
+      "address": "13692 Jamboree Road, Irvine, CA 92606"
+    },
+    {
+      "name": "British Swim School at LA Fitness – Woodbury Town Center",
+      "chain": "British Swim School",
+      "city": "Irvine",
+      "state": "CA",
+      "website": "https://britishswimschool.com/san-diego-temecula-valley/location/la-fitness-woodbury-town-center/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "6400 Irvine Blvd",
+        "addressLocality": "Irvine",
+        "addressRegion": "CA",
+        "postalCode": "92620"
+      },
+      "address": "6400 Irvine Blvd, Irvine, CA 92620"
+    },
+    {
+      "name": "British Swim School at 24 Hour Fitness – Lakewood / Long Beach",
+      "chain": "British Swim School",
+      "city": "Lakewood",
+      "state": "CA",
+      "website": "https://britishswimschool.com/alamitosbay-loscerritos/location/24-hour-fitness-lakewood/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "4821Del Amo Blvd",
+        "addressLocality": "Lakewood",
+        "addressRegion": "CA",
+        "postalCode": "90712"
+      },
+      "address": "4821Del Amo Blvd, Lakewood, CA 90712"
+    },
+    {
+      "name": "British Swim School at Livermore",
+      "chain": "British Swim School",
+      "city": "Livermore",
+      "state": "CA",
+      "website": "https://britishswimschool.com/tri-valley-castro-valley/location/livermore/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "2650 Kitty Hawk Road",
+        "addressLocality": "Livermore",
+        "addressRegion": "CA",
+        "postalCode": "94551"
+      },
+      "address": "2650 Kitty Hawk Road, Livermore, CA 94551"
+    },
+    {
+      "name": "British Swim School at 24 Hour Fitness – Cypress / Los Alamitos",
+      "chain": "British Swim School",
+      "city": "Los Alamitos",
+      "state": "CA",
+      "website": "https://britishswimschool.com/alamitosbay-loscerritos/location/24-hour-fitness-cypress-los-alamitos/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "4951 Katella Avenue",
+        "addressLocality": "Los Alamitos",
+        "addressRegion": "CA",
+        "postalCode": "90720"
+      },
+      "address": "4951 Katella Avenue, Los Alamitos, CA 90720"
+    },
+    {
+      "name": "British Swim School at Manteca",
+      "chain": "British Swim School",
+      "city": "Manteca",
+      "state": "CA",
+      "website": "https://britishswimschool.com/tri-valley-castro-valley/location/manteca/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "1090 N Main St, Manteca, CA 95336",
+        "addressLocality": "Manteca",
+        "addressRegion": "CA",
+        "postalCode": "95336"
+      },
+      "address": "1090 N Main St, Manteca, CA 95336, Manteca, CA 95336"
+    },
+    {
+      "name": "British Swim School at Aloft Hotel – Millbrae",
+      "chain": "British Swim School",
+      "city": "Millbrae",
+      "state": "CA",
+      "website": "https://britishswimschool.com/bayarea/location/aloft-hotel-millbrae/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "401 East Millbrae Avenue",
+        "addressLocality": "Millbrae",
+        "addressRegion": "CA",
+        "postalCode": "94030"
+      },
+      "address": "401 East Millbrae Avenue, Millbrae, CA 94030"
+    },
+    {
+      "name": "British Swim School at Millbrae Meadows Swim Club",
+      "chain": "British Swim School",
+      "city": "Millbrae",
+      "state": "CA",
+      "website": "https://britishswimschool.com/bayarea/location/millbrae-meadows-swim-club/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "1225 Helen Dr",
+        "addressLocality": "Millbrae",
+        "addressRegion": "CA",
+        "postalCode": "94030"
+      },
+      "address": "1225 Helen Dr, Millbrae, CA 94030"
+    },
+    {
+      "name": "British Swim School at 24 Hour Fitness – Moreno Valley",
+      "chain": "British Swim School",
+      "city": "Moreno Valley",
+      "state": "CA",
+      "website": "https://britishswimschool.com/riverside-moreno-valley/location/24-hour-fitness-moreno-valley/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "12660 Day St.",
+        "addressLocality": "Moreno Valley",
+        "addressRegion": "CA",
+        "postalCode": "92553"
+      },
+      "address": "12660 Day St., Moreno Valley, CA 92553"
+    },
+    {
+      "name": "British Swim School at 24 Hour Fitness – Mountain View",
+      "chain": "British Swim School",
+      "city": "Mounatin View",
+      "state": "CA",
+      "website": "https://britishswimschool.com/palo-alto/location/24-hour-fitness-mountain-view/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "550 Showers Drive",
+        "addressLocality": "Mounatin View",
+        "addressRegion": "CA",
+        "postalCode": "94040"
+      },
+      "address": "550 Showers Drive, Mounatin View, CA 94040"
+    },
+    {
+      "name": "British Swim School at LA Fitness – Murrieta",
+      "chain": "British Swim School",
+      "city": "Murrieta",
+      "state": "CA",
+      "website": "https://britishswimschool.com/san-diego-temecula-valley/location/la-fitness-murrieta/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "40985 California Oaks Rd",
+        "addressLocality": "Murrieta",
+        "addressRegion": "CA",
+        "postalCode": "92562"
+      },
+      "address": "40985 California Oaks Rd, Murrieta, CA 92562"
+    },
+    {
+      "name": "British Swim School at 24 Hour Fitness – Newpark Mall",
+      "chain": "British Swim School",
+      "city": "Newark",
+      "state": "CA",
+      "website": "https://britishswimschool.com/sanjose-fremont/location/24-hour-fitness-newpark-mall/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "2086 Newpark Mall Rd Ste 1001",
+        "addressLocality": "Newark",
+        "addressRegion": "CA",
+        "postalCode": "94560"
+      },
+      "address": "2086 Newpark Mall Rd Ste 1001, Newark, CA 94560"
+    },
+    {
+      "name": "British Swim School at 24 Hour Fitness – Oceanside",
+      "chain": "British Swim School",
+      "city": "Oceanside",
+      "state": "CA",
+      "website": "https://britishswimschool.com/carlsbad-encinitas/location/24-hour-fitness-oceanside/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "4655 Frazee Rd",
+        "addressLocality": "Oceanside",
+        "addressRegion": "CA",
+        "postalCode": "92057"
+      },
+      "address": "4655 Frazee Rd, Oceanside, CA 92057"
+    },
+    {
+      "name": "British Swim School at 24 Hour Fitness – Orange",
+      "chain": "British Swim School",
+      "city": "Orange",
+      "state": "CA",
+      "website": "https://britishswimschool.com/greater-anaheim/location/24-hour-fitness-orange/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "3600 W Orangewood Ave",
+        "addressLocality": "Orange",
+        "addressRegion": "CA",
+        "postalCode": "92868"
+      },
+      "address": "3600 W Orangewood Ave, Orange, CA 92868"
+    },
+    {
+      "name": "British Swim School at 24 Hour Fitness in The Collection",
+      "chain": "British Swim School",
+      "city": "Oxnard",
+      "state": "CA",
+      "website": "https://britishswimschool.com/greater-ventura/location/24-hour-fitness-in-the-collection/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "400 Town Center Dr",
+        "addressLocality": "Oxnard",
+        "addressRegion": "CA",
+        "postalCode": "93036"
+      },
+      "address": "400 Town Center Dr, Oxnard, CA 93036"
+    },
+    {
+      "name": "British Swim School at LA Fitness – Hastings Ranch Pasadena",
+      "chain": "British Swim School",
+      "city": "Pasadena",
+      "state": "CA",
+      "website": "https://britishswimschool.com/east-pasadena/location/la-fitness-hastings-ranch-pasadena/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "355 N Rosemead Blvd",
+        "addressLocality": "Pasadena",
+        "addressRegion": "CA",
+        "postalCode": "91107"
+      },
+      "address": "355 N Rosemead Blvd, Pasadena, CA 91107"
+    },
+    {
+      "name": "British Swim School at City Sports Club – Petaluma",
+      "chain": "British Swim School",
+      "city": "Petaluma",
+      "state": "CA",
+      "website": "https://britishswimschool.com/bayarea/location/city-sports-club-petaluma/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "477 North McDowell Boulevard",
+        "addressLocality": "Petaluma",
+        "addressRegion": "CA",
+        "postalCode": "94954"
+      },
+      "address": "477 North McDowell Boulevard, Petaluma, CA 94954"
+    },
+    {
+      "name": "British Swim School at Pleasanton",
+      "chain": "British Swim School",
+      "city": "Pleasanton",
+      "state": "CA",
+      "website": "https://britishswimschool.com/tri-valley-castro-valley/location/pleasanton/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "4770 Willow Rd",
+        "addressLocality": "Pleasanton",
+        "addressRegion": "CA",
+        "postalCode": "94588"
+      },
+      "address": "4770 Willow Rd, Pleasanton, CA 94588"
+    },
+    {
+      "name": "British Swim School at 24 Hour Fitness – Redwood City",
+      "chain": "British Swim School",
+      "city": "Redwood City",
+      "state": "CA",
+      "website": "https://britishswimschool.com/palo-alto/location/24-hour-fitness-redwood-city/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "1050 Broadway",
+        "addressLocality": "Redwood City",
+        "addressRegion": "CA",
+        "postalCode": "94063"
+      },
+      "address": "1050 Broadway, Redwood City, CA 94063"
     },
     {
       "name": "British Swim School of Richmond",
@@ -795,6 +1663,125 @@ const SWIM_SCHOOLS_DATA = {
       "phone": "+19253990450"
     },
     {
+      "name": "British Swim School at 24 Hour Fitness – Riverside",
+      "chain": "British Swim School",
+      "city": "Riverside",
+      "state": "CA",
+      "website": "https://britishswimschool.com/riverside-moreno-valley/location/24-hour-fitness-riverside/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "3490 Madison St",
+        "addressLocality": "Riverside",
+        "addressRegion": "CA",
+        "postalCode": "92504"
+      },
+      "address": "3490 Madison St, Riverside, CA 92504"
+    },
+    {
+      "name": "British Swim School at 24 Hour Fitness – Rohnert Park Super Sport",
+      "chain": "British Swim School",
+      "city": "Rohnert Park",
+      "state": "CA",
+      "website": "https://britishswimschool.com/bayarea/location/24-hour-fitness-rohnert-park-super-sport/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "6345 Commerce Boulevard",
+        "addressLocality": "Rohnert Park",
+        "addressRegion": "CA",
+        "postalCode": "94928"
+      },
+      "address": "6345 Commerce Boulevard, Rohnert Park, CA 94928"
+    },
+    {
+      "name": "British Swim School at 24 Hour Fitness – Laguna Sport",
+      "chain": "British Swim School",
+      "city": "Sacramento",
+      "state": "CA",
+      "website": "https://britishswimschool.com/elk-grove/location/24-hour-fitness-laguna-sport/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "8785 Center Parkway",
+        "addressLocality": "Sacramento",
+        "addressRegion": "CA",
+        "postalCode": "95823"
+      },
+      "address": "8785 Center Parkway, Sacramento, CA 95823"
+    },
+    {
+      "name": "British Swim School at 24 Hour Fitness – Kearny Mesa",
+      "chain": "British Swim School",
+      "city": "San Diego",
+      "state": "CA",
+      "website": "https://britishswimschool.com/san-diego-temecula-valley/location/24-hr-fitness-kearny-mesa/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "7715 Balboa Ave",
+        "addressLocality": "San Diego",
+        "addressRegion": "CA",
+        "postalCode": "92111"
+      },
+      "address": "7715 Balboa Ave, San Diego, CA 92111"
+    },
+    {
+      "name": "British Swim School at 24 Hour Fitness – Rancho Peñasquitos",
+      "chain": "British Swim School",
+      "city": "San Diego",
+      "state": "CA",
+      "website": "https://britishswimschool.com/san-diego-temecula-valley/location/24-hour-fitness-rancho-penasquitos/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "10025 Carmel Mountain Rd",
+        "addressLocality": "San Diego",
+        "addressRegion": "CA",
+        "postalCode": "92129"
+      },
+      "address": "10025 Carmel Mountain Rd, San Diego, CA 92129"
+    },
+    {
+      "name": "British Swim School at 24 Hour Fitness – UTC Mall",
+      "chain": "British Swim School",
+      "city": "San Diego",
+      "state": "CA",
+      "website": "https://britishswimschool.com/san-diego-temecula-valley/location/24-hour-fitness-utc-mall/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "8148 Genesee Ave",
+        "addressLocality": "San Diego",
+        "addressRegion": "CA",
+        "postalCode": "92122"
+      },
+      "address": "8148 Genesee Ave, San Diego, CA 92122"
+    },
+    {
+      "name": "British Swim School at 24 Hour Fitness – Potrero Hill",
+      "chain": "British Swim School",
+      "city": "San Francisco",
+      "state": "CA",
+      "website": "https://britishswimschool.com/bayarea/location/24-hour-fitness-potrero-hill/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "1645 Bryant Street",
+        "addressLocality": "San Francisco",
+        "addressRegion": "CA",
+        "postalCode": "94103"
+      },
+      "address": "1645 Bryant Street, San Francisco, CA 94103"
+    },
+    {
       "name": "British Swim School of San Francisco",
       "chain": "British Swim School",
       "city": "San Francisco",
@@ -819,6 +1806,227 @@ const SWIM_SCHOOLS_DATA = {
       "phone": "+16507775544"
     },
     {
+      "name": "British Swim School at 24 Hour Fitness – Capitol Expressway San Jose",
+      "chain": "British Swim School",
+      "city": "San Jose",
+      "state": "CA",
+      "website": "https://britishswimschool.com/sanjose-fremont/location/24-hour-fitness-capitol-expressway-san-jose/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "2920 Aborn Sq",
+        "addressLocality": "San Jose",
+        "addressRegion": "CA",
+        "postalCode": "95121"
+      },
+      "address": "2920 Aborn Sq, San Jose, CA 95121"
+    },
+    {
+      "name": "British Swim School at 24 Hour Fitness – Eastridge San Jose",
+      "chain": "British Swim School",
+      "city": "San Jose",
+      "state": "CA",
+      "website": "https://britishswimschool.com/sanjose-fremont/location/24-hour-fitness-eastridge-san-jose/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "2200 Eastridge Loop Suite 1428",
+        "addressLocality": "San Jose",
+        "addressRegion": "CA",
+        "postalCode": "95122"
+      },
+      "address": "2200 Eastridge Loop Suite 1428, San Jose, CA 95122"
+    },
+    {
+      "name": "British Swim School at 24 Hour Fitness – McKee Road East Side San Jose",
+      "chain": "British Swim School",
+      "city": "San Jose",
+      "state": "CA",
+      "website": "https://britishswimschool.com/sanjose-fremont/location/24-hours-fitness-mckee-road-east-side-san-jose/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "2323 McKee Rd",
+        "addressLocality": "San Jose",
+        "addressRegion": "CA",
+        "postalCode": "95116"
+      },
+      "address": "2323 McKee Rd, San Jose, CA 95116"
+    },
+    {
+      "name": "British Swim School at 24 Hour Fitness – Santa Teresa",
+      "chain": "British Swim School",
+      "city": "San Jose",
+      "state": "CA",
+      "website": "https://britishswimschool.com/santa-cruz-almaden/location/24-hour-fitness-santa-teresa/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "6223 Santa Teresa Blvd",
+        "addressLocality": "San Jose",
+        "addressRegion": "CA",
+        "postalCode": "95119"
+      },
+      "address": "6223 Santa Teresa Blvd, San Jose, CA 95119"
+    },
+    {
+      "name": "British Swim School at Pinehurst Cabana Club",
+      "chain": "British Swim School",
+      "city": "San Jose",
+      "state": "CA",
+      "website": "https://britishswimschool.com/santa-cruz-almaden/location/pinehurst-cc/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "886 Lewiston Dr",
+        "addressLocality": "San Jose",
+        "addressRegion": "CA",
+        "postalCode": "95136"
+      },
+      "address": "886 Lewiston Dr, San Jose, CA 95136"
+    },
+    {
+      "name": "British Swim School at San Leandro",
+      "chain": "British Swim School",
+      "city": "San Leandro",
+      "state": "CA",
+      "website": "https://britishswimschool.com/tri-valley-castro-valley/location/san-leandro/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "567 Floresta Blvd",
+        "addressLocality": "San Leandro",
+        "addressRegion": "CA",
+        "postalCode": "94578"
+      },
+      "address": "567 Floresta Blvd, San Leandro, CA 94578"
+    },
+    {
+      "name": "British Swim School at 24 Hour Fitness – San Mateo Super Sport",
+      "chain": "British Swim School",
+      "city": "San Mateo",
+      "state": "CA",
+      "website": "https://britishswimschool.com/bayarea/location/24-hour-fitness-san-mateo-super-sport/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "93 Bovet Road",
+        "addressLocality": "San Mateo",
+        "addressRegion": "CA",
+        "postalCode": "94402"
+      },
+      "address": "93 Bovet Road, San Mateo, CA 94402"
+    },
+    {
+      "name": "British Swim School at San Ramon",
+      "chain": "British Swim School",
+      "city": "San Ramon",
+      "state": "CA",
+      "website": "https://britishswimschool.com/tri-valley-castro-valley/location/san-ramon/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "4450 Norris Canyon Rd",
+        "addressLocality": "San Ramon",
+        "addressRegion": "CA",
+        "postalCode": "94583"
+      },
+      "address": "4450 Norris Canyon Rd, San Ramon, CA 94583"
+    },
+    {
+      "name": "British Swim School at Embassy Suites Hilton – Santa Clara Silicon Valley",
+      "chain": "British Swim School",
+      "city": "Santa Clara",
+      "state": "CA",
+      "website": "https://britishswimschool.com/greater-santa-clara/es/location/embassy-suites-hilton-santa-clara-silicon-valley/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "2885 Lakeside Dr",
+        "addressLocality": "Santa Clara",
+        "addressRegion": "CA",
+        "postalCode": "95054"
+      },
+      "address": "2885 Lakeside Dr, Santa Clara, CA 95054"
+    },
+    {
+      "name": "British Swim School at Kona Kai Swim and Racquet Club",
+      "chain": "British Swim School",
+      "city": "Santa Clara",
+      "state": "CA",
+      "website": "https://britishswimschool.com/palo-alto/location/kona-kai-swim-and-racquet-club/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "680 Hubbard Ave",
+        "addressLocality": "Santa Clara",
+        "addressRegion": "CA",
+        "postalCode": "95051"
+      },
+      "address": "680 Hubbard Ave, Santa Clara, CA 95051"
+    },
+    {
+      "name": "British Swim School at 24 Hour Fitness – Santa Cruz",
+      "chain": "British Swim School",
+      "city": "Santa Cruz",
+      "state": "CA",
+      "website": "https://britishswimschool.com/santa-cruz-almaden/location/24-hour-fitness-santa-cruz/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "1261 Soquel Ave",
+        "addressLocality": "Santa Cruz",
+        "addressRegion": "CA",
+        "postalCode": "95062"
+      },
+      "address": "1261 Soquel Ave, Santa Cruz, CA 95062"
+    },
+    {
+      "name": "British Swim School at 24 Hour Fitness – Santa Rosa Super Sport",
+      "chain": "British Swim School",
+      "city": "Santa Rosa",
+      "state": "CA",
+      "website": "https://britishswimschool.com/bayarea/location/24-hour-fitness-santa-rosa-super-sport/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "3550 Industrial Drive",
+        "addressLocality": "Santa Rosa",
+        "addressRegion": "CA",
+        "postalCode": "95403"
+      },
+      "address": "3550 Industrial Drive, Santa Rosa, CA 95403"
+    },
+    {
+      "name": "British Swim School at 24 Hour Fitness – Santee",
+      "chain": "British Swim School",
+      "city": "Santee",
+      "state": "CA",
+      "website": "https://britishswimschool.com/san-diego-temecula-valley/location/24-hour-fitness-santee/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "9906 Mission Gorge Road",
+        "addressLocality": "Santee",
+        "addressRegion": "CA",
+        "postalCode": "92071"
+      },
+      "address": "9906 Mission Gorge Road, Santee, CA 92071"
+    },
+    {
       "name": "British Swim School of South San Francisco",
       "chain": "British Swim School",
       "city": "South San Francisco",
@@ -841,6 +2049,125 @@ const SWIM_SCHOOLS_DATA = {
       },
       "address": "250 Gateway Boulevard, South San Francisco, CA 94080",
       "phone": "+16507775544"
+    },
+    {
+      "name": "British Swim School at 24 Hour Fitness – Sunnyvale",
+      "chain": "British Swim School",
+      "city": "Sunnyvale",
+      "state": "CA",
+      "website": "https://britishswimschool.com/palo-alto/location/24-hour-fitness-sunnyvale/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "762 Sunnyvale Saratoga Road",
+        "addressLocality": "Sunnyvale",
+        "addressRegion": "CA",
+        "postalCode": "94087"
+      },
+      "address": "762 Sunnyvale Saratoga Road, Sunnyvale, CA 94087"
+    },
+    {
+      "name": "British Swim School at LA Fitness – Temecula",
+      "chain": "British Swim School",
+      "city": "Temecula",
+      "state": "CA",
+      "website": "https://britishswimschool.com/san-diego-temecula-valley/location/la-fitness-temecula/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "29920 Temecula Pkwy",
+        "addressLocality": "Temecula",
+        "addressRegion": "CA",
+        "postalCode": "92592"
+      },
+      "address": "29920 Temecula Pkwy, Temecula, CA 92592"
+    },
+    {
+      "name": "British Swim School at Tracy",
+      "chain": "British Swim School",
+      "city": "Tracy",
+      "state": "CA",
+      "website": "https://britishswimschool.com/tri-valley-castro-valley/location/tracy/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "3200 Jaguar Run",
+        "addressLocality": "Tracy",
+        "addressRegion": "CA",
+        "postalCode": "95377"
+      },
+      "address": "3200 Jaguar Run, Tracy, CA 95377"
+    },
+    {
+      "name": "British Swim School at City Sports Club – Vallejo",
+      "chain": "British Swim School",
+      "city": "Vallejo",
+      "state": "CA",
+      "website": "https://britishswimschool.com/bayarea/location/city-sports-club-vallejo/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "105 Plaza Drive",
+        "addressLocality": "Vallejo",
+        "addressRegion": "CA",
+        "postalCode": "94591"
+      },
+      "address": "105 Plaza Drive, Vallejo, CA 94591"
+    },
+    {
+      "name": "British Swim School at 24 Hour Fitness – Walnut Creek Super-Sport Gym",
+      "chain": "British Swim School",
+      "city": "Walnut Creek",
+      "state": "CA",
+      "website": "https://britishswimschool.com/eastbay-north/location/24-hour-fitness-walnut-creek-super-sport-gym/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "2800 N. Main St.",
+        "addressLocality": "Walnut Creek",
+        "addressRegion": "CA",
+        "postalCode": "94597"
+      },
+      "address": "2800 N. Main St., Walnut Creek, CA 94597"
+    },
+    {
+      "name": "British Swim School at Holiday Inn – Windsor",
+      "chain": "British Swim School",
+      "city": "Windsor",
+      "state": "CA",
+      "website": "https://britishswimschool.com/bayarea/location/holiday-inn-windsor/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "8755 Old Redwood Hwy",
+        "addressLocality": "Windsor",
+        "addressRegion": "CA",
+        "postalCode": "95492"
+      },
+      "address": "8755 Old Redwood Hwy, Windsor, CA 95492"
+    },
+    {
+      "name": "British Swim School at 24 Hour Fitness Woodland Hills at Topanga Village",
+      "chain": "British Swim School",
+      "city": "Woodlands Hills",
+      "state": "CA",
+      "website": "https://britishswimschool.com/south-conejo-valley/location/24-hour-fitness-woodland-hills-at-topanga-village/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "6220 North Topanga Blvd",
+        "addressLocality": "Woodlands Hills",
+        "addressRegion": "CA",
+        "postalCode": "91367"
+      },
+      "address": "6220 North Topanga Blvd, Woodlands Hills, CA 91367"
     },
     {
       "name": "Goldfish Swim School - Aliso Viejo",
@@ -2041,6 +3368,210 @@ const SWIM_SCHOOLS_DATA = {
   ],
   "CO": [
     {
+      "name": "British Swim School at 24 Hour Fitness – Arvada West",
+      "chain": "British Swim School",
+      "city": "Arvada",
+      "state": "CO",
+      "website": "https://britishswimschool.com/flatirons/location/24-hour-fitness-arvada-west/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "12680 West 64th Avenue",
+        "addressLocality": "Arvada",
+        "addressRegion": "CO",
+        "postalCode": "80004"
+      },
+      "address": "12680 West 64th Avenue, Arvada, CO 80004"
+    },
+    {
+      "name": "British Swim School at 24 Hour Fitness – North Boulder",
+      "chain": "British Swim School",
+      "city": "Boulder",
+      "state": "CO",
+      "website": "https://britishswimschool.com/flatirons/location/24-hour-fitness-north-boulder/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "2900 Iris Ave",
+        "addressLocality": "Boulder",
+        "addressRegion": "CO",
+        "postalCode": "80301"
+      },
+      "address": "2900 Iris Ave, Boulder, CO 80301"
+    },
+    {
+      "name": "British Swim School at Courtyard by Marriott – Colorado Springs South",
+      "chain": "British Swim School",
+      "city": "Colorado Springs",
+      "state": "CO",
+      "website": "https://britishswimschool.com/el-paso-pueblo-counties/location/courtyard-by-marriott-colorado-springs-south/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "2570 Tenderfoot Hill St",
+        "addressLocality": "Colorado Springs",
+        "addressRegion": "CO",
+        "postalCode": "80906"
+      },
+      "address": "2570 Tenderfoot Hill St, Colorado Springs, CO 80906"
+    },
+    {
+      "name": "British Swim School at Residence Inn – Colorado Springs North/Interquest",
+      "chain": "British Swim School",
+      "city": "Colorado Springs",
+      "state": "CO",
+      "website": "https://britishswimschool.com/cos-castlerock/location/residence-inn-colorado-springs-north-interquest/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "9805 Federal Dr",
+        "addressLocality": "Colorado Springs",
+        "addressRegion": "CO",
+        "postalCode": "80921"
+      },
+      "address": "9805 Federal Dr, Colorado Springs, CO 80921"
+    },
+    {
+      "name": "British Swim School at Spark by Hilton – Colorado Springs",
+      "chain": "British Swim School",
+      "city": "Colorado Springs",
+      "state": "CO",
+      "website": "https://britishswimschool.com/cos-castlerock/location/spark-hotel/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "7245 Commerce Center Drive",
+        "addressLocality": "Colorado Springs",
+        "addressRegion": "CO",
+        "postalCode": "80919"
+      },
+      "address": "7245 Commerce Center Drive, Colorado Springs, CO 80919"
+    },
+    {
+      "name": "British Swim School at 24 Hour Fitness – Alameda Ave",
+      "chain": "British Swim School",
+      "city": "Denver",
+      "state": "CO",
+      "website": "https://britishswimschool.com/denver-central-north-colorado/location/24-hour-fitness-alameda-ave/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "4120 E Alameda Ave",
+        "addressLocality": "Denver",
+        "addressRegion": "CO",
+        "postalCode": "80246"
+      },
+      "address": "4120 E Alameda Ave, Denver, CO 80246"
+    },
+    {
+      "name": "British Swim School at 24 Hour Fitness – Fort Collins",
+      "chain": "British Swim School",
+      "city": "Fort Collins",
+      "state": "CO",
+      "website": "https://britishswimschool.com/denver-central-north-colorado/location/24-hour-fitness-fort-collins/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "2208 E Harmony Rd",
+        "addressLocality": "Fort Collins",
+        "addressRegion": "CO",
+        "postalCode": "80528"
+      },
+      "address": "2208 E Harmony Rd, Fort Collins, CO 80528"
+    },
+    {
+      "name": "British Swim School at Gold’s Gym Greeley",
+      "chain": "British Swim School",
+      "city": "Greeley",
+      "state": "CO",
+      "website": "https://britishswimschool.com/denver-central-north-colorado/location/golds-gym-greeley/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "3001 23rd Ave",
+        "addressLocality": "Greeley",
+        "addressRegion": "CO",
+        "postalCode": "80631"
+      },
+      "address": "3001 23rd Ave, Greeley, CO 80631"
+    },
+    {
+      "name": "British Swim School at Hilton Garden Inn – Denver / Highlands Ranch",
+      "chain": "British Swim School",
+      "city": "Highlands Ranch",
+      "state": "CO",
+      "website": "https://britishswimschool.com/denver-central-north-colorado/location/hilton-garden-inn-denver-highlands-ranch/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "1050 Plaza Dr",
+        "addressLocality": "Highlands Ranch",
+        "addressRegion": "CO",
+        "postalCode": "80126"
+      },
+      "address": "1050 Plaza Dr, Highlands Ranch, CO 80126"
+    },
+    {
+      "name": "British Swim School at 24 Hour Fitness – Lafayette",
+      "chain": "British Swim School",
+      "city": "Lafayette",
+      "state": "CO",
+      "website": "https://britishswimschool.com/flatirons/location/24-hour-fitness-lafayette/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "851 US-287",
+        "addressLocality": "Lafayette",
+        "addressRegion": "CO",
+        "postalCode": "80026"
+      },
+      "address": "851 US-287, Lafayette, CO 80026"
+    },
+    {
+      "name": "British Swim School at 24Hr Fitness – Parker",
+      "chain": "British Swim School",
+      "city": "Parker",
+      "state": "CO",
+      "website": "https://britishswimschool.com/cos-castlerock/location/24hr-fitness-parker/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "11445 Twenty Mile Rd.",
+        "addressLocality": "Parker",
+        "addressRegion": "CO",
+        "postalCode": "80134"
+      },
+      "address": "11445 Twenty Mile Rd., Parker, CO 80134"
+    },
+    {
+      "name": "British Swim School at Denver Marriott Westminster",
+      "chain": "British Swim School",
+      "city": "Westminster",
+      "state": "CO",
+      "website": "https://britishswimschool.com/flatirons/location/denver-marriott-westminster/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "7000 Church Ranch Boulevard",
+        "addressLocality": "Westminster",
+        "addressRegion": "CO",
+        "postalCode": "80021"
+      },
+      "address": "7000 Church Ranch Boulevard, Westminster, CO 80021"
+    },
+    {
       "name": "Goldfish Swim School - Superior",
       "chain": "Goldfish Swim School",
       "city": "Superior",
@@ -2551,6 +4082,74 @@ const SWIM_SCHOOLS_DATA = {
   ],
   "CT": [
     {
+      "name": "British Swim School at LA Fitness – Farmington",
+      "chain": "British Swim School",
+      "city": "Farmington",
+      "state": "CT",
+      "website": "https://britishswimschool.com/hartford/location/la-fitness-farmington/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "1600 SE Rd",
+        "addressLocality": "Farmington",
+        "addressRegion": "CT",
+        "postalCode": "06032"
+      },
+      "address": "1600 SE Rd, Farmington, CT 06032"
+    },
+    {
+      "name": "British Swim School at Residence Inn by Marriott New Haven Hamden",
+      "chain": "British Swim School",
+      "city": "Hamden",
+      "state": "CT",
+      "website": "https://britishswimschool.com/wallingford/location/residence-inn-by-marriott-new-haven-hamden/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "2312 Whitney Avenue",
+        "addressLocality": "Hamden",
+        "addressRegion": "CT",
+        "postalCode": "06518"
+      },
+      "address": "2312 Whitney Avenue, Hamden, CT 06518"
+    },
+    {
+      "name": "British Swim School at Holiday Inn Express Newington – Hartford",
+      "chain": "British Swim School",
+      "city": "Newington",
+      "state": "CT",
+      "website": "https://britishswimschool.com/hartford/location/holiday-inn-express-newington-hartford/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "2553 Berlin Tpke",
+        "addressLocality": "Newington",
+        "addressRegion": "CT",
+        "postalCode": "6111"
+      },
+      "address": "2553 Berlin Tpke, Newington, CT 6111"
+    },
+    {
+      "name": "British Swim School at Hampton Inn and Suites by Hilton North Haven",
+      "chain": "British Swim School",
+      "city": "North Haven",
+      "state": "CT",
+      "website": "https://britishswimschool.com/wallingford/location/hampton-inn-and-suites-by-hilton-north-haven/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "700 Universal Drive North",
+        "addressLocality": "North Haven",
+        "addressRegion": "CT",
+        "postalCode": "06473"
+      },
+      "address": "700 Universal Drive North, North Haven, CT 06473"
+    },
+    {
       "name": "Goldfish Swim School - Norwalk",
       "chain": "Goldfish Swim School",
       "city": "Norwalk",
@@ -2806,6 +4405,57 @@ const SWIM_SCHOOLS_DATA = {
   ],
   "DE": [
     {
+      "name": "British Swim School at LA Fitness – Bear",
+      "chain": "British Swim School",
+      "city": "Bear",
+      "state": "DE",
+      "website": "https://britishswimschool.com/northern-delaware/location/la-fitness-bear/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "900 Eden Circle",
+        "addressLocality": "Bear",
+        "addressRegion": "DE",
+        "postalCode": "19701"
+      },
+      "address": "900 Eden Circle, Bear, DE 19701"
+    },
+    {
+      "name": "British Swim School at Modern Maturity Center – Dover",
+      "chain": "British Swim School",
+      "city": "Dover",
+      "state": "DE",
+      "website": "https://britishswimschool.com/northern-delaware/location/modern-maturity-center-dover/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "1121 Forrest Ave.",
+        "addressLocality": "Dover",
+        "addressRegion": "DE",
+        "postalCode": "19904"
+      },
+      "address": "1121 Forrest Ave., Dover, DE 19904"
+    },
+    {
+      "name": "British Swim School at Newark Senior Center",
+      "chain": "British Swim School",
+      "city": "Newark",
+      "state": "DE",
+      "website": "https://britishswimschool.com/northern-delaware/location/newark-senior-center/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "200 Whitechapel Drive",
+        "addressLocality": "Newark",
+        "addressRegion": "DE",
+        "postalCode": "19713"
+      },
+      "address": "200 Whitechapel Drive, Newark, DE 19713"
+    },
+    {
       "name": "Goldfish Swim School - Pike Creek",
       "chain": "Goldfish Swim School",
       "city": "Pike Creek",
@@ -2827,37 +4477,6 @@ const SWIM_SCHOOLS_DATA = {
       },
       "address": "4760 Limestone Road, Wilmington, DE 19808",
       "phone": "+13026651590"
-    },
-    {
-      "name": "British Swim School of Northern Delaware",
-      "chain": "British Swim School",
-      "city": "Newark",
-      "state": "DE",
-      "website": "https://britishswimschool.com/northern-delaware/",
-      "programs": [
-        "infant",
-        "toddler",
-        "preschool",
-        "school-age",
-        "adult"
-      ],
-      "indoor": true,
-      "yearRound": true,
-      "phone": "+13025046685",
-      "poolAddresses": [
-        {
-          "venue": "Modern Maturity Center - Dover",
-          "address": "1121 Forrest Ave Dover, DE 19904"
-        },
-        {
-          "venue": "LA Fitness - Bear",
-          "address": "900 Eden Circle Bear, DE 19701"
-        },
-        {
-          "venue": "Newark Senior Center",
-          "address": "200 Whitechapel Drive Newark, DE 19713"
-        }
-      ]
     },
     {
       "name": "Swim School Inc. - Newark",
@@ -2931,6 +4550,40 @@ const SWIM_SCHOOLS_DATA = {
   ],
   "DC": [
     {
+      "name": "British Swim School at Edlavitch Jewish Community Center",
+      "chain": "British Swim School",
+      "city": "Washington",
+      "state": "DC",
+      "website": "https://britishswimschool.com/north-washington-dc-capital-suburbs/location/edlavitch-jewish-community-center/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "1529 16th St NW",
+        "addressLocality": "Washington",
+        "addressRegion": "DC",
+        "postalCode": "20036"
+      },
+      "address": "1529 16th St NW, Washington, DC 20036"
+    },
+    {
+      "name": "British Swim School at Hyatt Place Washington DC/Georgetown/West End",
+      "chain": "British Swim School",
+      "city": "Washington",
+      "state": "DC",
+      "website": "https://britishswimschool.com/north-washington-dc-capital-suburbs/location/hyatt-place-washington-dc-georgetown-west-end/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "2121 M Street, NW,",
+        "addressLocality": "Washington",
+        "addressRegion": "DC",
+        "postalCode": "20037"
+      },
+      "address": "2121 M Street, NW,, Washington, DC 20037"
+    },
+    {
       "name": "Old City Swim School",
       "chain": "Independent",
       "city": "Washington",
@@ -2992,29 +4645,6 @@ const SWIM_SCHOOLS_DATA = {
       },
       "address": "3100 14th St NW, Washington, DC 20010",
       "phone": "+12028889954"
-    },
-    {
-      "name": "British Swim School of North Washington D.C.",
-      "chain": "British Swim School",
-      "city": "Washington",
-      "state": "DC",
-      "website": "https://britishswimschool.com/north-washington-dc-capital-suburbs/",
-      "programs": [
-        "infant",
-        "toddler",
-        "preschool",
-        "school-age",
-        "adult"
-      ],
-      "indoor": true,
-      "yearRound": true,
-      "phone": "+12029883825",
-      "poolAddresses": [
-        {
-          "venue": "Hyatt Place Washington DC/Georgetown/West End",
-          "address": "2121 M. St. NW Washington, DC 20037"
-        }
-      ]
     },
     {
       "name": "Capital Splash Swim Academy",
@@ -3080,6 +4710,74 @@ const SWIM_SCHOOLS_DATA = {
   ],
   "FL": [
     {
+      "name": "British Swim School at LA Fitness Altamonte Springs at Montgomery",
+      "chain": "British Swim School",
+      "city": "Altamonte Springs",
+      "state": "FL",
+      "website": "https://britishswimschool.com/northwest-orlando/location/la-fitness-altamonte-springs-at-montgomery/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "1074 Montgomery Road Suite A",
+        "addressLocality": "Altamonte Springs",
+        "addressRegion": "FL",
+        "postalCode": "32714"
+      },
+      "address": "1074 Montgomery Road Suite A, Altamonte Springs, FL 32714"
+    },
+    {
+      "name": "British Swim School at LA Fitness – Boca Raton East",
+      "chain": "British Swim School",
+      "city": "Boca Raton",
+      "state": "FL",
+      "website": "https://britishswimschool.com/east-delray-beach/location/la-fitness-boca-raton-east/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "4950 Technology Way",
+        "addressLocality": "Boca Raton",
+        "addressRegion": "FL",
+        "postalCode": "33431"
+      },
+      "address": "4950 Technology Way, Boca Raton, FL 33431"
+    },
+    {
+      "name": "British Swim School at LA Fitness – East Bay Dr",
+      "chain": "British Swim School",
+      "city": "Clearwater",
+      "state": "FL",
+      "website": "https://britishswimschool.com/tampa-bay/location/la-fitness-east-bay-dr/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "5320 E Bay Dr",
+        "addressLocality": "Clearwater",
+        "addressRegion": "FL",
+        "postalCode": "33764"
+      },
+      "address": "5320 E Bay Dr, Clearwater, FL 33764"
+    },
+    {
+      "name": "British Swim School at LA Fitness – Gulf to Bay",
+      "chain": "British Swim School",
+      "city": "Clearwater",
+      "state": "FL",
+      "website": "https://britishswimschool.com/tampa-bay/location/la-fitness-gulf-to-bay/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "2134 Gulf to Bay Blvd",
+        "addressLocality": "Clearwater",
+        "addressRegion": "FL",
+        "postalCode": "33765"
+      },
+      "address": "2134 Gulf to Bay Blvd, Clearwater, FL 33765"
+    },
+    {
       "name": "British Swim School of Hialeah",
       "chain": "British Swim School",
       "city": "Hialeah",
@@ -3104,78 +4802,293 @@ const SWIM_SCHOOLS_DATA = {
       "phone": "+18444467946"
     },
     {
-      "name": "British Swim School of Miami",
+      "name": "British Swim School at LA Fitness – East Arlington",
+      "chain": "British Swim School",
+      "city": "Jacksonville",
+      "state": "FL",
+      "website": "https://britishswimschool.com/jacksonville-beaches-orange-park/location/la-fitness-east-arlington/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "11901 Atlantic Blvd",
+        "addressLocality": "Jacksonville",
+        "addressRegion": "FL",
+        "postalCode": "32225"
+      },
+      "address": "11901 Atlantic Blvd, Jacksonville, FL 32225"
+    },
+    {
+      "name": "British Swim School at LA Fitness – Jacksonville-Old Augustine",
+      "chain": "British Swim School",
+      "city": "Jacksonville",
+      "state": "FL",
+      "website": "https://britishswimschool.com/southside-jacksonville/location/la-fitness-jacksonville-old-augustine/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "11250 Old St. Augustine Road",
+        "addressLocality": "Jacksonville",
+        "addressRegion": "FL",
+        "postalCode": "32257"
+      },
+      "address": "11250 Old St. Augustine Road, Jacksonville, FL 32257"
+    },
+    {
+      "name": "British Swim School at EoS Fitness – Kissimmee",
+      "chain": "British Swim School",
+      "city": "Kissimmee",
+      "state": "FL",
+      "website": "https://britishswimschool.com/south-orlando/location/eos-fitness-kissimmee/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "1345 E Osceola Parkway",
+        "addressLocality": "Kissimmee",
+        "addressRegion": "FL",
+        "postalCode": "34744"
+      },
+      "address": "1345 E Osceola Parkway, Kissimmee, FL 34744"
+    },
+    {
+      "name": "British Swim School at LA Fitness – Lake Mary",
+      "chain": "British Swim School",
+      "city": "Lake Mary",
+      "state": "FL",
+      "website": "https://britishswimschool.com/northeast-orlando/location/la-fitness-lake-mary/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "3851 Lake Emma Road",
+        "addressLocality": "Lake Mary",
+        "addressRegion": "FL",
+        "postalCode": "32746"
+      },
+      "address": "3851 Lake Emma Road, Lake Mary, FL 32746"
+    },
+    {
+      "name": "British Swim School at EoS Fitness – Land O’ Lakes",
+      "chain": "British Swim School",
+      "city": "Land O' Lakes",
+      "state": "FL",
+      "website": "https://britishswimschool.com/north-tampa/location/eos-land-o-lakes/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "2194 Argosy Drive",
+        "addressLocality": "Land O' Lakes",
+        "addressRegion": "FL",
+        "postalCode": "34639"
+      },
+      "address": "2194 Argosy Drive, Land O' Lakes, FL 34639"
+    },
+    {
+      "name": "British Swim School at LA Fitness – Missouri Ave",
+      "chain": "British Swim School",
+      "city": "Largo",
+      "state": "FL",
+      "website": "https://britishswimschool.com/tampa-bay/location/la-fitness-missouri-ave/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "1229 Missouri Ave N",
+        "addressLocality": "Largo",
+        "addressRegion": "FL",
+        "postalCode": "33770"
+      },
+      "address": "1229 Missouri Ave N, Largo, FL 33770"
+    },
+    {
+      "name": "British Swim School at EoS Fitness – Lutz",
+      "chain": "British Swim School",
+      "city": "Lutz",
+      "state": "FL",
+      "website": "https://britishswimschool.com/north-tampa/location/eos-fitness-lutz/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "17634 Harpers Run",
+        "addressLocality": "Lutz",
+        "addressRegion": "FL",
+        "postalCode": "33558"
+      },
+      "address": "17634 Harpers Run, Lutz, FL 33558"
+    },
+    {
+      "name": "British Swim School at LA Fitness – Doral",
       "chain": "British Swim School",
       "city": "Miami",
       "state": "FL",
-      "website": "https://britishswimschool.com/greater-miami/",
-      "programs": [
-        "infant",
-        "toddler",
-        "preschool",
-        "school-age",
-        "adult"
-      ],
-      "indoor": true,
-      "yearRound": true,
-      "phone": "+18444467946",
-      "poolAddresses": [
-        {
-          "venue": "Pembroke Pines",
-          "address": "6861 SW 196th Ave Suite 405 Pembroke Pines FL 33332"
-        },
-        {
-          "venue": "LA Fitness - North Miami Beach",
-          "address": "1580 NE Miami Gardens Dr Miami, FL 33179"
-        },
-        {
-          "venue": "LA Fitness - Hialeah Gardens",
-          "address": "5730 NW 183rd St Hialeah, FL 33015"
-        },
-        {
-          "venue": "LA Fitness - Kendall",
-          "address": "8555 SW 124th Ave Miami, FL 33183"
-        },
-        {
-          "venue": "LA Fitness - Doral",
-          "address": "10055 NW 41st St Miami, FL 33178"
-        }
-      ]
+      "website": "https://britishswimschool.com/greater-miami/location/la-fitness-doral/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "10055 NW 41st Street",
+        "addressLocality": "Miami",
+        "addressRegion": "FL",
+        "postalCode": "33178"
+      },
+      "address": "10055 NW 41st Street, Miami, FL 33178"
     },
     {
-      "name": "British Swim School of Orlando",
+      "name": "British Swim School at LA Fitness – Kendall",
+      "chain": "British Swim School",
+      "city": "Miami",
+      "state": "FL",
+      "website": "https://britishswimschool.com/greater-miami/location/la-fitness-kendall/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "8555 SW 124th Ave",
+        "addressLocality": "Miami",
+        "addressRegion": "FL",
+        "postalCode": "33183"
+      },
+      "address": "8555 SW 124th Ave, Miami, FL 33183"
+    },
+    {
+      "name": "British Swim School at LA Fitness – North Miami Beach",
+      "chain": "British Swim School",
+      "city": "Miami",
+      "state": "FL",
+      "website": "https://britishswimschool.com/greater-miami/location/la-fitness-north-miami-beach/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "1580 NE Miami Gardens Drive",
+        "addressLocality": "Miami",
+        "addressRegion": "FL",
+        "postalCode": "33179"
+      },
+      "address": "1580 NE Miami Gardens Drive, Miami, FL 33179"
+    },
+    {
+      "name": "British Swim School at LA Fitness – Blanding",
+      "chain": "British Swim School",
+      "city": "Orange Park",
+      "state": "FL",
+      "website": "https://britishswimschool.com/jacksonville-beaches-orange-park/location/la-fitness-blanding/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "661 Blanding Blvd ste 800",
+        "addressLocality": "Orange Park",
+        "addressRegion": "FL",
+        "postalCode": "32073"
+      },
+      "address": "661 Blanding Blvd ste 800, Orange Park, FL 32073"
+    },
+    {
+      "name": "British Swim School at EoS Fitness – Orlando",
       "chain": "British Swim School",
       "city": "Orlando",
       "state": "FL",
-      "website": "https://britishswimschool.com/south-orlando/",
-      "programs": [
-        "infant",
-        "toddler",
-        "preschool",
-        "school-age",
-        "adult"
-      ],
-      "indoor": true,
-      "yearRound": true,
-      "phone": "+14075746916",
-      "poolAddresses": [
-        {
-          "venue": "LA Fitness - Waterford Lakes",
-          "address": "815 Alafaya Trail Orlando, FL 32828"
-        },
-        {
-          "venue": "Hunters Creek",
-          "address": "12700 South Orange Blossom Trail Orlando, FL 32837"
-        },
-        {
-          "venue": "Lake Nona",
-          "address": "12922 Sunstone Ave Suite 100 Orlando, FL 32832"
-        },
-        {
-          "venue": "EoS Fitness - Kissimmee",
-          "address": "1345 E Osceola Parkway Kissimmee, FL 34744"
-        }
-      ]
+      "website": "https://britishswimschool.com/northwest-orlando/location/eos-fitness-orlando/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "5732 N Hiawassee Rd",
+        "addressLocality": "Orlando",
+        "addressRegion": "FL",
+        "postalCode": "32810"
+      },
+      "address": "5732 N Hiawassee Rd, Orlando, FL 32810"
+    },
+    {
+      "name": "British Swim School at Hunters Creek",
+      "chain": "British Swim School",
+      "city": "Orlando",
+      "state": "FL",
+      "website": "https://britishswimschool.com/south-orlando/location/hunters-creek/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "12700 South Orange Blossom Trail",
+        "addressLocality": "Orlando",
+        "addressRegion": "FL",
+        "postalCode": "32837"
+      },
+      "address": "12700 South Orange Blossom Trail, Orlando, FL 32837"
+    },
+    {
+      "name": "British Swim School at LA Fitness – Waterford Lakes",
+      "chain": "British Swim School",
+      "city": "Orlando",
+      "state": "FL",
+      "website": "https://britishswimschool.com/south-orlando/location/la-fitness-waterford-lakes/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "815 Alafaya Trail",
+        "addressLocality": "Orlando",
+        "addressRegion": "FL",
+        "postalCode": "32828"
+      },
+      "address": "815 Alafaya Trail, Orlando, FL 32828"
+    },
+    {
+      "name": "British Swim School at Lake Nona",
+      "chain": "British Swim School",
+      "city": "Orlando",
+      "state": "FL",
+      "website": "https://britishswimschool.com/south-orlando/location/lake-nona/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "12922 Sunstone Ave",
+        "addressLocality": "Orlando",
+        "addressRegion": "FL",
+        "postalCode": "32832"
+      },
+      "address": "12922 Sunstone Ave, Orlando, FL 32832"
+    },
+    {
+      "name": "British Swim School at LA Fitness – Donald Ross Road",
+      "chain": "British Swim School",
+      "city": "Palm Beach Gardens",
+      "state": "FL",
+      "website": "https://britishswimschool.com/palm-beach-gardens/location/la-fitness-donald-ross-road/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "5260 Donald Ross Rd",
+        "addressLocality": "Palm Beach Gardens",
+        "addressRegion": "FL",
+        "postalCode": "33418"
+      },
+      "address": "5260 Donald Ross Rd, Palm Beach Gardens, FL 33418"
+    },
+    {
+      "name": "British Swim School at Pembroke Pines",
+      "chain": "British Swim School",
+      "city": "Pembroke Pines",
+      "state": "FL",
+      "website": "https://britishswimschool.com/greater-miami/location/british-swim-school-pembroke-pines/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "6861 SW 196th Ave Suite 405",
+        "addressLocality": "Pembroke Pines",
+        "addressRegion": "FL",
+        "postalCode": "33332"
+      },
+      "address": "6861 SW 196th Ave Suite 405, Pembroke Pines, FL 33332"
     },
     {
       "name": "British Swim School of Pembroke Pines",
@@ -3202,6 +5115,108 @@ const SWIM_SCHOOLS_DATA = {
       "phone": "+19544177911"
     },
     {
+      "name": "British Swim School at Holiday Inn Express NW Pensacola",
+      "chain": "British Swim School",
+      "city": "Pensacola",
+      "state": "FL",
+      "website": "https://britishswimschool.com/greater-pensacola/location/holiday-inn-express-nw-pensacola/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "130 Loblolly Lane",
+        "addressLocality": "Pensacola",
+        "addressRegion": "FL",
+        "postalCode": "32526"
+      },
+      "address": "130 Loblolly Lane, Pensacola, FL 32526"
+    },
+    {
+      "name": "British Swim School at LA Fitness – Pompano Beach",
+      "chain": "British Swim School",
+      "city": "Pompano Beach",
+      "state": "FL",
+      "website": "https://britishswimschool.com/east-delray-beach/location/la-fitness-pompano-beach/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "1000 North Federal Highway",
+        "addressLocality": "Pompano Beach",
+        "addressRegion": "FL",
+        "postalCode": "33062"
+      },
+      "address": "1000 North Federal Highway, Pompano Beach, FL 33062"
+    },
+    {
+      "name": "British Swim School at LA Fitness – St. Lucie West Blvd",
+      "chain": "British Swim School",
+      "city": "Port St. Lucie",
+      "state": "FL",
+      "website": "https://britishswimschool.com/treasure-coast/location/la-fitness-st-lucie-west-blvd/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "1367 St. Lucie W Blvd",
+        "addressLocality": "Port St. Lucie",
+        "addressRegion": "FL",
+        "postalCode": "34986"
+      },
+      "address": "1367 St. Lucie W Blvd, Port St. Lucie, FL 34986"
+    },
+    {
+      "name": "British Swim School at LA Fitness – Sanford",
+      "chain": "British Swim School",
+      "city": "Sanford",
+      "state": "FL",
+      "website": "https://britishswimschool.com/northeast-orlando/location/la-fitness-sanford/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "300 W Lake Mary Blvd",
+        "addressLocality": "Sanford",
+        "addressRegion": "FL",
+        "postalCode": "32773"
+      },
+      "address": "300 W Lake Mary Blvd, Sanford, FL 32773"
+    },
+    {
+      "name": "British Swim School at Holiday Inn Express St Augustine – Vilano Beach",
+      "chain": "British Swim School",
+      "city": "St. Augustine",
+      "state": "FL",
+      "website": "https://britishswimschool.com/southside-jacksonville/location/holiday-inn-express-st-augustine-vilano-beach/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "140 Vilano Road",
+        "addressLocality": "St. Augustine",
+        "addressRegion": "FL",
+        "postalCode": "32084"
+      },
+      "address": "140 Vilano Road, St. Augustine, FL 32084"
+    },
+    {
+      "name": "British Swim School at LA Fitness – Tyrone Square",
+      "chain": "British Swim School",
+      "city": "St. Petersburg",
+      "state": "FL",
+      "website": "https://britishswimschool.com/tampa-bay/location/la-fitness-tyrone-square/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "7044 22nd Ave N",
+        "addressLocality": "St. Petersburg",
+        "addressRegion": "FL",
+        "postalCode": "33710"
+      },
+      "address": "7044 22nd Ave N, St. Petersburg, FL 33710"
+    },
+    {
       "name": "British Swim School of Sunrise",
       "chain": "British Swim School",
       "city": "Sunrise",
@@ -3226,11 +5241,96 @@ const SWIM_SCHOOLS_DATA = {
       "phone": "+19543411718"
     },
     {
+      "name": "British Swim School at EoS Fitness – Carrollwood",
+      "chain": "British Swim School",
+      "city": "Tampa",
+      "state": "FL",
+      "website": "https://britishswimschool.com/tampa-bay/location/eos-fitness-carrollwood/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "5320 Erlich Road",
+        "addressLocality": "Tampa",
+        "addressRegion": "FL",
+        "postalCode": "33624"
+      },
+      "address": "5320 Erlich Road, Tampa, FL 33624"
+    },
+    {
+      "name": "British Swim School at Esporta Fitness – Cypress Preserve",
+      "chain": "British Swim School",
+      "city": "Tampa",
+      "state": "FL",
+      "website": "https://britishswimschool.com/north-tampa/location/esporta-fitness-cypress-preserve/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "5225 CYPRESS PRESERVE DRIVE",
+        "addressLocality": "Tampa",
+        "addressRegion": "FL",
+        "postalCode": "33647"
+      },
+      "address": "5225 CYPRESS PRESERVE DRIVE, Tampa, FL 33647"
+    },
+    {
+      "name": "British Swim School at LA Fitness – South Tampa",
+      "chain": "British Swim School",
+      "city": "Tampa",
+      "state": "FL",
+      "website": "https://britishswimschool.com/tampa-bay/location/la-fitness-south-tampa/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "301 South Dale Mabry Hwy",
+        "addressLocality": "Tampa",
+        "addressRegion": "FL",
+        "postalCode": "33609"
+      },
+      "address": "301 South Dale Mabry Hwy, Tampa, FL 33609"
+    },
+    {
+      "name": "British Swim School at LA Fitness – West Hillsborough",
+      "chain": "British Swim School",
+      "city": "Tampa",
+      "state": "FL",
+      "website": "https://britishswimschool.com/tampa-bay/location/la-fitness-west-hillsborough/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "11252 West Hillsborough Ave",
+        "addressLocality": "Tampa",
+        "addressRegion": "FL",
+        "postalCode": "33635"
+      },
+      "address": "11252 West Hillsborough Ave, Tampa, FL 33635"
+    },
+    {
+      "name": "British Swim School at LA Fitness – Valrico",
+      "chain": "British Swim School",
+      "city": "Valrico",
+      "state": "FL",
+      "website": "https://britishswimschool.com/brandon-valrico/location/la-fitness-valrico/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "1930 State Road 60 E",
+        "addressLocality": "Valrico",
+        "addressRegion": "FL",
+        "postalCode": "33594"
+      },
+      "address": "1930 State Road 60 E, Valrico, FL 33594"
+    },
+    {
       "name": "British Swim School of Wellington",
       "chain": "British Swim School",
       "city": "Wellington",
       "state": "FL",
-      "website": "https://britishswimschool.com/wellington/",
+      "website": "https://britishswimschool.com/wellington/location/wellington/",
       "programs": [
         "infant",
         "toddler",
@@ -3248,6 +5348,40 @@ const SWIM_SCHOOLS_DATA = {
       },
       "address": "3141 Fortune Way, Units 21 & 22, Wellington, FL 33414",
       "phone": "+15618557043"
+    },
+    {
+      "name": "British Swim School at LA Fitness – North Wickham Road",
+      "chain": "British Swim School",
+      "city": "West Melbourne",
+      "state": "FL",
+      "website": "https://britishswimschool.com/spacecoast/location/la-fitness-north-wickham-road/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "2447 N Wickham Rd #102",
+        "addressLocality": "West Melbourne",
+        "addressRegion": "FL",
+        "postalCode": "32935"
+      },
+      "address": "2447 N Wickham Rd #102, West Melbourne, FL 32935"
+    },
+    {
+      "name": "British Swim School at LA Fitness – Palm Bay",
+      "chain": "British Swim School",
+      "city": "West Melbourne",
+      "state": "FL",
+      "website": "https://britishswimschool.com/spacecoast/location/la-fitness-palm-bay/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "4454 Hollywood Blvd",
+        "addressLocality": "West Melbourne",
+        "addressRegion": "FL",
+        "postalCode": "32904"
+      },
+      "address": "4454 Hollywood Blvd, West Melbourne, FL 32904"
     },
     {
       "name": "Goldfish Swim School - Bonita Springs",
@@ -3788,39 +5922,412 @@ const SWIM_SCHOOLS_DATA = {
   ],
   "GA": [
     {
-      "name": "British Swim School of Atlanta",
+      "name": "British Swim School at Holiday Inn Express Alpharetta – Roswell",
+      "chain": "British Swim School",
+      "city": "Alpharetta",
+      "state": "GA",
+      "website": "https://britishswimschool.com/alpharetta/location/holiday-inn-express-alpharetta-roswell/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "2950 Mansell Road",
+        "addressLocality": "Alpharetta",
+        "addressRegion": "GA",
+        "postalCode": "30022"
+      },
+      "address": "2950 Mansell Road, Alpharetta, GA 30022"
+    },
+    {
+      "name": "British Swim School at Onelife Fitness – Crabapple",
+      "chain": "British Swim School",
+      "city": "Alpharetta",
+      "state": "GA",
+      "website": "https://britishswimschool.com/alpharetta/location/onelife-fitness-crabapple/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "12315 Crabapple Road",
+        "addressLocality": "Alpharetta",
+        "addressRegion": "GA",
+        "postalCode": "30004"
+      },
+      "address": "12315 Crabapple Road, Alpharetta, GA 30004"
+    },
+    {
+      "name": "British Swim School at LA Fitness – Atlanta / Buckhead",
       "chain": "British Swim School",
       "city": "Atlanta",
       "state": "GA",
-      "website": "https://britishswimschool.com/atlanta/",
-      "programs": [
-        "infant",
-        "toddler",
-        "preschool",
-        "school-age",
-        "adult"
-      ],
-      "indoor": true,
-      "yearRound": true,
-      "phone": "+17702122292",
-      "poolAddresses": [
-        {
-          "venue": "Hampton Inn & Suites - Dunwoody",
-          "address": "4565 Ashford Dunwoody Rd Dunwoody, GA 30346"
-        },
-        {
-          "venue": "Onelife Fitness - Atlanta / Dunwoody",
-          "address": "1181 Hammond Dr Dunwoody, GA 30346"
-        },
-        {
-          "venue": "Roswell Adult Aquatic Center",
-          "address": "200 Frank Lewis Dr Roswell, GA 30075"
-        },
-        {
-          "venue": "LA Fitness - Lenox / Buckhead",
-          "address": "3232 Peachtree Rd NE #A Atlanta, GA 30305"
-        }
-      ]
+      "website": "https://britishswimschool.com/atlanta/location/la-fitness-lenox-buckhead/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "3232 Peachtree Road NE #A",
+        "addressLocality": "Atlanta",
+        "addressRegion": "GA",
+        "postalCode": "30305"
+      },
+      "address": "3232 Peachtree Road NE #A, Atlanta, GA 30305"
+    },
+    {
+      "name": "British Swim School at LA Fitness – College Park",
+      "chain": "British Swim School",
+      "city": "Atlanta",
+      "state": "GA",
+      "website": "https://britishswimschool.com/south-fulton/location/la-fitness-college-park/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "6385 Old National Highway",
+        "addressLocality": "Atlanta",
+        "addressRegion": "GA",
+        "postalCode": "30349"
+      },
+      "address": "6385 Old National Highway, Atlanta, GA 30349"
+    },
+    {
+      "name": "British Swim School at The Westin Buckhead Atlanta",
+      "chain": "British Swim School",
+      "city": "Atlanta",
+      "state": "GA",
+      "website": "https://britishswimschool.com/atlanta/location/the-westin-buckhead-atlanta/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "3391 Peachtree Rd NE",
+        "addressLocality": "Atlanta",
+        "addressRegion": "GA",
+        "postalCode": "30326"
+      },
+      "address": "3391 Peachtree Rd NE, Atlanta, GA 30326"
+    },
+    {
+      "name": "British Swim School at LA Fitness – Austell / Wesley Station",
+      "chain": "British Swim School",
+      "city": "Austell",
+      "state": "GA",
+      "website": "https://britishswimschool.com/central-marietta-powder-springs/location/la-fitness-austell/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "3999 Austell Rd Ste 101",
+        "addressLocality": "Austell",
+        "addressRegion": "GA",
+        "postalCode": "30106"
+      },
+      "address": "3999 Austell Rd Ste 101, Austell, GA 30106"
+    },
+    {
+      "name": "British Swim School at LA Fitness – Buford",
+      "chain": "British Swim School",
+      "city": "Buford",
+      "state": "GA",
+      "website": "https://britishswimschool.com/gwinnett-hall/location/la-fitness-buford/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "3420 Buford Drive NE",
+        "addressLocality": "Buford",
+        "addressRegion": "GA",
+        "postalCode": "30519"
+      },
+      "address": "3420 Buford Drive NE, Buford, GA 30519"
+    },
+    {
+      "name": "British Swim School at Country Inn & Suites – Cumming",
+      "chain": "British Swim School",
+      "city": "Cumming",
+      "state": "GA",
+      "website": "https://britishswimschool.com/north-atlanta/location/country-inn-suites-cumming/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "915 Buford Hwy",
+        "addressLocality": "Cumming",
+        "addressRegion": "GA",
+        "postalCode": "30041"
+      },
+      "address": "915 Buford Hwy, Cumming, GA 30041"
+    },
+    {
+      "name": "British Swim School at Onelife Fitness – Vickery",
+      "chain": "British Swim School",
+      "city": "Cumming",
+      "state": "GA",
+      "website": "https://britishswimschool.com/north-atlanta/location/onelife-fitness-vickery/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "6045 Post Road",
+        "addressLocality": "Cumming",
+        "addressRegion": "GA",
+        "postalCode": "30040"
+      },
+      "address": "6045 Post Road, Cumming, GA 30040"
+    },
+    {
+      "name": "British Swim School at Onelife Fitness – Hamilton Mill/Dacula",
+      "chain": "British Swim School",
+      "city": "Dacula",
+      "state": "GA",
+      "website": "https://britishswimschool.com/gwinnett-hall/location/one-life-fitness-hamilton-mill-dacula/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "1221 Dacula Rd.",
+        "addressLocality": "Dacula",
+        "addressRegion": "GA",
+        "postalCode": "30019"
+      },
+      "address": "1221 Dacula Rd., Dacula, GA 30019"
+    },
+    {
+      "name": "British Swim School at Onelife Fitness – Dawsonville",
+      "chain": "British Swim School",
+      "city": "Dawsonville",
+      "state": "GA",
+      "website": "https://britishswimschool.com/north-atlanta/location/onelife-fitness-dawsonville/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "534 Marketplace Pkwy",
+        "addressLocality": "Dawsonville",
+        "addressRegion": "GA",
+        "postalCode": "30534"
+      },
+      "address": "534 Marketplace Pkwy, Dawsonville, GA 30534"
+    },
+    {
+      "name": "British Swim School at LA Fitness – Johns Creek",
+      "chain": "British Swim School",
+      "city": "Duluth",
+      "state": "GA",
+      "website": "https://britishswimschool.com/north-east-atlanta/location/la-fitness-johns-creek/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "11720 Medlock Bridge Rd.",
+        "addressLocality": "Duluth",
+        "addressRegion": "GA",
+        "postalCode": "30097"
+      },
+      "address": "11720 Medlock Bridge Rd., Duluth, GA 30097"
+    },
+    {
+      "name": "British Swim School at Hampton Inn & Suites – Dunwoody",
+      "chain": "British Swim School",
+      "city": "Dunwoody",
+      "state": "GA",
+      "website": "https://britishswimschool.com/atlanta/location/hampton-inn-suites-dunwoody/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "4565 Ashford Dunwoody Rd",
+        "addressLocality": "Dunwoody",
+        "addressRegion": "GA",
+        "postalCode": "30346"
+      },
+      "address": "4565 Ashford Dunwoody Rd, Dunwoody, GA 30346"
+    },
+    {
+      "name": "British Swim School at Onelife Fitness – Atlanta / Dunwoody",
+      "chain": "British Swim School",
+      "city": "Dunwoody",
+      "state": "GA",
+      "website": "https://britishswimschool.com/atlanta/location/onelife-fitness-dunwoody/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "1181 Hammond Dr",
+        "addressLocality": "Dunwoody",
+        "addressRegion": "GA",
+        "postalCode": "30346"
+      },
+      "address": "1181 Hammond Dr, Dunwoody, GA 30346"
+    },
+    {
+      "name": "British Swim School at Fairfield Inn & Suites – Gainesville, GA",
+      "chain": "British Swim School",
+      "city": "Gainesville",
+      "state": "GA",
+      "website": "https://britishswimschool.com/jackson-hall-county/location/fairfield-inn-suites-gainesville-ga/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "1755 Browns Bridge Road",
+        "addressLocality": "Gainesville",
+        "addressRegion": "GA",
+        "postalCode": "30501"
+      },
+      "address": "1755 Browns Bridge Road, Gainesville, GA 30501"
+    },
+    {
+      "name": "British Swim School at Onelife Fitness – Holly Springs",
+      "chain": "British Swim School",
+      "city": "Holly Springs",
+      "state": "GA",
+      "website": "https://britishswimschool.com/alpharetta/location/onelife-fitness-holly-springs/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "4512 Holly Springs Pkwy",
+        "addressLocality": "Holly Springs",
+        "addressRegion": "GA",
+        "postalCode": "30115"
+      },
+      "address": "4512 Holly Springs Pkwy, Holly Springs, GA 30115"
+    },
+    {
+      "name": "British Swim School at Jefferson Parks & Rec – Jefferson, GA",
+      "chain": "British Swim School",
+      "city": "Jefferson",
+      "state": "GA",
+      "website": "https://britishswimschool.com/jackson-hall-county/location/jefferson-parks-rec-jefferson-ga/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "2489 Old Pendergrass Road",
+        "addressLocality": "Jefferson",
+        "addressRegion": "GA",
+        "postalCode": "30549"
+      },
+      "address": "2489 Old Pendergrass Road, Jefferson, GA 30549"
+    },
+    {
+      "name": "British Swim School at LA Fitness – Sugarloaf",
+      "chain": "British Swim School",
+      "city": "Lawrenceville",
+      "state": "GA",
+      "website": "https://britishswimschool.com/gwinnett-hall/location/la-fitness-sugarloaf/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "1860 Duluth Hwy",
+        "addressLocality": "Lawrenceville",
+        "addressRegion": "GA",
+        "postalCode": "30043"
+      },
+      "address": "1860 Duluth Hwy, Lawrenceville, GA 30043"
+    },
+    {
+      "name": "British Swim School at Henry County Aquatic Center",
+      "chain": "British Swim School",
+      "city": "McDonough",
+      "state": "GA",
+      "website": "https://britishswimschool.com/jonesboro-stockbridge/location/henry-county-aquatic-center/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "1177 Henry Parkway Connector",
+        "addressLocality": "McDonough",
+        "addressRegion": "GA",
+        "postalCode": "30253"
+      },
+      "address": "1177 Henry Parkway Connector, McDonough, GA 30253"
+    },
+    {
+      "name": "British Swim School at LA Fitness – McDonough",
+      "chain": "British Swim School",
+      "city": "McDonough",
+      "state": "GA",
+      "website": "https://britishswimschool.com/jonesboro-stockbridge/location/la-fitness-mcdonough/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "95 Foster Drive",
+        "addressLocality": "McDonough",
+        "addressRegion": "GA",
+        "postalCode": "30253"
+      },
+      "address": "95 Foster Drive, McDonough, GA 30253"
+    },
+    {
+      "name": "British Swim School at Roswell Adult Aquatic Center",
+      "chain": "British Swim School",
+      "city": "Roswell",
+      "state": "GA",
+      "website": "https://britishswimschool.com/atlanta/location/roswell-adult-aquatic-center/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "200 Frank Lewis Drive",
+        "addressLocality": "Roswell",
+        "addressRegion": "GA",
+        "postalCode": "30075"
+      },
+      "address": "200 Frank Lewis Drive, Roswell, GA 30075"
+    },
+    {
+      "name": "British Swim School at LA Fitness – Sugar Hill",
+      "chain": "British Swim School",
+      "city": "Sugar Hill",
+      "state": "GA",
+      "website": "https://britishswimschool.com/north-east-atlanta/location/la-fitness-sugar-hill/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "6025 Cumming Hwy NE",
+        "addressLocality": "Sugar Hill",
+        "addressRegion": "GA",
+        "postalCode": "30518"
+      },
+      "address": "6025 Cumming Hwy NE, Sugar Hill, GA 30518"
+    },
+    {
+      "name": "British Swim School at LA Fitness – North Lake Tucker",
+      "chain": "British Swim School",
+      "city": "Tucker",
+      "state": "GA",
+      "website": "https://britishswimschool.com/norcross-decatur/location/la-fitness-north-lake-tucker/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "1990 W Exchange Place",
+        "addressLocality": "Tucker",
+        "addressRegion": "GA",
+        "postalCode": "30084"
+      },
+      "address": "1990 W Exchange Place, Tucker, GA 30084"
+    },
+    {
+      "name": "British Swim School at Onelife Fitness – Woodstock",
+      "chain": "British Swim School",
+      "city": "Woodstock",
+      "state": "GA",
+      "website": "https://britishswimschool.com/north-atlanta/location/onelife-fitness-woodstock/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "301 Gold Creek Trail",
+        "addressLocality": "Woodstock",
+        "addressRegion": "GA",
+        "postalCode": "30188"
+      },
+      "address": "301 Gold Creek Trail, Woodstock, GA 30188"
     },
     {
       "name": "Goldfish Swim School - Johns Creek",
@@ -4403,6 +6910,74 @@ const SWIM_SCHOOLS_DATA = {
   ],
   "ID": [
     {
+      "name": "British Swim School at College of Idaho",
+      "chain": "British Swim School",
+      "city": "Caldwell",
+      "state": "ID",
+      "website": "https://britishswimschool.com/canyon-county/location/college-of-idaho/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "2112 Cleveland Blvd",
+        "addressLocality": "Caldwell",
+        "addressRegion": "ID",
+        "postalCode": "83605"
+      },
+      "address": "2112 Cleveland Blvd, Caldwell, ID 83605"
+    },
+    {
+      "name": "British Swim School at Gold’s Gym – Ammon",
+      "chain": "British Swim School",
+      "city": "Idaho Falls",
+      "state": "ID",
+      "website": "https://britishswimschool.com/eastern-idaho/location/golds-gym-ammon/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "2363 Eagle Dr",
+        "addressLocality": "Idaho Falls",
+        "addressRegion": "ID",
+        "postalCode": "83406"
+      },
+      "address": "2363 Eagle Dr, Idaho Falls, ID 83406"
+    },
+    {
+      "name": "British Swim School at Gold’s Gym Pocatello",
+      "chain": "British Swim School",
+      "city": "Pocatello",
+      "state": "ID",
+      "website": "https://britishswimschool.com/eastern-idaho/location/golds-gym-pocatello/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "1800 Flandro Dr",
+        "addressLocality": "Pocatello",
+        "addressRegion": "ID",
+        "postalCode": "83202"
+      },
+      "address": "1800 Flandro Dr, Pocatello, ID 83202"
+    },
+    {
+      "name": "British Swim School at Rigby Swim Venue",
+      "chain": "British Swim School",
+      "city": "Rigby",
+      "state": "ID",
+      "website": "https://britishswimschool.com/eastern-idaho/location/rigby-swim-venue/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "17 N Landmark Ln",
+        "addressLocality": "Rigby",
+        "addressRegion": "ID",
+        "postalCode": "83442"
+      },
+      "address": "17 N Landmark Ln, Rigby, ID 83442"
+    },
+    {
       "name": "Goldfish Swim School - Boise",
       "chain": "Goldfish Swim School",
       "city": "Boise",
@@ -4497,6 +7072,159 @@ const SWIM_SCHOOLS_DATA = {
   ],
   "IL": [
     {
+      "name": "British Swim School at LA Fitness – Arlington Heights",
+      "chain": "British Swim School",
+      "city": "Arlington Heights",
+      "state": "IL",
+      "website": "https://britishswimschool.com/dupage/location/la-fitness-arlington-heights/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "345 E Palatine Rd",
+        "addressLocality": "Arlington Heights",
+        "addressRegion": "IL",
+        "postalCode": "60004"
+      },
+      "address": "345 E Palatine Rd, Arlington Heights, IL 60004"
+    },
+    {
+      "name": "British Swim School at Crowne Plaza Burr Ridge",
+      "chain": "British Swim School",
+      "city": "Burr Ridge",
+      "state": "IL",
+      "website": "https://britishswimschool.com/darien-lemont/location/crowne-plaza-burr-ridge/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "300 S Frontage Rd",
+        "addressLocality": "Burr Ridge",
+        "addressRegion": "IL",
+        "postalCode": "60527"
+      },
+      "address": "300 S Frontage Rd, Burr Ridge, IL 60527"
+    },
+    {
+      "name": "British Swim School at Holiday Inn & Suites – Carol Stream",
+      "chain": "British Swim School",
+      "city": "Carol Stream",
+      "state": "IL",
+      "website": "https://britishswimschool.com/dupage/location/holiday-inn-suites-carol-stream/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "150 S Gary Avenue",
+        "addressLocality": "Carol Stream",
+        "addressRegion": "IL",
+        "postalCode": "60188"
+      },
+      "address": "150 S Gary Avenue, Carol Stream, IL 60188"
+    },
+    {
+      "name": "British Swim School at FFC Gold Coast – Chicago / Near North Side",
+      "chain": "British Swim School",
+      "city": "Chicago",
+      "state": "IL",
+      "website": "https://britishswimschool.com/downtown-chicago/location/ffc-gold-coast/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "1030 N Clark Street",
+        "addressLocality": "Chicago",
+        "addressRegion": "IL",
+        "postalCode": "60610"
+      },
+      "address": "1030 N Clark Street, Chicago, IL 60610"
+    },
+    {
+      "name": "British Swim School at Hyatt Place – Downtown Chicago",
+      "chain": "British Swim School",
+      "city": "Chicago",
+      "state": "IL",
+      "website": "https://britishswimschool.com/downtown-chicago/location/hyatt-place-downtown-chicago-loop/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "28 North Franklin St.",
+        "addressLocality": "Chicago",
+        "addressRegion": "IL",
+        "postalCode": "60606"
+      },
+      "address": "28 North Franklin St., Chicago, IL 60606"
+    },
+    {
+      "name": "British Swim School at LA Fitness Chicago – Foster",
+      "chain": "British Swim School",
+      "city": "Chicago",
+      "state": "IL",
+      "website": "https://britishswimschool.com/northern-chicagoland/location/la-fitness-chicago-foster/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "4705 W Foster Ave",
+        "addressLocality": "Chicago",
+        "addressRegion": "IL",
+        "postalCode": "60630"
+      },
+      "address": "4705 W Foster Ave, Chicago, IL 60630"
+    },
+    {
+      "name": "British Swim School at LA Fitness – Chicago / Hyde Park",
+      "chain": "British Swim School",
+      "city": "Chicago",
+      "state": "IL",
+      "website": "https://britishswimschool.com/downtown-chicago/location/la-fitness-hyde-park/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "5224 S Lake Park Ave",
+        "addressLocality": "Chicago",
+        "addressRegion": "IL",
+        "postalCode": "60615"
+      },
+      "address": "5224 S Lake Park Ave, Chicago, IL 60615"
+    },
+    {
+      "name": "British Swim School at North Harbor Tower – Chicago / Lakeshore East",
+      "chain": "British Swim School",
+      "city": "Chicago",
+      "state": "IL",
+      "website": "https://britishswimschool.com/downtown-chicago/location/north-harbor-tower-lakeshore-east/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "175 N Harbor Drive",
+        "addressLocality": "Chicago",
+        "addressRegion": "IL",
+        "postalCode": "60601"
+      },
+      "address": "175 N Harbor Drive, Chicago, IL 60601"
+    },
+    {
+      "name": "British Swim School at Residence Inn – Chicago Midway",
+      "chain": "British Swim School",
+      "city": "Chicago",
+      "state": "IL",
+      "website": "https://britishswimschool.com/oak-brook-area/location/residence-inn-chicago-midway/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "6638 S Cicero Ave",
+        "addressLocality": "Chicago",
+        "addressRegion": "IL",
+        "postalCode": "60638"
+      },
+      "address": "6638 S Cicero Ave, Chicago, IL 60638"
+    },
+    {
       "name": "British Swim School of Chicago",
       "chain": "British Swim School",
       "city": "Chicago",
@@ -4521,36 +7249,72 @@ const SWIM_SCHOOLS_DATA = {
       "phone": "+17086135179"
     },
     {
-      "name": "British Swim School of Elmhurst",
+      "name": "British Swim School at Crestwood Recreation & Wellness Center",
       "chain": "British Swim School",
-      "city": "Elmhurst",
+      "city": "Crestwood",
       "state": "IL",
-      "website": "https://britishswimschool.com/",
-      "programs": [
-        "infant",
-        "toddler",
-        "preschool",
-        "school-age",
-        "adult"
-      ],
-      "indoor": true,
-      "yearRound": true
+      "website": "https://britishswimschool.com/north-lake-county/location/crestwood-recreation-wellness-center/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "5331 W 135th St",
+        "addressLocality": "Crestwood",
+        "addressRegion": "IL",
+        "postalCode": "60445"
+      },
+      "address": "5331 W 135th St, Crestwood, IL 60445"
     },
     {
-      "name": "British Swim School of Glendale Heights",
+      "name": "British Swim School at LA Fitness – Lake Zurich",
       "chain": "British Swim School",
-      "city": "Glendale Heights",
+      "city": "Lake Zurich",
       "state": "IL",
-      "website": "https://britishswimschool.com/",
-      "programs": [
-        "infant",
-        "toddler",
-        "preschool",
-        "school-age",
-        "adult"
-      ],
-      "indoor": true,
-      "yearRound": true
+      "website": "https://britishswimschool.com/palatine-lake-zurich/location/la-fitness-lake-zurich/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "825 S Rand Rd",
+        "addressLocality": "Lake Zurich",
+        "addressRegion": "IL",
+        "postalCode": "60047"
+      },
+      "address": "825 S Rand Rd, Lake Zurich, IL 60047"
+    },
+    {
+      "name": "British Swim School at Centre Club – Libertyville",
+      "chain": "British Swim School",
+      "city": "Libertyville",
+      "state": "IL",
+      "website": "https://britishswimschool.com/lake-county/location/centre-club-libertyville/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "200 W Golf Rd",
+        "addressLocality": "Libertyville",
+        "addressRegion": "IL",
+        "postalCode": "60048"
+      },
+      "address": "200 W Golf Rd, Libertyville, IL 60048"
+    },
+    {
+      "name": "British Swim School at LA Fitness – Lyons",
+      "chain": "British Swim School",
+      "city": "Lyons",
+      "state": "IL",
+      "website": "https://britishswimschool.com/oak-brook-area/location/la-fitness-lyons/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "3940 S Harlem Ave",
+        "addressLocality": "Lyons",
+        "addressRegion": "IL",
+        "postalCode": "60534"
+      },
+      "address": "3940 S Harlem Ave, Lyons, IL 60534"
     },
     {
       "name": "British Swim School of Naperville",
@@ -4577,20 +7341,157 @@ const SWIM_SCHOOLS_DATA = {
       "phone": "+16308338145"
     },
     {
-      "name": "British Swim School of Tinley Park",
+      "name": "British Swim School at LA Fitness – Oak Lawn",
       "chain": "British Swim School",
-      "city": "Tinley Park",
+      "city": "Oak Lawn",
       "state": "IL",
-      "website": "https://britishswimschool.com/",
-      "programs": [
-        "infant",
-        "toddler",
-        "preschool",
-        "school-age",
-        "adult"
-      ],
-      "indoor": true,
-      "yearRound": true
+      "website": "https://britishswimschool.com/oak-brook-area/location/la-fitness-oak-lawn/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "4081 W 95th St",
+        "addressLocality": "Oak Lawn",
+        "addressRegion": "IL",
+        "postalCode": "60453"
+      },
+      "address": "4081 W 95th St, Oak Lawn, IL 60453"
+    },
+    {
+      "name": "British Swim School at AmericInn – Oswego",
+      "chain": "British Swim School",
+      "city": "Oswego",
+      "state": "IL",
+      "website": "https://britishswimschool.com/dupage/location/americinn-oswego/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "1050 Douglas Road",
+        "addressLocality": "Oswego",
+        "addressRegion": "IL",
+        "postalCode": "60543"
+      },
+      "address": "1050 Douglas Road, Oswego, IL 60543"
+    },
+    {
+      "name": "British Swim School at Grand at Twin Lakes",
+      "chain": "British Swim School",
+      "city": "Palatine",
+      "state": "IL",
+      "website": "https://britishswimschool.com/palatine-lake-zurich/location/grand-at-twin-lakes/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "920 E Northwest Highway",
+        "addressLocality": "Palatine",
+        "addressRegion": "IL",
+        "postalCode": "60074"
+      },
+      "address": "920 E Northwest Highway, Palatine, IL 60074"
+    },
+    {
+      "name": "British Swim School at Hampton Inn and Suites – Rosemont",
+      "chain": "British Swim School",
+      "city": "Rosemont",
+      "state": "IL",
+      "website": "https://britishswimschool.com/northern-chicagoland/location/hampton-inn-and-suites-rosemont/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "9480 W Higgins Rd",
+        "addressLocality": "Rosemont",
+        "addressRegion": "IL",
+        "postalCode": "60018"
+      },
+      "address": "9480 W Higgins Rd, Rosemont, IL 60018"
+    },
+    {
+      "name": "British Swim School at LA Fitness – Round Lake Beach",
+      "chain": "British Swim School",
+      "city": "Round Lake Beach",
+      "state": "IL",
+      "website": "https://britishswimschool.com/lake-county/location/la-fitness-round-lake-beach/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "540 E Rollins Rd",
+        "addressLocality": "Round Lake Beach",
+        "addressRegion": "IL",
+        "postalCode": "60073"
+      },
+      "address": "540 E Rollins Rd, Round Lake Beach, IL 60073"
+    },
+    {
+      "name": "British Swim School at Skokie",
+      "chain": "British Swim School",
+      "city": "Skokie",
+      "state": "IL",
+      "website": "https://britishswimschool.com/downtown-chicago/location/skokie/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "3919 Oakton St",
+        "addressLocality": "Skokie",
+        "addressRegion": "IL",
+        "postalCode": "60076"
+      },
+      "address": "3919 Oakton St, Skokie, IL 60076"
+    },
+    {
+      "name": "British Swim School at LA Fitness – South Elgin",
+      "chain": "British Swim School",
+      "city": "South Elgin",
+      "state": "IL",
+      "website": "https://britishswimschool.com/dupage/location/la-fitness-south-elgin/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "488 Randall Road",
+        "addressLocality": "South Elgin",
+        "addressRegion": "IL",
+        "postalCode": "60177"
+      },
+      "address": "488 Randall Road, South Elgin, IL 60177"
+    },
+    {
+      "name": "British Swim School at Vernon Hills Park District – Lakeview Fitness",
+      "chain": "British Swim School",
+      "city": "Vernon Hills",
+      "state": "IL",
+      "website": "https://britishswimschool.com/lake-county/location/vernon-hills-park-district-lakeview-fitness/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "700 Lakeview Pkwy",
+        "addressLocality": "Vernon Hills",
+        "addressRegion": "IL",
+        "postalCode": "60061"
+      },
+      "address": "700 Lakeview Pkwy, Vernon Hills, IL 60061"
+    },
+    {
+      "name": "British Swim School at Oakbrook Terrace/Villa Park",
+      "chain": "British Swim School",
+      "city": "Villa Park",
+      "state": "IL",
+      "website": "https://britishswimschool.com/oak-brook-area/location/british-swim-school-oakbrook-terrace-villa-park/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "10 E Roosevelt Rd",
+        "addressLocality": "Villa Park",
+        "addressRegion": "IL",
+        "postalCode": "60181"
+      },
+      "address": "10 E Roosevelt Rd, Villa Park, IL 60181"
     },
     {
       "name": "Goldfish Swim School - Arlington Heights",
@@ -5400,6 +8301,91 @@ const SWIM_SCHOOLS_DATA = {
   ],
   "IN": [
     {
+      "name": "British Swim School at Hampton Inn & Suites – Avon",
+      "chain": "British Swim School",
+      "city": "Avon",
+      "state": "IN",
+      "website": "https://britishswimschool.com/central-indiana/location/hampton-inn-suites-avon/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "193 Angelina Way",
+        "addressLocality": "Avon",
+        "addressRegion": "IN",
+        "postalCode": "46123"
+      },
+      "address": "193 Angelina Way, Avon, IN 46123"
+    },
+    {
+      "name": "British Swim School at Home2 Suites – Bloomington",
+      "chain": "British Swim School",
+      "city": "Bloomington",
+      "state": "IN",
+      "website": "https://britishswimschool.com/bloomington/location/home2-suites-bloomington/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "1410 N Walnut St",
+        "addressLocality": "Bloomington",
+        "addressRegion": "IN",
+        "postalCode": "47404"
+      },
+      "address": "1410 N Walnut St, Bloomington, IN 47404"
+    },
+    {
+      "name": "British Swim School at The Stratford",
+      "chain": "British Swim School",
+      "city": "Carmel",
+      "state": "IN",
+      "website": "https://britishswimschool.com/central-indiana/location/the-stratford/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "2460 Glebe St",
+        "addressLocality": "Carmel",
+        "addressRegion": "IN",
+        "postalCode": "46032"
+      },
+      "address": "2460 Glebe St, Carmel, IN 46032"
+    },
+    {
+      "name": "British Swim School at LivRite Fitness – Fishers",
+      "chain": "British Swim School",
+      "city": "Fishers",
+      "state": "IN",
+      "website": "https://britishswimschool.com/central-indiana/location/livrite-fitness-fishers/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "13454 Parkside Dr.",
+        "addressLocality": "Fishers",
+        "addressRegion": "IN",
+        "postalCode": "46038"
+      },
+      "address": "13454 Parkside Dr., Fishers, IN 46038"
+    },
+    {
+      "name": "British Swim School at Hancock Wellness Center – Greenfield",
+      "chain": "British Swim School",
+      "city": "Greenfield",
+      "state": "IN",
+      "website": "https://britishswimschool.com/central-indiana/location/hancock-wellness-center-greenfield/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "888 W New Rd",
+        "addressLocality": "Greenfield",
+        "addressRegion": "IN",
+        "postalCode": "46140"
+      },
+      "address": "888 W New Rd, Greenfield, IN 46140"
+    },
+    {
       "name": "British Swim School of Indianapolis",
       "chain": "British Swim School",
       "city": "Indianapolis",
@@ -5422,6 +8408,40 @@ const SWIM_SCHOOLS_DATA = {
       },
       "address": "6220 N. Butler Ave, Indianapolis, IN 46220",
       "phone": "+13178630300"
+    },
+    {
+      "name": "British Swim School at Hancock Wellness Center – McCordsville",
+      "chain": "British Swim School",
+      "city": "McCordsville",
+      "state": "IN",
+      "website": "https://britishswimschool.com/central-indiana/location/hancock-wellness-center-mccordsville/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "8505 N Clearview Dr",
+        "addressLocality": "McCordsville",
+        "addressRegion": "IN",
+        "postalCode": "46055"
+      },
+      "address": "8505 N Clearview Dr, McCordsville, IN 46055"
+    },
+    {
+      "name": "British Swim School at Hancock Wellness Center – New Palestine",
+      "chain": "British Swim School",
+      "city": "New Palestine",
+      "state": "IN",
+      "website": "https://britishswimschool.com/central-indiana/location/hancock-wellness-center-new-palestine/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "4055 Roy Wilson Way",
+        "addressLocality": "New Palestine",
+        "addressRegion": "IN",
+        "postalCode": "46163"
+      },
+      "address": "4055 Roy Wilson Way, New Palestine, IN 46163"
     },
     {
       "name": "Goldfish Swim School - Carmel",
@@ -5867,6 +8887,40 @@ const SWIM_SCHOOLS_DATA = {
   ],
   "KY": [
     {
+      "name": "British Swim School at Comfort Suites – Georgetown",
+      "chain": "British Swim School",
+      "city": "Georgetown",
+      "state": "KY",
+      "website": "https://britishswimschool.com/north-lexington/location/comfort-suites-georgetown/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "121 Darby Dr",
+        "addressLocality": "Georgetown",
+        "addressRegion": "KY",
+        "postalCode": "40324"
+      },
+      "address": "121 Darby Dr, Georgetown, KY 40324"
+    },
+    {
+      "name": "British Swim School at Comfort Suites – Keeneland",
+      "chain": "British Swim School",
+      "city": "Lexington",
+      "state": "KY",
+      "website": "https://britishswimschool.com/north-lexington/location/comfort-suites-keeneland/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "3060 Fieldstone Way",
+        "addressLocality": "Lexington",
+        "addressRegion": "KY",
+        "postalCode": "40513"
+      },
+      "address": "3060 Fieldstone Way, Lexington, KY 40513"
+    },
+    {
       "name": "Aqua-Tots - Lexington",
       "chain": "Aqua-Tots",
       "city": "Lexington",
@@ -6099,6 +9153,40 @@ const SWIM_SCHOOLS_DATA = {
   ],
   "LA": [
     {
+      "name": "British Swim School at Dryades YMCA – New Orleans / Central City",
+      "chain": "British Swim School",
+      "city": "New Orleans",
+      "state": "LA",
+      "website": "https://britishswimschool.com/new-orleans/location/dryades-ymca/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "2220 Oretha Castle Haley Blvd C",
+        "addressLocality": "New Orleans",
+        "addressRegion": "LA",
+        "postalCode": "70113"
+      },
+      "address": "2220 Oretha Castle Haley Blvd C, New Orleans, LA 70113"
+    },
+    {
+      "name": "British Swim School at Lambeth House – Uptown New Orleans / Audubon",
+      "chain": "British Swim School",
+      "city": "New Orleans",
+      "state": "LA",
+      "website": "https://britishswimschool.com/new-orleans/location/lambeth-house-pool/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "150 Broadway St",
+        "addressLocality": "New Orleans",
+        "addressRegion": "LA",
+        "postalCode": "70118"
+      },
+      "address": "150 Broadway St, New Orleans, LA 70118"
+    },
+    {
       "name": "Crawfish Swim School",
       "chain": "Independent",
       "city": "Baton Rouge",
@@ -6267,6 +9355,40 @@ const SWIM_SCHOOLS_DATA = {
   ],
   "MD": [
     {
+      "name": "British Swim School at Hilton Garden Inn – Annapolis / Parole",
+      "chain": "British Swim School",
+      "city": "Annapolis",
+      "state": "MD",
+      "website": "https://britishswimschool.com/central-maryland/location/hilton-garden-inn-annapolis/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "305 S Harry Truman Pky",
+        "addressLocality": "Annapolis",
+        "addressRegion": "MD",
+        "postalCode": "21401"
+      },
+      "address": "305 S Harry Truman Pky, Annapolis, MD 21401"
+    },
+    {
+      "name": "British Swim School at Harford Community College",
+      "chain": "British Swim School",
+      "city": "Bel Air",
+      "state": "MD",
+      "website": "https://britishswimschool.com/northern-baltimore/location/harford-community-college/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "401 Thomas Run Rd",
+        "addressLocality": "Bel Air",
+        "addressRegion": "MD",
+        "postalCode": "21015"
+      },
+      "address": "401 Thomas Run Rd, Bel Air, MD 21015"
+    },
+    {
       "name": "British Swim School of Bethesda",
       "chain": "British Swim School",
       "city": "Bethesda",
@@ -6291,20 +9413,208 @@ const SWIM_SCHOOLS_DATA = {
       "phone": "+14106956200"
     },
     {
-      "name": "British Swim School of Gaithersburg",
+      "name": "British Swim School at Onelife Fitness – Hunt Valley",
       "chain": "British Swim School",
-      "city": "Gaithersburg",
+      "city": "Cockeysville",
       "state": "MD",
-      "website": "https://britishswimschool.com/",
-      "programs": [
-        "infant",
-        "toddler",
-        "preschool",
-        "school-age",
-        "adult"
-      ],
-      "indoor": true,
-      "yearRound": true
+      "website": "https://britishswimschool.com/northern-baltimore/location/onelife-fitness-hunt-valley/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "126 Shawan Rd Suite 300",
+        "addressLocality": "Cockeysville",
+        "addressRegion": "MD",
+        "postalCode": "21030"
+      },
+      "address": "126 Shawan Rd Suite 300, Cockeysville, MD 21030"
+    },
+    {
+      "name": "British Swim School at Onelife Fitness – North Frederick",
+      "chain": "British Swim School",
+      "city": "Frederick",
+      "state": "MD",
+      "website": "https://britishswimschool.com/frederick-upper-montgomery-county/location/onelife-fitness-north-frederick/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "2500 Osprey Way",
+        "addressLocality": "Frederick",
+        "addressRegion": "MD",
+        "postalCode": "21701"
+      },
+      "address": "2500 Osprey Way, Frederick, MD 21701"
+    },
+    {
+      "name": "British Swim School at LA Fitness – Crofton / Gambrills",
+      "chain": "British Swim School",
+      "city": "Gambrills",
+      "state": "MD",
+      "website": "https://britishswimschool.com/central-maryland/location/la-fitness-crofton-gambrills/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "2625 Brandermill Blvd",
+        "addressLocality": "Gambrills",
+        "addressRegion": "MD",
+        "postalCode": "21054"
+      },
+      "address": "2625 Brandermill Blvd, Gambrills, MD 21054"
+    },
+    {
+      "name": "British Swim School at Cloppers Mill Village – Germantown",
+      "chain": "British Swim School",
+      "city": "Germantown",
+      "state": "MD",
+      "website": "https://britishswimschool.com/central-montgomery-county/location/cloppers-mill-village-germantown/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "18050 Mateny Rd.",
+        "addressLocality": "Germantown",
+        "addressRegion": "MD",
+        "postalCode": "20874"
+      },
+      "address": "18050 Mateny Rd., Germantown, MD 20874"
+    },
+    {
+      "name": "British Swim School at LA Fitness – Hyattsville",
+      "chain": "British Swim School",
+      "city": "Hyattsville",
+      "state": "MD",
+      "website": "https://britishswimschool.com/silver-spring-hyattsville/location/la-fitness-hyattsville/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "2970 Belcrest Center Dr",
+        "addressLocality": "Hyattsville",
+        "addressRegion": "MD",
+        "postalCode": "20782"
+      },
+      "address": "2970 Belcrest Center Dr, Hyattsville, MD 20782"
+    },
+    {
+      "name": "British Swim School at BWI Airport Marriott – Linthicum Heights",
+      "chain": "British Swim School",
+      "city": "Linthicum Heights",
+      "state": "MD",
+      "website": "https://britishswimschool.com/central-maryland/location/bwi-airport-marriott/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "1743 W Nursery Rd",
+        "addressLocality": "Linthicum Heights",
+        "addressRegion": "MD",
+        "postalCode": "21090"
+      },
+      "address": "1743 W Nursery Rd, Linthicum Heights, MD 21090"
+    },
+    {
+      "name": "British Swim School at LA Fitness- Perry Hall",
+      "chain": "British Swim School",
+      "city": "Nottingham",
+      "state": "MD",
+      "website": "https://britishswimschool.com/northern-baltimore/location/la-fitness-perry-hall/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "7927 BELAIR RD NOTTINGHAM",
+        "addressLocality": "Nottingham",
+        "addressRegion": "MD",
+        "postalCode": "21236"
+      },
+      "address": "7927 BELAIR RD NOTTINGHAM, Nottingham, MD 21236"
+    },
+    {
+      "name": "British Swim School at Holiday Inn Express & Suites – Owings Mills",
+      "chain": "British Swim School",
+      "city": "Owings Mills",
+      "state": "MD",
+      "website": "https://britishswimschool.com/owings-mills/location/holiday-inn-express-suites-owings-mills/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "11509 Red Run Blvd",
+        "addressLocality": "Owings Mills",
+        "addressRegion": "MD",
+        "postalCode": "21117"
+      },
+      "address": "11509 Red Run Blvd, Owings Mills, MD 21117"
+    },
+    {
+      "name": "British Swim School at LA Fitness – Severn",
+      "chain": "British Swim School",
+      "city": "Severn",
+      "state": "MD",
+      "website": "https://britishswimschool.com/central-maryland/location/la-fitness-severn/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "7858-A Quarterfield Rd",
+        "addressLocality": "Severn",
+        "addressRegion": "MD",
+        "postalCode": "21144"
+      },
+      "address": "7858-A Quarterfield Rd, Severn, MD 21144"
+    },
+    {
+      "name": "British Swim School at Hilton Garden Inn – Silver Spring / Calverton",
+      "chain": "British Swim School",
+      "city": "Silver Spring",
+      "state": "MD",
+      "website": "https://britishswimschool.com/central-maryland/location/hilton-garden-inn-silver-spring-calverton/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "2200 Broadbirch Dr.",
+        "addressLocality": "Silver Spring",
+        "addressRegion": "MD",
+        "postalCode": "20904"
+      },
+      "address": "2200 Broadbirch Dr., Silver Spring, MD 20904"
+    },
+    {
+      "name": "British Swim School at LA Fitness – Towson",
+      "chain": "British Swim School",
+      "city": "Towson",
+      "state": "MD",
+      "website": "https://britishswimschool.com/northern-baltimore/location/la-fitness-towson/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "435 York Road",
+        "addressLocality": "Towson",
+        "addressRegion": "MD",
+        "postalCode": "21204"
+      },
+      "address": "435 York Road, Towson, MD 21204"
+    },
+    {
+      "name": "British Swim School at LA Fitness – Waldorf / St. Charles",
+      "chain": "British Swim School",
+      "city": "Waldorf",
+      "state": "MD",
+      "website": "https://britishswimschool.com/waldorf/location/la-fitness-waldorf/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "2916 Festival Way",
+        "addressLocality": "Waldorf",
+        "addressRegion": "MD",
+        "postalCode": "20601"
+      },
+      "address": "2916 Festival Way, Waldorf, MD 20601"
     },
     {
       "name": "Goldfish Swim School - Columbia",
@@ -6677,6 +9987,261 @@ const SWIM_SCHOOLS_DATA = {
     }
   ],
   "MA": [
+    {
+      "name": "British Swim School at Teamworks – Acton",
+      "chain": "British Swim School",
+      "city": "Acton",
+      "state": "MA",
+      "website": "https://britishswimschool.com/marlborough-natick/location/acton-teamworks/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "30 Great Rd",
+        "addressLocality": "Acton",
+        "addressRegion": "MA",
+        "postalCode": "01720"
+      },
+      "address": "30 Great Rd, Acton, MA 01720"
+    },
+    {
+      "name": "British Swim School at Boston Sports Club – Boston / Back Bay",
+      "chain": "British Swim School",
+      "city": "Boston",
+      "state": "MA",
+      "website": "https://britishswimschool.com/city-of-boston/location/boston-sports-club-boylston/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "505 Boylston St",
+        "addressLocality": "Boston",
+        "addressRegion": "MA",
+        "postalCode": "02116"
+      },
+      "address": "505 Boylston St, Boston, MA 02116"
+    },
+    {
+      "name": "British Swim School at DoubleTree Suites by Hilton – Boston / Cambridge",
+      "chain": "British Swim School",
+      "city": "Boston",
+      "state": "MA",
+      "website": "https://britishswimschool.com/city-of-boston/location/doubletree-hilton-cambridge/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "400 Soldiers Fld Rd",
+        "addressLocality": "Boston",
+        "addressRegion": "MA",
+        "postalCode": "02134"
+      },
+      "address": "400 Soldiers Fld Rd, Boston, MA 02134"
+    },
+    {
+      "name": "British Swim School at South End Fitness Center – Boston / South End",
+      "chain": "British Swim School",
+      "city": "Boston",
+      "state": "MA",
+      "website": "https://britishswimschool.com/city-of-boston/location/se-fitness-center-city-of-boston/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "785 Albany St",
+        "addressLocality": "Boston",
+        "addressRegion": "MA",
+        "postalCode": "02118"
+      },
+      "address": "785 Albany St, Boston, MA 02118"
+    },
+    {
+      "name": "British Swim School at Hilton Garden Inn – Boston / Brookline",
+      "chain": "British Swim School",
+      "city": "Brookline",
+      "state": "MA",
+      "website": "https://britishswimschool.com/city-of-boston/location/hilton-garden-inn-boston-brookline/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "700 Brookline Ave, Brookline, MA",
+        "addressLocality": "Brookline",
+        "addressRegion": "MA",
+        "postalCode": "02446"
+      },
+      "address": "700 Brookline Ave, Brookline, MA, Brookline, MA 02446"
+    },
+    {
+      "name": "British Swim School at Wayside Athletic Club – Marlborough",
+      "chain": "British Swim School",
+      "city": "Marlborough",
+      "state": "MA",
+      "website": "https://britishswimschool.com/marlborough-natick/location/wayside-athletic-club-marlborough/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "80 Broadmeadow St",
+        "addressLocality": "Marlborough",
+        "addressRegion": "MA",
+        "postalCode": "01752"
+      },
+      "address": "80 Broadmeadow St, Marlborough, MA 01752"
+    },
+    {
+      "name": "British Swim School at DoubleTree Hilton – Milford",
+      "chain": "British Swim School",
+      "city": "Milford",
+      "state": "MA",
+      "website": "https://britishswimschool.com/blackstone-valley/location/doubletree-hilton-milford/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "11 Beaver St",
+        "addressLocality": "Milford",
+        "addressRegion": "MA",
+        "postalCode": "01757"
+      },
+      "address": "11 Beaver St, Milford, MA 01757"
+    },
+    {
+      "name": "British Swim School at Fairfield Inn and Suites – Milford",
+      "chain": "British Swim School",
+      "city": "Milford",
+      "state": "MA",
+      "website": "https://britishswimschool.com/blackstone-valley/location/fairfield-inn-and-suites-milford/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "1 Fortune Boulevard",
+        "addressLocality": "Milford",
+        "addressRegion": "MA",
+        "postalCode": "01757"
+      },
+      "address": "1 Fortune Boulevard, Milford, MA 01757"
+    },
+    {
+      "name": "British Swim School at Wells Ave Newton",
+      "chain": "British Swim School",
+      "city": "Newton",
+      "state": "MA",
+      "website": "https://britishswimschool.com/greater-boston/location/wells-ave-newton/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "135 Wells Ave",
+        "addressLocality": "Newton",
+        "addressRegion": "MA",
+        "postalCode": "02459"
+      },
+      "address": "135 Wells Ave, Newton, MA 02459"
+    },
+    {
+      "name": "British Swim School at Soccer Asylum – Sport Performance Center",
+      "chain": "British Swim School",
+      "city": "Paxton",
+      "state": "MA",
+      "website": "https://britishswimschool.com/worcester/location/paxton-sports-center/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "603 Pleasant Street",
+        "addressLocality": "Paxton",
+        "addressRegion": "MA",
+        "postalCode": "01612"
+      },
+      "address": "603 Pleasant Street, Paxton, MA 01612"
+    },
+    {
+      "name": "British Swim School at LA Fitness – Saugus",
+      "chain": "British Swim School",
+      "city": "Saugus",
+      "state": "MA",
+      "website": "https://britishswimschool.com/greater-boston/location/la-fitness-saugus/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "1450 Broadway",
+        "addressLocality": "Saugus",
+        "addressRegion": "MA",
+        "postalCode": "01906"
+      },
+      "address": "1450 Broadway, Saugus, MA 01906"
+    },
+    {
+      "name": "British Swim School at LA Fitness – Stoneham",
+      "chain": "British Swim School",
+      "city": "Stoneham",
+      "state": "MA",
+      "website": "https://britishswimschool.com/greater-boston/location/la-fitness-stoneham/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "121 Main St",
+        "addressLocality": "Stoneham",
+        "addressRegion": "MA",
+        "postalCode": "02180"
+      },
+      "address": "121 Main St, Stoneham, MA 02180"
+    },
+    {
+      "name": "British Swim School at Atkinson Pool – Sudbury",
+      "chain": "British Swim School",
+      "city": "Sudbury",
+      "state": "MA",
+      "website": "https://britishswimschool.com/marlborough-natick/location/atkinson-pool-sudbury/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "40 Fairbank Cir",
+        "addressLocality": "Sudbury",
+        "addressRegion": "MA",
+        "postalCode": "01776"
+      },
+      "address": "40 Fairbank Cir, Sudbury, MA 01776"
+    },
+    {
+      "name": "British Swim School at Wayland Community Pool",
+      "chain": "British Swim School",
+      "city": "Wayland",
+      "state": "MA",
+      "website": "https://britishswimschool.com/marlborough-natick/location/wayland-community-pool/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "258 Old Connecticut Path",
+        "addressLocality": "Wayland",
+        "addressRegion": "MA",
+        "postalCode": "01778"
+      },
+      "address": "258 Old Connecticut Path, Wayland, MA 01778"
+    },
+    {
+      "name": "British Swim School at Hart Center Pool at the Luth Athletic Complex",
+      "chain": "British Swim School",
+      "city": "Worcester",
+      "state": "MA",
+      "website": "https://britishswimschool.com/worcester/location/hart-center-pool-at-the-luth-athletic-complex/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "1 College Street",
+        "addressLocality": "Worcester",
+        "addressRegion": "MA",
+        "postalCode": "01610"
+      },
+      "address": "1 College Street, Worcester, MA 01610"
+    },
     {
       "name": "Goldfish Swim School - Braintree",
       "chain": "Goldfish Swim School",
@@ -7162,6 +10727,176 @@ const SWIM_SCHOOLS_DATA = {
     }
   ],
   "MI": [
+    {
+      "name": "British Swim School at LA Fitness Allen Park",
+      "chain": "British Swim School",
+      "city": "Allen Park",
+      "state": "MI",
+      "website": "https://britishswimschool.com/downriver-detroit-area/location/la-fitness-allen-park/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "3223 Fairlane Drive",
+        "addressLocality": "Allen Park",
+        "addressRegion": "MI",
+        "postalCode": "48101"
+      },
+      "address": "3223 Fairlane Drive, Allen Park, MI 48101"
+    },
+    {
+      "name": "British Swim School at TownePlace Suites – Ann Arbor",
+      "chain": "British Swim School",
+      "city": "Ann Arbor",
+      "state": "MI",
+      "website": "https://britishswimschool.com/ann-arbor/location/towneplace-suites-ann-arbor/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "1301 Briarwood Circle",
+        "addressLocality": "Ann Arbor",
+        "addressRegion": "MI",
+        "postalCode": "48108"
+      },
+      "address": "1301 Briarwood Circle, Ann Arbor, MI 48108"
+    },
+    {
+      "name": "British Swim School at Hamburg Fitness Center and Camp – Brighton",
+      "chain": "British Swim School",
+      "city": "Brighton",
+      "state": "MI",
+      "website": "https://britishswimschool.com/brighton/location/hamburg-fitness-center-and-camp/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "8540 Hamburg Road",
+        "addressLocality": "Brighton",
+        "addressRegion": "MI",
+        "postalCode": "48116"
+      },
+      "address": "8540 Hamburg Road, Brighton, MI 48116"
+    },
+    {
+      "name": "British Swim School at Dearborn Heights",
+      "chain": "British Swim School",
+      "city": "Dearborn Heights",
+      "state": "MI",
+      "website": "https://britishswimschool.com/detroit/location/dearborn-heights/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "922 N Beech Daly Road",
+        "addressLocality": "Dearborn Heights",
+        "addressRegion": "MI",
+        "postalCode": "48127"
+      },
+      "address": "922 N Beech Daly Road, Dearborn Heights, MI 48127"
+    },
+    {
+      "name": "British Swim School at Fairfield Inn – Farmington Hills",
+      "chain": "British Swim School",
+      "city": "Farmington Hills",
+      "state": "MI",
+      "website": "https://britishswimschool.com/nw-detroit/location/fairfield-inn-farmington-hills/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "27777 Stansbury Blvd.",
+        "addressLocality": "Farmington Hills",
+        "addressRegion": "MI",
+        "postalCode": "48334"
+      },
+      "address": "27777 Stansbury Blvd., Farmington Hills, MI 48334"
+    },
+    {
+      "name": "British Swim School at Residence Inn – Novi",
+      "chain": "British Swim School",
+      "city": "Novi",
+      "state": "MI",
+      "website": "https://britishswimschool.com/nw-detroit/location/residence-inn-novi/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "27477 Cabaret Drive",
+        "addressLocality": "Novi",
+        "addressRegion": "MI",
+        "postalCode": "48377"
+      },
+      "address": "27477 Cabaret Drive, Novi, MI 48377"
+    },
+    {
+      "name": "British Swim School at LA Fitness – Shelby",
+      "chain": "British Swim School",
+      "city": "Shelby Township",
+      "state": "MI",
+      "website": "https://britishswimschool.com/macomb-utica/location/la-fitness-shelby/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "7500 26 Mile Road",
+        "addressLocality": "Shelby Township",
+        "addressRegion": "MI",
+        "postalCode": "48038"
+      },
+      "address": "7500 26 Mile Road, Shelby Township, MI 48038"
+    },
+    {
+      "name": "British Swim School at South Lyon",
+      "chain": "British Swim School",
+      "city": "South Lyon",
+      "state": "MI",
+      "website": "https://britishswimschool.com/detroit/location/south-lyon/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "22185 Pontiac Trail",
+        "addressLocality": "South Lyon",
+        "addressRegion": "MI",
+        "postalCode": "48178"
+      },
+      "address": "22185 Pontiac Trail, South Lyon, MI 48178"
+    },
+    {
+      "name": "British Swim School at LA Fitness – St. Clair Shores",
+      "chain": "British Swim School",
+      "city": "St Clair Shores",
+      "state": "MI",
+      "website": "https://britishswimschool.com/grosse-pointe/location/la-fitness-st-clair-shores/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "20701 E Eight Mile Rd",
+        "addressLocality": "St Clair Shores",
+        "addressRegion": "MI",
+        "postalCode": "48080"
+      },
+      "address": "20701 E Eight Mile Rd, St Clair Shores, MI 48080"
+    },
+    {
+      "name": "British Swim School at Holiday Inn Express – Wixom",
+      "chain": "British Swim School",
+      "city": "Wixom",
+      "state": "MI",
+      "website": "https://britishswimschool.com/nw-detroit/location/holiday-inn-express-wixom/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "48953 Alpha Dr.",
+        "addressLocality": "Wixom",
+        "addressRegion": "MI",
+        "postalCode": "48393"
+      },
+      "address": "48953 Alpha Dr., Wixom, MI 48393"
+    },
     {
       "name": "Goldfish Swim School - Ann Arbor",
       "chain": "Goldfish Swim School",
@@ -7786,6 +11521,74 @@ const SWIM_SCHOOLS_DATA = {
   ],
   "MN": [
     {
+      "name": "British Swim School at Hampton Inn Eden Prairie",
+      "chain": "British Swim School",
+      "city": "Eden Prairie,",
+      "state": "MN",
+      "website": "https://britishswimschool.com/minneapolis-west-metro/location/hampton-inn-eden-prairie/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "11825 Technology Dr.",
+        "addressLocality": "Eden Prairie,",
+        "addressRegion": "MN",
+        "postalCode": "55344"
+      },
+      "address": "11825 Technology Dr., Eden Prairie,, MN 55344"
+    },
+    {
+      "name": "British Swim School at Hampton Inn Minnetonka",
+      "chain": "British Swim School",
+      "city": "Hopkins",
+      "state": "MN",
+      "website": "https://britishswimschool.com/minneapolis-west-metro/location/hampton-inn-minnetonka/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "10600 Wayzata Blvd",
+        "addressLocality": "Hopkins",
+        "addressRegion": "MN",
+        "postalCode": "55305"
+      },
+      "address": "10600 Wayzata Blvd, Hopkins, MN 55305"
+    },
+    {
+      "name": "British Swim School at Hilton Garden Inn – Maple Grove",
+      "chain": "British Swim School",
+      "city": "Maple Grove",
+      "state": "MN",
+      "website": "https://britishswimschool.com/north-metro-minneapolis/location/hilton-garden-inn-maple-grove/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "6350 Vinewood Ln N",
+        "addressLocality": "Maple Grove",
+        "addressRegion": "MN",
+        "postalCode": "55311"
+      },
+      "address": "6350 Vinewood Ln N, Maple Grove, MN 55311"
+    },
+    {
+      "name": "British Swim School at LA Fitness – Richfield",
+      "chain": "British Swim School",
+      "city": "Minneapolis",
+      "state": "MN",
+      "website": "https://britishswimschool.com/minneapolis-west-metro/location/la-fitness-richfield/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "6501 Lyndale Avenue South",
+        "addressLocality": "Minneapolis",
+        "addressRegion": "MN",
+        "postalCode": "55423"
+      },
+      "address": "6501 Lyndale Avenue South, Minneapolis, MN 55423"
+    },
+    {
       "name": "Goldfish Swim School - Eagan",
       "chain": "Goldfish Swim School",
       "city": "Eagan",
@@ -8196,47 +11999,89 @@ const SWIM_SCHOOLS_DATA = {
   ],
   "MO": [
     {
-      "name": "British Swim School of St. Louis",
+      "name": "British Swim School at The J Chesterfield",
+      "chain": "British Swim School",
+      "city": "Chesterfield",
+      "state": "MO",
+      "website": "https://britishswimschool.com/st-louis/location/the-j-chesterfield/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "16801 Baxter Rd 63005",
+        "addressLocality": "Chesterfield",
+        "addressRegion": "MO",
+        "postalCode": "63005"
+      },
+      "address": "16801 Baxter Rd 63005, Chesterfield, MO 63005"
+    },
+    {
+      "name": "British Swim School at Pallottine Retreat & Conference Center – Florissant",
+      "chain": "British Swim School",
+      "city": "Florissant",
+      "state": "MO",
+      "website": "https://britishswimschool.com/st-louis/location/pallottine-retreat-conference-center/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "15270 Old Halls Ferry Rd",
+        "addressLocality": "Florissant",
+        "addressRegion": "MO",
+        "postalCode": "63034"
+      },
+      "address": "15270 Old Halls Ferry Rd, Florissant, MO 63034"
+    },
+    {
+      "name": "British Swim School at Laclede Groves – St. Louis",
+      "chain": "British Swim School",
+      "city": "St Louis",
+      "state": "MO",
+      "website": "https://britishswimschool.com/st-louis/location/laclede-groves/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "723 S Laclede Station Rd",
+        "addressLocality": "St Louis",
+        "addressRegion": "MO",
+        "postalCode": "63119"
+      },
+      "address": "723 S Laclede Station Rd, St Louis, MO 63119"
+    },
+    {
+      "name": "British Swim School at The Heights – St. Louis",
       "chain": "British Swim School",
       "city": "St. Louis",
       "state": "MO",
-      "website": "https://britishswimschool.com/st-louis/",
-      "programs": [
-        "infant",
-        "toddler",
-        "preschool",
-        "school-age",
-        "adult"
-      ],
-      "indoor": true,
-      "yearRound": true,
-      "phone": "+13143121878",
-      "poolAddresses": [
-        {
-          "venue": "Timbers of Eureka (Closed for Summer) OUTDOOR SEASONAL POOL",
-          "address": "1 Coffey Park Ln Eureka, MO 63025"
-        },
-        {
-          "venue": "The Heights - St. Louis",
-          "address": "8001 Dale Ave St. Louis, MO 63117"
-        },
-        {
-          "venue": "Pallottine Retreat & Conference Center - Florissant",
-          "address": "15270 Old Halls Ferry Rd Florissant, MO 63034"
-        },
-        {
-          "venue": "Laclede Groves - St. Louis",
-          "address": "723 S Laclede Station Rd St Louis, MO 63119"
-        },
-        {
-          "venue": "The J Chesterfield",
-          "address": "16801 Baxter Rd Chesterfield, MO 63005"
-        },
-        {
-          "venue": "Cape Albeon",
-          "address": "3380 Lake Bend Dr Valley Park, MO 63088"
-        }
-      ]
+      "website": "https://britishswimschool.com/st-louis/location/the-heights/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "8001 Dale Ave",
+        "addressLocality": "St. Louis",
+        "addressRegion": "MO",
+        "postalCode": "63117"
+      },
+      "address": "8001 Dale Ave, St. Louis, MO 63117"
+    },
+    {
+      "name": "British Swim School at Cape Albeon",
+      "chain": "British Swim School",
+      "city": "Valley Park",
+      "state": "MO",
+      "website": "https://britishswimschool.com/st-louis/location/cape-albeon/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "3380 Lake Bend Dr",
+        "addressLocality": "Valley Park",
+        "addressRegion": "MO",
+        "postalCode": "63088"
+      },
+      "address": "3380 Lake Bend Dr, Valley Park, MO 63088"
     },
     {
       "name": "Emler Swim School - Cottleville",
@@ -8674,6 +12519,40 @@ const SWIM_SCHOOLS_DATA = {
   ],
   "NV": [
     {
+      "name": "British Swim School at Plaza Resort Club Hotel",
+      "chain": "British Swim School",
+      "city": "Reno",
+      "state": "NV",
+      "website": "https://britishswimschool.com/reno-carson/location/plaza-resort-club-hotel/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "121 West St",
+        "addressLocality": "Reno",
+        "addressRegion": "NV",
+        "postalCode": "89501"
+      },
+      "address": "121 West St, Reno, NV 89501"
+    },
+    {
+      "name": "British Swim School at Sports West Athletic Club",
+      "chain": "British Swim School",
+      "city": "Reno",
+      "state": "NV",
+      "website": "https://britishswimschool.com/reno-carson/location/sports-west-athletic-club/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "1575 S Virginia St",
+        "addressLocality": "Reno",
+        "addressRegion": "NV",
+        "postalCode": "89502"
+      },
+      "address": "1575 S Virginia St, Reno, NV 89502"
+    },
+    {
       "name": "Aqua-Tots - Las Vegas",
       "chain": "Aqua-Tots",
       "city": "Las Vegas",
@@ -8791,6 +12670,40 @@ const SWIM_SCHOOLS_DATA = {
   ],
   "NH": [
     {
+      "name": "British Swim School at Hilton Garden Inn – Manchester Downtown",
+      "chain": "British Swim School",
+      "city": "Manchester",
+      "state": "NH",
+      "website": "https://britishswimschool.com/manchester-nashua/location/hilton-garden-inn-manchester-downtown/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "101 South Commercial Street",
+        "addressLocality": "Manchester",
+        "addressRegion": "NH",
+        "postalCode": "03101"
+      },
+      "address": "101 South Commercial Street, Manchester, NH 03101"
+    },
+    {
+      "name": "British Swim School at Courtyard – Nashua",
+      "chain": "British Swim School",
+      "city": "Nashua",
+      "state": "NH",
+      "website": "https://britishswimschool.com/manchester-nashua/location/courtyard-nashua/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "2200 Southwood Dr",
+        "addressLocality": "Nashua",
+        "addressRegion": "NH",
+        "postalCode": "03063"
+      },
+      "address": "2200 Southwood Dr, Nashua, NH 03063"
+    },
+    {
       "name": "NH Swim School",
       "chain": "Independent",
       "city": "Nashua",
@@ -8831,102 +12744,6 @@ const SWIM_SCHOOLS_DATA = {
   ],
   "NJ": [
     {
-      "name": "British Swim School at LA Fitness Brick",
-      "chain": "British Swim School",
-      "city": "Brick Township",
-      "state": "NJ",
-      "website": "https://britishswimschool.com/jersey-shore/location/la-fitness-brick/",
-      "programs": [
-        "infant",
-        "toddler",
-        "preschool",
-        "school-age",
-        "adult"
-      ],
-      "indoor": true,
-      "yearRound": true,
-      "postalAddress": {
-        "streetAddress": "1 Brick Plaza",
-        "addressLocality": "Brick Township",
-        "addressRegion": "NJ",
-        "postalCode": "08723"
-      },
-      "address": "1 Brick Plaza, Brick Township, NJ 08723",
-      "phone": "+16092220000"
-    },
-    {
-      "name": "British Swim School at LA Fitness Toms River",
-      "chain": "British Swim School",
-      "city": "Toms River",
-      "state": "NJ",
-      "website": "https://britishswimschool.com/jersey-shore/location/la-fitness-toms-river/",
-      "programs": [
-        "infant",
-        "toddler",
-        "preschool",
-        "school-age",
-        "adult"
-      ],
-      "indoor": true,
-      "yearRound": true,
-      "postalAddress": {
-        "streetAddress": "1207 Hooper Ave",
-        "addressLocality": "Toms River",
-        "addressRegion": "NJ",
-        "postalCode": "08753"
-      },
-      "address": "1207 Hooper Ave, Toms River, NJ 08753",
-      "phone": "+16092220000"
-    },
-    {
-      "name": "British Swim School at LA Fitness Howell",
-      "chain": "British Swim School",
-      "city": "Howell",
-      "state": "NJ",
-      "website": "https://britishswimschool.com/jersey-shore/location/la-fitness-howell/",
-      "programs": [
-        "infant",
-        "toddler",
-        "preschool",
-        "school-age",
-        "adult"
-      ],
-      "indoor": true,
-      "yearRound": true,
-      "postalAddress": {
-        "streetAddress": "90 Lanes Mill Road",
-        "addressLocality": "Howell",
-        "addressRegion": "NJ",
-        "postalCode": "07731"
-      },
-      "address": "90 Lanes Mill Road, Howell, NJ 07731",
-      "phone": "+16092220000"
-    },
-    {
-      "name": "British Swim School at UFC Fitness Wayne",
-      "chain": "British Swim School",
-      "city": "Wayne",
-      "state": "NJ",
-      "website": "https://britishswimschool.com/north-new-jersey/location/ufc-fitness-wayne/",
-      "programs": [
-        "infant",
-        "toddler",
-        "preschool",
-        "school-age",
-        "adult"
-      ],
-      "indoor": true,
-      "yearRound": true,
-      "postalAddress": {
-        "streetAddress": "133 NJ-23",
-        "addressLocality": "Wayne",
-        "addressRegion": "NJ",
-        "postalCode": "07470"
-      },
-      "address": "133 NJ-23, Wayne, NJ 07470",
-      "phone": "+19739573111"
-    },
-    {
       "name": "British Swim School at Pingry School Basking Ridge",
       "chain": "British Swim School",
       "city": "Basking Ridge",
@@ -8951,11 +12768,11 @@ const SWIM_SCHOOLS_DATA = {
       "phone": "+19739573111"
     },
     {
-      "name": "British Swim School at LA Fitness Parsippany",
+      "name": "British Swim School at JCC Bayonne",
       "chain": "British Swim School",
-      "city": "Parsippany",
+      "city": "Bayonne",
       "state": "NJ",
-      "website": "https://britishswimschool.com/north-new-jersey/location/la-fitness-parsippany/",
+      "website": "https://britishswimschool.com/hudson-waterfront/location/jewish-community-center-of-bayonne/",
       "programs": [
         "infant",
         "toddler",
@@ -8966,20 +12783,20 @@ const SWIM_SCHOOLS_DATA = {
       "indoor": true,
       "yearRound": true,
       "postalAddress": {
-        "streetAddress": "30 Sylvan Way, 30 Sylvan Way",
-        "addressLocality": "Parsippany",
+        "streetAddress": "1050 John F. Kennedy Blvd.",
+        "addressLocality": "Bayonne",
         "addressRegion": "NJ",
-        "postalCode": "07054"
+        "postalCode": "07002"
       },
-      "address": "30 Sylvan Way, 30 Sylvan Way, Parsippany, NJ 07054",
-      "phone": "+19739573111"
+      "address": "1050 John F. Kennedy Blvd., Bayonne, NJ 07002",
+      "phone": "+12016763630"
     },
     {
-      "name": "British Swim School at LA Fitness Kearny",
+      "name": "British Swim School at LA Fitness Brick",
       "chain": "British Swim School",
-      "city": "Kearny",
+      "city": "Brick Township",
       "state": "NJ",
-      "website": "https://britishswimschool.com/north-new-jersey/location/la-fitness-kearny/",
+      "website": "https://britishswimschool.com/jersey-shore/location/la-fitness-brick/",
       "programs": [
         "infant",
         "toddler",
@@ -8990,12 +12807,84 @@ const SWIM_SCHOOLS_DATA = {
       "indoor": true,
       "yearRound": true,
       "postalAddress": {
-        "streetAddress": "175 Passaic Ave.",
-        "addressLocality": "Kearny",
+        "streetAddress": "1 Brick Plaza",
+        "addressLocality": "Brick Township",
         "addressRegion": "NJ",
-        "postalCode": "07032"
+        "postalCode": "08723"
       },
-      "address": "175 Passaic Ave., Kearny, NJ 07032",
+      "address": "1 Brick Plaza, Brick Township, NJ 08723",
+      "phone": "+16092220000"
+    },
+    {
+      "name": "British Swim School at Cliffside Park",
+      "chain": "British Swim School",
+      "city": "Cliffside Park",
+      "state": "NJ",
+      "website": "https://britishswimschool.com/hudson-waterfront/location/cliffside-park/",
+      "programs": [
+        "infant",
+        "toddler",
+        "preschool",
+        "school-age",
+        "adult"
+      ],
+      "indoor": true,
+      "yearRound": true,
+      "postalAddress": {
+        "streetAddress": "700 Palisadium Dr",
+        "addressLocality": "Cliffside Park",
+        "addressRegion": "NJ",
+        "postalCode": "07010"
+      },
+      "address": "700 Palisadium Dr, Cliffside Park, NJ 07010",
+      "phone": "+12016763630"
+    },
+    {
+      "name": "British Swim School at Clifton Sport & Fitness",
+      "chain": "British Swim School",
+      "city": "Clifton",
+      "state": "NJ",
+      "website": "https://britishswimschool.com/hudson-waterfront/location/clifton-sport-fitness/",
+      "programs": [
+        "infant",
+        "toddler",
+        "preschool",
+        "school-age",
+        "adult"
+      ],
+      "indoor": true,
+      "yearRound": true,
+      "postalAddress": {
+        "streetAddress": "199 Scoles Avenue",
+        "addressLocality": "Clifton",
+        "addressRegion": "NJ",
+        "postalCode": "7012"
+      },
+      "address": "199 Scoles Avenue, Clifton, NJ 7012",
+      "phone": "+12016763630"
+    },
+    {
+      "name": "British Swim School at LA Fitness East Brunswick",
+      "chain": "British Swim School",
+      "city": "East Brunswick",
+      "state": "NJ",
+      "website": "https://britishswimschool.com/north-new-jersey/location/la-fitness-east-brunswick/",
+      "programs": [
+        "infant",
+        "toddler",
+        "preschool",
+        "school-age",
+        "adult"
+      ],
+      "indoor": true,
+      "yearRound": true,
+      "postalAddress": {
+        "streetAddress": "341 State Route 18",
+        "addressLocality": "East Brunswick",
+        "addressRegion": "NJ",
+        "postalCode": "08816"
+      },
+      "address": "341 State Route 18, East Brunswick, NJ 08816",
       "phone": "+19739573111"
     },
     {
@@ -9023,35 +12912,28 @@ const SWIM_SCHOOLS_DATA = {
       "phone": "+19739573111"
     },
     {
-      "name": "British Swim School at LA Fitness East Brunswick",
+      "name": "British Swim School at 24 HR Fitness – Englewood Cliffs",
       "chain": "British Swim School",
-      "city": "East Brunswick",
+      "city": "Englewood Cliffs",
       "state": "NJ",
-      "website": "https://britishswimschool.com/north-new-jersey/location/la-fitness-east-brunswick/",
-      "programs": [
-        "infant",
-        "toddler",
-        "preschool",
-        "school-age",
-        "adult"
-      ],
-      "indoor": true,
-      "yearRound": true,
+      "website": "https://britishswimschool.com/rockland-north-bergen-county/location/24-hr-fitness-englewood-cliffs/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
       "postalAddress": {
-        "streetAddress": "341 State Route 18",
-        "addressLocality": "East Brunswick",
+        "streetAddress": "150 Sylvan Ave",
+        "addressLocality": "Englewood Cliffs",
         "addressRegion": "NJ",
-        "postalCode": "08816"
+        "postalCode": "07632"
       },
-      "address": "341 State Route 18, East Brunswick, NJ 08816",
-      "phone": "+19739573111"
+      "address": "150 Sylvan Ave, Englewood Cliffs, NJ 07632"
     },
     {
-      "name": "British Swim School at Crunch Fitness Morristown",
+      "name": "British Swim School at Fairfield Route 46",
       "chain": "British Swim School",
-      "city": "Morristown",
+      "city": "Fairfield",
       "state": "NJ",
-      "website": "https://britishswimschool.com/north-new-jersey/location/crunch-fitness-hyatt-morristown/",
+      "website": "https://britishswimschool.com/hudson-waterfront/location/fairfield-route-46/",
       "programs": [
         "infant",
         "toddler",
@@ -9062,68 +12944,20 @@ const SWIM_SCHOOLS_DATA = {
       "indoor": true,
       "yearRound": true,
       "postalAddress": {
-        "streetAddress": "118 Headquarters Plaza",
-        "addressLocality": "Morristown",
+        "streetAddress": "461 US-46",
+        "addressLocality": "Fairfield",
         "addressRegion": "NJ",
-        "postalCode": "07960"
+        "postalCode": "07004"
       },
-      "address": "118 Headquarters Plaza, Morristown, NJ 07960",
-      "phone": "+19739573111"
-    },
-    {
-      "name": "British Swim School at 24 Hour Fitness Piscataway",
-      "chain": "British Swim School",
-      "city": "Piscataway",
-      "state": "NJ",
-      "website": "https://britishswimschool.com/north-new-jersey/location/24-hour-fitness-piscataway/",
-      "programs": [
-        "infant",
-        "toddler",
-        "preschool",
-        "school-age",
-        "adult"
-      ],
-      "indoor": true,
-      "yearRound": true,
-      "postalAddress": {
-        "streetAddress": "1327 Centennial Ave",
-        "addressLocality": "Piscataway",
-        "addressRegion": "NJ",
-        "postalCode": "08854"
-      },
-      "address": "1327 Centennial Ave, Piscataway, NJ 08854",
-      "phone": "+19739573111"
-    },
-    {
-      "name": "British Swim School at Cliffside Park",
-      "chain": "British Swim School",
-      "city": "Cliffside Park",
-      "state": "NJ",
-      "website": "https://britishswimschool.com/hudson-waterfront/location/cliffside-park/",
-      "programs": [
-        "infant",
-        "toddler",
-        "preschool",
-        "school-age",
-        "adult"
-      ],
-      "indoor": true,
-      "yearRound": true,
-      "postalAddress": {
-        "streetAddress": "700 Palisadium Dr",
-        "addressLocality": "Cliffside Park",
-        "addressRegion": "NJ",
-        "postalCode": "07010"
-      },
-      "address": "700 Palisadium Dr, Cliffside Park, NJ 07010",
+      "address": "461 US-46, Fairfield, NJ 07004",
       "phone": "+12016763630"
     },
     {
-      "name": "British Swim School at Xchange Secaucus",
+      "name": "British Swim School at Pinnacle Hillsborough",
       "chain": "British Swim School",
-      "city": "Secaucus",
+      "city": "Hillsborough Township",
       "state": "NJ",
-      "website": "https://britishswimschool.com/hudson-waterfront/location/xchange-at-secaucus-junction/",
+      "website": "https://britishswimschool.com/north-central-new-jersey/location/pinnacle-health-and-fitness/",
       "programs": [
         "infant",
         "toddler",
@@ -9134,20 +12968,20 @@ const SWIM_SCHOOLS_DATA = {
       "indoor": true,
       "yearRound": true,
       "postalAddress": {
-        "streetAddress": "6252 Riverside Station Blvd",
-        "addressLocality": "Secaucus",
+        "streetAddress": "30 Brower Ln",
+        "addressLocality": "Hillsborough Township",
         "addressRegion": "NJ",
-        "postalCode": "07094"
+        "postalCode": "08844"
       },
-      "address": "6252 Riverside Station Blvd, Secaucus, NJ 07094",
-      "phone": "+12016763630"
+      "address": "30 Brower Ln, Hillsborough Township, NJ 08844",
+      "phone": "+17323393530"
     },
     {
-      "name": "British Swim School at Winchester Gardens Maplewood",
+      "name": "British Swim School at LA Fitness Howell",
       "chain": "British Swim School",
-      "city": "Maplewood",
+      "city": "Howell",
       "state": "NJ",
-      "website": "https://britishswimschool.com/hudson-waterfront/location/winchester-gardens-maplewood/",
+      "website": "https://britishswimschool.com/jersey-shore/location/la-fitness-howell/",
       "programs": [
         "infant",
         "toddler",
@@ -9158,20 +12992,20 @@ const SWIM_SCHOOLS_DATA = {
       "indoor": true,
       "yearRound": true,
       "postalAddress": {
-        "streetAddress": "333 Elmwood Avenue",
-        "addressLocality": "Maplewood",
+        "streetAddress": "90 Lanes Mill Road",
+        "addressLocality": "Howell",
         "addressRegion": "NJ",
-        "postalCode": "07040"
+        "postalCode": "7731"
       },
-      "address": "333 Elmwood Avenue, Maplewood, NJ 07040",
-      "phone": "+12016763630"
+      "address": "90 Lanes Mill Road, Howell, NJ 7731",
+      "phone": "+16092220000"
     },
     {
-      "name": "British Swim School at PS27 Jersey City Heights",
+      "name": "British Swim School at PS16 Jersey City Paulus Hook",
       "chain": "British Swim School",
       "city": "Jersey City",
       "state": "NJ",
-      "website": "https://britishswimschool.com/hudson-waterfront/location/ps27-jersey-city-heights/",
+      "website": "https://britishswimschool.com/hudson-waterfront/location/ps16-jersey-city-paulus-hook/",
       "programs": [
         "infant",
         "toddler",
@@ -9182,12 +13016,12 @@ const SWIM_SCHOOLS_DATA = {
       "indoor": true,
       "yearRound": true,
       "postalAddress": {
-        "streetAddress": "201 North St",
+        "streetAddress": "96 Sussex Street",
         "addressLocality": "Jersey City",
         "addressRegion": "NJ",
-        "postalCode": "07307"
+        "postalCode": "07302"
       },
-      "address": "201 North St, Jersey City, NJ 07307",
+      "address": "96 Sussex Street, Jersey City, NJ 07302",
       "phone": "+12016763630"
     },
     {
@@ -9215,11 +13049,11 @@ const SWIM_SCHOOLS_DATA = {
       "phone": "+12016763630"
     },
     {
-      "name": "British Swim School at PS16 Jersey City Paulus Hook",
+      "name": "British Swim School at PS27 Jersey City Heights",
       "chain": "British Swim School",
       "city": "Jersey City",
       "state": "NJ",
-      "website": "https://britishswimschool.com/hudson-waterfront/location/ps16-jersey-city-paulus-hook/",
+      "website": "https://britishswimschool.com/hudson-waterfront/location/ps27-jersey-city-heights/",
       "programs": [
         "infant",
         "toddler",
@@ -9230,13 +13064,85 @@ const SWIM_SCHOOLS_DATA = {
       "indoor": true,
       "yearRound": true,
       "postalAddress": {
-        "streetAddress": "96 Sussex Street",
+        "streetAddress": "201 North St",
         "addressLocality": "Jersey City",
         "addressRegion": "NJ",
-        "postalCode": "07302"
+        "postalCode": "07307"
       },
-      "address": "96 Sussex Street, Jersey City, NJ 07302",
+      "address": "201 North St, Jersey City, NJ 07307",
       "phone": "+12016763630"
+    },
+    {
+      "name": "British Swim School at LA Fitness Kearny",
+      "chain": "British Swim School",
+      "city": "Kearny",
+      "state": "NJ",
+      "website": "https://britishswimschool.com/north-new-jersey/location/la-fitness-kearny/",
+      "programs": [
+        "infant",
+        "toddler",
+        "preschool",
+        "school-age",
+        "adult"
+      ],
+      "indoor": true,
+      "yearRound": true,
+      "postalAddress": {
+        "streetAddress": "175 Passaic Ave.",
+        "addressLocality": "Kearny",
+        "addressRegion": "NJ",
+        "postalCode": "07032"
+      },
+      "address": "175 Passaic Ave., Kearny, NJ 07032",
+      "phone": "+19739573111"
+    },
+    {
+      "name": "British Swim School at Winchester Gardens Maplewood",
+      "chain": "British Swim School",
+      "city": "Maplewood",
+      "state": "NJ",
+      "website": "https://britishswimschool.com/hudson-waterfront/location/winchester-gardens-maplewood/",
+      "programs": [
+        "infant",
+        "toddler",
+        "preschool",
+        "school-age",
+        "adult"
+      ],
+      "indoor": true,
+      "yearRound": true,
+      "postalAddress": {
+        "streetAddress": "333 Elmwood Avenue",
+        "addressLocality": "Maplewood",
+        "addressRegion": "NJ",
+        "postalCode": "07040"
+      },
+      "address": "333 Elmwood Avenue, Maplewood, NJ 07040",
+      "phone": "+12016763630"
+    },
+    {
+      "name": "British Swim School at Crunch Fitness Morristown",
+      "chain": "British Swim School",
+      "city": "Morristown",
+      "state": "NJ",
+      "website": "https://britishswimschool.com/north-new-jersey/location/crunch-fitness-hyatt-morristown/",
+      "programs": [
+        "infant",
+        "toddler",
+        "preschool",
+        "school-age",
+        "adult"
+      ],
+      "indoor": true,
+      "yearRound": true,
+      "postalAddress": {
+        "streetAddress": "118 Headquarters Plaza",
+        "addressLocality": "Morristown",
+        "addressRegion": "NJ",
+        "postalCode": "07960"
+      },
+      "address": "118 Headquarters Plaza, Morristown, NJ 07960",
+      "phone": "+19739573111"
     },
     {
       "name": "British Swim School at Home2 Suites Newark",
@@ -9257,17 +13163,51 @@ const SWIM_SCHOOLS_DATA = {
         "streetAddress": "620 Rte 1 and 9 S",
         "addressLocality": "Newark",
         "addressRegion": "NJ",
-        "postalCode": "07114"
+        "postalCode": "7114"
       },
-      "address": "620 Rte 1 and 9 S, Newark, NJ 07114",
+      "address": "620 Rte 1 and 9 S, Newark, NJ 7114",
       "phone": "+12016763630"
     },
     {
-      "name": "British Swim School at JCC Bayonne",
+      "name": "British Swim School at LA Fitness North Brunswick",
       "chain": "British Swim School",
-      "city": "Bayonne",
+      "city": "North Brunswick",
       "state": "NJ",
-      "website": "https://britishswimschool.com/hudson-waterfront/location/jewish-community-center-of-bayonne/",
+      "website": "https://britishswimschool.com/north-new-jersey/location/la-fitness-north-brunswick/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "536 Milltown Road",
+        "addressLocality": "North Brunswick",
+        "addressRegion": "NJ",
+        "postalCode": "08902"
+      },
+      "address": "536 Milltown Road, North Brunswick, NJ 08902"
+    },
+    {
+      "name": "British Swim School at LA Fitness – Paramus",
+      "chain": "British Swim School",
+      "city": "Paramus",
+      "state": "NJ",
+      "website": "https://britishswimschool.com/rockland-north-bergen-county/location/la-fitness-paramus/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "240 Rt 17 N",
+        "addressLocality": "Paramus",
+        "addressRegion": "NJ",
+        "postalCode": "07652"
+      },
+      "address": "240 Rt 17 N, Paramus, NJ 07652"
+    },
+    {
+      "name": "British Swim School at Pennington",
+      "chain": "British Swim School",
+      "city": "Pennington",
+      "state": "NJ",
+      "website": "https://britishswimschool.com/north-central-new-jersey/location/pennington/",
       "programs": [
         "infant",
         "toddler",
@@ -9278,20 +13218,20 @@ const SWIM_SCHOOLS_DATA = {
       "indoor": true,
       "yearRound": true,
       "postalAddress": {
-        "streetAddress": "1050 John F. Kennedy Blvd.",
-        "addressLocality": "Bayonne",
+        "streetAddress": "112 W Delaware Ave",
+        "addressLocality": "Pennington",
         "addressRegion": "NJ",
-        "postalCode": "07002"
+        "postalCode": "08534"
       },
-      "address": "1050 John F. Kennedy Blvd., Bayonne, NJ 07002",
-      "phone": "+12016763630"
+      "address": "112 W Delaware Ave, Pennington, NJ 08534",
+      "phone": "+17323393530"
     },
     {
-      "name": "British Swim School at Fairfield Route 46",
+      "name": "British Swim School at 24 Hour Fitness Piscataway",
       "chain": "British Swim School",
-      "city": "Fairfield",
+      "city": "Piscataway",
       "state": "NJ",
-      "website": "https://britishswimschool.com/hudson-waterfront/location/fairfield-route-46/",
+      "website": "https://britishswimschool.com/north-new-jersey/location/24-hour-fitness-piscataway/",
       "programs": [
         "infant",
         "toddler",
@@ -9302,20 +13242,20 @@ const SWIM_SCHOOLS_DATA = {
       "indoor": true,
       "yearRound": true,
       "postalAddress": {
-        "streetAddress": "461 US-46",
-        "addressLocality": "Fairfield",
+        "streetAddress": "1327 Centennial Ave",
+        "addressLocality": "Piscataway",
         "addressRegion": "NJ",
-        "postalCode": "07004"
+        "postalCode": "08854"
       },
-      "address": "461 US-46, Fairfield, NJ 07004",
-      "phone": "+12016763630"
+      "address": "1327 Centennial Ave, Piscataway, NJ 08854",
+      "phone": "+19739573111"
     },
     {
-      "name": "British Swim School at Clifton Sport & Fitness",
+      "name": "British Swim School at Xchange Secaucus",
       "chain": "British Swim School",
-      "city": "Clifton",
+      "city": "Secaucus",
       "state": "NJ",
-      "website": "https://britishswimschool.com/hudson-waterfront/location/clifton-sport-fitness/",
+      "website": "https://britishswimschool.com/hudson-waterfront/location/xchange-at-secaucus-junction/",
       "programs": [
         "infant",
         "toddler",
@@ -9326,12 +13266,12 @@ const SWIM_SCHOOLS_DATA = {
       "indoor": true,
       "yearRound": true,
       "postalAddress": {
-        "streetAddress": "199 Scoles Avenue",
-        "addressLocality": "Clifton",
+        "streetAddress": "6252 Riverside Station Blvd",
+        "addressLocality": "Secaucus",
         "addressRegion": "NJ",
-        "postalCode": "07012"
+        "postalCode": "07094"
       },
-      "address": "199 Scoles Avenue, Clifton, NJ 07012",
+      "address": "6252 Riverside Station Blvd, Secaucus, NJ 07094",
       "phone": "+12016763630"
     },
     {
@@ -9339,24 +13279,17 @@ const SWIM_SCHOOLS_DATA = {
       "chain": "British Swim School",
       "city": "Somerset",
       "state": "NJ",
-      "website": "https://britishswimschool.com/north-central-new-jersey/",
-      "programs": [
-        "infant",
-        "toddler",
-        "preschool",
-        "school-age",
-        "adult"
-      ],
-      "indoor": true,
-      "yearRound": true,
+      "website": "https://britishswimschool.com/north-central-new-jersey/location/marriott-courtyard-somerset/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
       "postalAddress": {
-        "streetAddress": "250 Davidson Ave",
+        "streetAddress": "250 Davidson Avenue",
         "addressLocality": "Somerset",
         "addressRegion": "NJ",
         "postalCode": "08873"
       },
-      "address": "250 Davidson Ave, Somerset, NJ 08873",
-      "phone": "+17323393530"
+      "address": "250 Davidson Avenue, Somerset, NJ 08873"
     },
     {
       "name": "British Swim School at 24 Hour Fitness Springfield",
@@ -9383,27 +13316,11 @@ const SWIM_SCHOOLS_DATA = {
       "phone": "+17323393530"
     },
     {
-      "name": "British Swim School at Clarion Inn Somerset",
+      "name": "British Swim School at LA Fitness Toms River",
       "chain": "British Swim School",
-      "city": "Somerset",
+      "city": "Toms River",
       "state": "NJ",
-      "website": "https://britishswimschool.com/north-central-new-jersey/",
-      "programs": [
-        "infant",
-        "toddler",
-        "preschool",
-        "school-age",
-        "adult"
-      ],
-      "indoor": true,
-      "yearRound": true
-    },
-    {
-      "name": "British Swim School at Pinnacle Hillsborough",
-      "chain": "British Swim School",
-      "city": "Hillsborough Township",
-      "state": "NJ",
-      "website": "https://britishswimschool.com/north-central-new-jersey/",
+      "website": "https://britishswimschool.com/jersey-shore/location/la-fitness-toms-river/",
       "programs": [
         "infant",
         "toddler",
@@ -9414,20 +13331,37 @@ const SWIM_SCHOOLS_DATA = {
       "indoor": true,
       "yearRound": true,
       "postalAddress": {
-        "streetAddress": "30 Brower Ln",
-        "addressLocality": "Hillsborough Township",
+        "streetAddress": "1207 Hooper Ave",
+        "addressLocality": "Toms River",
         "addressRegion": "NJ",
-        "postalCode": "08844"
+        "postalCode": "08753"
       },
-      "address": "30 Brower Ln, Hillsborough Township, NJ 08844",
-      "phone": "+17323393530"
+      "address": "1207 Hooper Ave, Toms River, NJ 08753",
+      "phone": "+16092220000"
     },
     {
-      "name": "British Swim School at Pennington",
+      "name": "British Swim School at Bethany Community Center",
       "chain": "British Swim School",
-      "city": "Pennington",
+      "city": "Township of Washington",
       "state": "NJ",
-      "website": "https://britishswimschool.com/north-central-new-jersey/",
+      "website": "https://britishswimschool.com/rockland-north-bergen-county/location/bethany-community-center/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "605 Pascack Rd",
+        "addressLocality": "Township of Washington",
+        "addressRegion": "NJ",
+        "postalCode": "07676"
+      },
+      "address": "605 Pascack Rd, Township of Washington, NJ 07676"
+    },
+    {
+      "name": "British Swim School at Echelon Voorhees",
+      "chain": "British Swim School",
+      "city": "Voorhees Township",
+      "state": "NJ",
+      "website": "https://britishswimschool.com/greater-philadelphia-south-jersey/location/echelon-health-and-fitness/",
       "programs": [
         "infant",
         "toddler",
@@ -9438,20 +13372,19 @@ const SWIM_SCHOOLS_DATA = {
       "indoor": true,
       "yearRound": true,
       "postalAddress": {
-        "streetAddress": "112 W Delaware Ave",
-        "addressLocality": "Pennington",
+        "streetAddress": "1160 White Horse Road",
+        "addressLocality": "Voorhees Township",
         "addressRegion": "NJ",
-        "postalCode": "08534"
+        "postalCode": "08043"
       },
-      "address": "112 W Delaware Ave, Pennington, NJ 08534",
-      "phone": "+17323393530"
+      "address": "1160 White Horse Road, Voorhees Township, NJ 08043"
     },
     {
       "name": "British Swim School at MCCC West Windsor",
       "chain": "British Swim School",
       "city": "West Windsor Township",
       "state": "NJ",
-      "website": "https://britishswimschool.com/north-central-new-jersey/",
+      "website": "https://britishswimschool.com/north-central-new-jersey/location/mercer-county-community-college-west-windsor/",
       "programs": [
         "infant",
         "toddler",
@@ -9469,29 +13402,6 @@ const SWIM_SCHOOLS_DATA = {
       },
       "address": "1200 Old Trenton Rd, West Windsor Township, NJ 08550",
       "phone": "+17323393530"
-    },
-    {
-      "name": "British Swim School at Echelon Voorhees",
-      "chain": "British Swim School",
-      "city": "Voorhees Township",
-      "state": "NJ",
-      "website": "https://britishswimschool.com/greater-philadelphia-south-jersey/",
-      "programs": [
-        "infant",
-        "toddler",
-        "preschool",
-        "school-age",
-        "adult"
-      ],
-      "indoor": true,
-      "yearRound": true,
-      "postalAddress": {
-        "streetAddress": "1160 White Horse Road",
-        "addressLocality": "Voorhees Township",
-        "addressRegion": "NJ",
-        "postalCode": "08043"
-      },
-      "address": "1160 White Horse Road, Voorhees Township, NJ 08043"
     },
     {
       "name": "Goldfish Swim School - Closter",
@@ -10260,125 +14170,531 @@ const SWIM_SCHOOLS_DATA = {
   ],
   "NY": [
     {
-      "name": "British Swim School of Brooklyn",
+      "name": "British Swim School at LA Fitness – Bayshore",
+      "chain": "British Swim School",
+      "city": "Bayshore",
+      "state": "NY",
+      "website": "https://britishswimschool.com/long-island/location/la-fitness-bayshore/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "1675 Sunrise Highway",
+        "addressLocality": "Bayshore",
+        "addressRegion": "NY",
+        "postalCode": "11706"
+      },
+      "address": "1675 Sunrise Highway, Bayshore, NY 11706"
+    },
+    {
+      "name": "British Swim School at 904 Pacific – Brooklyn",
       "chain": "British Swim School",
       "city": "Brooklyn",
       "state": "NY",
-      "website": "https://britishswimschool.com/brooklyn-queens/",
-      "programs": [
-        "infant",
-        "toddler",
-        "preschool",
-        "school-age",
-        "adult"
-      ],
-      "indoor": true,
-      "yearRound": true,
-      "phone": "+17185761870",
-      "poolAddresses": [
-        {
-          "venue": "LA Fitness - Lawrence",
-          "address": "345 Rockaway Tpke Lawrence, NY 11559"
-        },
-        {
-          "venue": "LA Fitness - Howard Beach",
-          "address": "133-40 79th St Howard Beach, NY 11414"
-        },
-        {
-          "venue": "LA Fitness - Lake Success",
-          "address": "1111 Marcus Ave New Hyde Park, NY 11042"
-        },
-        {
-          "venue": "24 Hour Fitness - Valley Stream",
-          "address": "750 Sunrise Hwy Valley Stream, NY 11581"
-        },
-        {
-          "venue": "904 Pacific - Brooklyn",
-          "address": "904 Pacific St Brooklyn, NY 11238"
-        }
-      ]
+      "website": "https://britishswimschool.com/brooklyn-queens/location/904-pacific-brooklyn/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "904 Pacific Street",
+        "addressLocality": "Brooklyn",
+        "addressRegion": "NY",
+        "postalCode": "11238"
+      },
+      "address": "904 Pacific Street, Brooklyn, NY 11238"
     },
     {
-      "name": "British Swim School of Long Island",
+      "name": "British Swim School at Hilton Garden Inn – Dobbs Ferry",
       "chain": "British Swim School",
-      "city": "Long Island",
+      "city": "Dobbs Ferry",
       "state": "NY",
-      "website": "https://britishswimschool.com/long-island/",
-      "programs": [
-        "infant",
-        "toddler",
-        "preschool",
-        "school-age",
-        "adult"
-      ],
-      "indoor": true,
-      "yearRound": true,
-      "phone": "+16313744533",
-      "poolAddresses": [
-        {
-          "venue": "Hampton Inn Farmingdale",
-          "address": "1030 Broad Hollow Rd, Farmingdale, NY, 11735"
-        },
-        {
-          "venue": "LA Fitness - Levittown Nassau Mall",
-          "address": "3601 Hempstead Tpke Levittown, NY 11756"
-        },
-        {
-          "venue": "LA Fitness - Bayshore",
-          "address": "1675 Sunrise Hwy Bayshore, NY 11706"
-        },
-        {
-          "venue": "LA Fitness - Lindenhurst",
-          "address": "455 Park Ave Lindenhurst, NY 11757"
-        }
-      ]
+      "website": "https://britishswimschool.com/south-westchester/location/hiltondobbs/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "201 Ogden Ave",
+        "addressLocality": "Dobbs Ferry",
+        "addressRegion": "NY",
+        "postalCode": "10522"
+      },
+      "address": "201 Ogden Ave, Dobbs Ferry, NY 10522"
     },
     {
-      "name": "British Swim School of Manhattan",
+      "name": "British Swim School at 24 Hour Fitness – East Northport / Commack",
       "chain": "British Swim School",
-      "city": "Manhattan",
+      "city": "East Northport",
       "state": "NY",
-      "website": "https://britishswimschool.com/manhattan/",
-      "programs": [
-        "infant",
-        "toddler",
-        "preschool",
-        "school-age",
-        "adult"
-      ],
-      "indoor": true,
-      "yearRound": true,
-      "phone": "+12124666622",
-      "poolAddresses": [
-        {
-          "venue": "Upper East Side - Dwight School",
-          "address": "2116 1st Ave New York, NY 10029"
-        },
-        {
-          "venue": "St. Bart’s Church",
-          "address": "325 Park Avenue New York, NY 10022"
-        },
-        {
-          "venue": "BMCC (Borough of Manhattan Community College)",
-          "address": "77 Harrison Street New York, NY 10013"
-        },
-        {
-          "venue": "John Jay College",
-          "address": "524 West 59th St New York, NY 10019"
-        },
-        {
-          "venue": "Liberty Terrace",
-          "address": "380 Rector Pl New York, NY 10280"
-        },
-        {
-          "venue": "Wall Street",
-          "address": "88 Fulton St New York, NY 10038"
-        },
-        {
-          "venue": "The Continental",
-          "address": "885 6th Ave (between 31st and 32nd Streets) New York, NY 10001"
-        }
-      ]
+      "website": "https://britishswimschool.com/east-northport/location/24-hour-fitness-east-northport/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "4000 Jericho Turnpike",
+        "addressLocality": "East Northport",
+        "addressRegion": "NY",
+        "postalCode": "11731"
+      },
+      "address": "4000 Jericho Turnpike, East Northport, NY 11731"
+    },
+    {
+      "name": "British Swim School at Hampton Inn Farmingdale",
+      "chain": "British Swim School",
+      "city": "Farmingdale",
+      "state": "NY",
+      "website": "https://britishswimschool.com/long-island/location/hampton-inn-farmingdale/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "1030 Broad Hollow Road",
+        "addressLocality": "Farmingdale",
+        "addressRegion": "NY",
+        "postalCode": "11735"
+      },
+      "address": "1030 Broad Hollow Road, Farmingdale, NY 11735"
+    },
+    {
+      "name": "British Swim School at Comfort Suites – Fishkill",
+      "chain": "British Swim School",
+      "city": "Fishkill",
+      "state": "NY",
+      "website": "https://britishswimschool.com/hudson-valley/location/comfort-suites-fishkill/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "835 NY-52",
+        "addressLocality": "Fishkill",
+        "addressRegion": "NY",
+        "postalCode": "12524"
+      },
+      "address": "835 NY-52, Fishkill, NY 12524"
+    },
+    {
+      "name": "British Swim School at New York Sports Club – Garnerville",
+      "chain": "British Swim School",
+      "city": "Garnerville",
+      "state": "NY",
+      "website": "https://britishswimschool.com/rockland-north-bergen-county/location/new-york-sports-club-garnerville/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "20 W Ramapo Rd",
+        "addressLocality": "Garnerville",
+        "addressRegion": "NY",
+        "postalCode": "10923"
+      },
+      "address": "20 W Ramapo Rd, Garnerville, NY 10923"
+    },
+    {
+      "name": "British Swim School at Holiday Inn – Hawthorne",
+      "chain": "British Swim School",
+      "city": "Hawthorne",
+      "state": "NY",
+      "website": "https://britishswimschool.com/south-westchester/location/holiday-inn-hawthorne/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "20 Saw Mill River Rd",
+        "addressLocality": "Hawthorne",
+        "addressRegion": "NY",
+        "postalCode": "10532"
+      },
+      "address": "20 Saw Mill River Rd, Hawthorne, NY 10532"
+    },
+    {
+      "name": "British Swim School at LA Fitness – Howard Beach",
+      "chain": "British Swim School",
+      "city": "Howard Beach",
+      "state": "NY",
+      "website": "https://britishswimschool.com/brooklyn-queens/location/la-fitness-howard-beach/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "133-40 79th St.",
+        "addressLocality": "Howard Beach",
+        "addressRegion": "NY",
+        "postalCode": "11414"
+      },
+      "address": "133-40 79th St., Howard Beach, NY 11414"
+    },
+    {
+      "name": "British Swim School at LA Fitness – Lawrence",
+      "chain": "British Swim School",
+      "city": "Lawrence",
+      "state": "NY",
+      "website": "https://britishswimschool.com/brooklyn-queens/location/la-fitness-lawrence/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "345 Rockaway Tpke",
+        "addressLocality": "Lawrence",
+        "addressRegion": "NY",
+        "postalCode": "11559"
+      },
+      "address": "345 Rockaway Tpke, Lawrence, NY 11559"
+    },
+    {
+      "name": "British Swim School at LA Fitness – Levittown",
+      "chain": "British Swim School",
+      "city": "Levittown",
+      "state": "NY",
+      "website": "https://britishswimschool.com/long-island/location/la-fitness-levittown/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "3601-C Hempstead Turnpike Nassau Mall",
+        "addressLocality": "Levittown",
+        "addressRegion": "NY",
+        "postalCode": "11756"
+      },
+      "address": "3601-C Hempstead Turnpike Nassau Mall, Levittown, NY 11756"
+    },
+    {
+      "name": "British Swim School at LA Fitness – Lindenhurst",
+      "chain": "British Swim School",
+      "city": "Lindenhurst",
+      "state": "NY",
+      "website": "https://britishswimschool.com/long-island/location/la-fitness-lindenhurst/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "455 Park Avenue",
+        "addressLocality": "Lindenhurst",
+        "addressRegion": "NY",
+        "postalCode": "11757"
+      },
+      "address": "455 Park Avenue, Lindenhurst, NY 11757"
+    },
+    {
+      "name": "British Swim School at 24 HR Fitness – Nanuet Super Sport",
+      "chain": "British Swim School",
+      "city": "Nanuet",
+      "state": "NY",
+      "website": "https://britishswimschool.com/rockland-north-bergen-county/location/24-hr-fitness-nanuet-super-sport/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "5205 Fashion Drive",
+        "addressLocality": "Nanuet",
+        "addressRegion": "NY",
+        "postalCode": "10954"
+      },
+      "address": "5205 Fashion Drive, Nanuet, NY 10954"
+    },
+    {
+      "name": "British Swim School at LA Fitness – Lake Success",
+      "chain": "British Swim School",
+      "city": "New Hyde Park",
+      "state": "NY",
+      "website": "https://britishswimschool.com/brooklyn-queens/location/la-fitness-lake-success/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "1111 Marcus Ave",
+        "addressLocality": "New Hyde Park",
+        "addressRegion": "NY",
+        "postalCode": "11042"
+      },
+      "address": "1111 Marcus Ave, New Hyde Park, NY 11042"
+    },
+    {
+      "name": "British Swim School at BMCC (Borough of Manhattan Community College)",
+      "chain": "British Swim School",
+      "city": "New York",
+      "state": "NY",
+      "website": "https://britishswimschool.com/manhattan/location/bmcc/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "77 Harrison Street",
+        "addressLocality": "New York",
+        "addressRegion": "NY",
+        "postalCode": "10013"
+      },
+      "address": "77 Harrison Street, New York, NY 10013"
+    },
+    {
+      "name": "British Swim School at East Village",
+      "chain": "British Swim School",
+      "city": "New York",
+      "state": "NY",
+      "website": "https://britishswimschool.com/manhattan/location/east-village/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "710 E 11th Street",
+        "addressLocality": "New York",
+        "addressRegion": "NY",
+        "postalCode": "10009"
+      },
+      "address": "710 E 11th Street, New York, NY 10009"
+    },
+    {
+      "name": "British Swim School at John Jay College",
+      "chain": "British Swim School",
+      "city": "New York",
+      "state": "NY",
+      "website": "https://britishswimschool.com/manhattan/location/john-jay-college/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "524 West 59th Street",
+        "addressLocality": "New York",
+        "addressRegion": "NY",
+        "postalCode": "10019"
+      },
+      "address": "524 West 59th Street, New York, NY 10019"
+    },
+    {
+      "name": "British Swim School at Liberty Terrace",
+      "chain": "British Swim School",
+      "city": "New York",
+      "state": "NY",
+      "website": "https://britishswimschool.com/manhattan/location/liberty-terrace/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "380 Rector Place",
+        "addressLocality": "New York",
+        "addressRegion": "NY",
+        "postalCode": "10280"
+      },
+      "address": "380 Rector Place, New York, NY 10280"
+    },
+    {
+      "name": "British Swim School at St. Bart’s Church",
+      "chain": "British Swim School",
+      "city": "New York",
+      "state": "NY",
+      "website": "https://britishswimschool.com/manhattan/location/st-barts/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "325 Park Avenue",
+        "addressLocality": "New York",
+        "addressRegion": "NY",
+        "postalCode": "10022"
+      },
+      "address": "325 Park Avenue, New York, NY 10022"
+    },
+    {
+      "name": "British Swim School at The Continental",
+      "chain": "British Swim School",
+      "city": "New York",
+      "state": "NY",
+      "website": "https://britishswimschool.com/manhattan/location/the-continental/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "885 Sixth Avenue (between 31st and 32nd Streets)",
+        "addressLocality": "New York",
+        "addressRegion": "NY",
+        "postalCode": "10001"
+      },
+      "address": "885 Sixth Avenue (between 31st and 32nd Streets), New York, NY 10001"
+    },
+    {
+      "name": "British Swim School at Upper East Side – Dwight School",
+      "chain": "British Swim School",
+      "city": "New York",
+      "state": "NY",
+      "website": "https://britishswimschool.com/manhattan/location/upper-east-side-dwight-school/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "2116 1st Ave",
+        "addressLocality": "New York",
+        "addressRegion": "NY",
+        "postalCode": "10029"
+      },
+      "address": "2116 1st Ave, New York, NY 10029"
+    },
+    {
+      "name": "British Swim School at Wall Street",
+      "chain": "British Swim School",
+      "city": "New York",
+      "state": "NY",
+      "website": "https://britishswimschool.com/manhattan/location/wall-street/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "88 Fulton Street",
+        "addressLocality": "New York",
+        "addressRegion": "NY",
+        "postalCode": "10038"
+      },
+      "address": "88 Fulton Street, New York, NY 10038"
+    },
+    {
+      "name": "British Swim School at Fox Run – Orchard Park / Buffalo",
+      "chain": "British Swim School",
+      "city": "Orchard Park",
+      "state": "NY",
+      "website": "https://britishswimschool.com/buffalo/location/fox-run-at-orchard-park/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "One Fox Run Lane",
+        "addressLocality": "Orchard Park",
+        "addressRegion": "NY",
+        "postalCode": "14127"
+      },
+      "address": "One Fox Run Lane, Orchard Park, NY 14127"
+    },
+    {
+      "name": "British Swim School at Poughkeepsie Pool",
+      "chain": "British Swim School",
+      "city": "Poughkeepsie",
+      "state": "NY",
+      "website": "https://britishswimschool.com/hudson-valley/location/poughkeepsie-pool/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "44 Springside Ave, Suite 1",
+        "addressLocality": "Poughkeepsie",
+        "addressRegion": "NY",
+        "postalCode": "12603"
+      },
+      "address": "44 Springside Ave, Suite 1, Poughkeepsie, NY 12603"
+    },
+    {
+      "name": "British Swim School at St. Ann’s Community at Chapel Oaks",
+      "chain": "British Swim School",
+      "city": "Rochester",
+      "state": "NY",
+      "website": "https://britishswimschool.com/rochester/location/st-anns-community-at-chapel-oaks/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "1550 Portland Ave",
+        "addressLocality": "Rochester",
+        "addressRegion": "NY",
+        "postalCode": "14621"
+      },
+      "address": "1550 Portland Ave, Rochester, NY 14621"
+    },
+    {
+      "name": "British Swim School at St. John Meadows",
+      "chain": "British Swim School",
+      "city": "Rochester",
+      "state": "NY",
+      "website": "https://britishswimschool.com/rochester/location/st-john-meadows/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "1 Johnsarbor Dr. W",
+        "addressLocality": "Rochester",
+        "addressRegion": "NY",
+        "postalCode": "14620"
+      },
+      "address": "1 Johnsarbor Dr. W, Rochester, NY 14620"
+    },
+    {
+      "name": "British Swim School at Valley Manor",
+      "chain": "British Swim School",
+      "city": "Rochester",
+      "state": "NY",
+      "website": "https://britishswimschool.com/rochester/location/valley-manor/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "1570 East Ave",
+        "addressLocality": "Rochester",
+        "addressRegion": "NY",
+        "postalCode": "14610"
+      },
+      "address": "1570 East Ave, Rochester, NY 14610"
+    },
+    {
+      "name": "British Swim School at LA Fitness – Forest Ave",
+      "chain": "British Swim School",
+      "city": "Staten Island",
+      "state": "NY",
+      "website": "https://britishswimschool.com/statenisland/location/la-fitness-forest-ave/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "1565 Forest Ave",
+        "addressLocality": "Staten Island",
+        "addressRegion": "NY",
+        "postalCode": "10302"
+      },
+      "address": "1565 Forest Ave, Staten Island, NY 10302"
+    },
+    {
+      "name": "British Swim School at LA Fitness – Richmond Ave",
+      "chain": "British Swim School",
+      "city": "Staten Island",
+      "state": "NY",
+      "website": "https://britishswimschool.com/statenisland/location/la-fitness-richmond-ave/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "3231 Richmond Ave",
+        "addressLocality": "Staten Island",
+        "addressRegion": "NY",
+        "postalCode": "10312"
+      },
+      "address": "3231 Richmond Ave, Staten Island, NY 10312"
+    },
+    {
+      "name": "British Swim School at Rockland Community College",
+      "chain": "British Swim School",
+      "city": "Suffern",
+      "state": "NY",
+      "website": "https://britishswimschool.com/rockland-north-bergen-county/location/rockland-community-college/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "145 College Rd",
+        "addressLocality": "Suffern",
+        "addressRegion": "NY",
+        "postalCode": "10901"
+      },
+      "address": "145 College Rd, Suffern, NY 10901"
+    },
+    {
+      "name": "British Swim School at 24 Hour Fitness – Valley Stream",
+      "chain": "British Swim School",
+      "city": "Valley Stream",
+      "state": "NY",
+      "website": "https://britishswimschool.com/brooklyn-queens/location/24-hour-fitness-valley-stream/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "750 Sunrise Hwy",
+        "addressLocality": "Valley Stream",
+        "addressRegion": "NY",
+        "postalCode": "11581"
+      },
+      "address": "750 Sunrise Hwy, Valley Stream, NY 11581"
     },
     {
       "name": "Goldfish Swim School - Astoria",
@@ -11213,6 +15529,278 @@ const SWIM_SCHOOLS_DATA = {
   ],
   "NC": [
     {
+      "name": "British Swim School at DoubleTree by Hilton – Asheville / Biltmore",
+      "chain": "British Swim School",
+      "city": "Asheville",
+      "state": "NC",
+      "website": "https://britishswimschool.com/asheville/location/doubletree-by-hilton-hotel-asheville-biltmore/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "115 Hendersonville Road",
+        "addressLocality": "Asheville",
+        "addressRegion": "NC",
+        "postalCode": "28803"
+      },
+      "address": "115 Hendersonville Road, Asheville, NC 28803"
+    },
+    {
+      "name": "British Swim School at East Asheville Recreation Club",
+      "chain": "British Swim School",
+      "city": "Asheville",
+      "state": "NC",
+      "website": "https://britishswimschool.com/asheville/location/east-asheville-recreation-club/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "40 Bell Rd",
+        "addressLocality": "Asheville",
+        "addressRegion": "NC",
+        "postalCode": "28805"
+      },
+      "address": "40 Bell Rd, Asheville, NC 28805"
+    },
+    {
+      "name": "British Swim School at Givens Estates",
+      "chain": "British Swim School",
+      "city": "Asheville",
+      "state": "NC",
+      "website": "https://britishswimschool.com/asheville/location/givens-estates/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "2360 Sweeten Creek Road",
+        "addressLocality": "Asheville",
+        "addressRegion": "NC",
+        "postalCode": "28803"
+      },
+      "address": "2360 Sweeten Creek Road, Asheville, NC 28803"
+    },
+    {
+      "name": "British Swim School at Gold’s Gym Oakley",
+      "chain": "British Swim School",
+      "city": "Asheville",
+      "state": "NC",
+      "website": "https://britishswimschool.com/asheville/location/golds-gym-oakley/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "801 Fairview Road",
+        "addressLocality": "Asheville",
+        "addressRegion": "NC",
+        "postalCode": "28803"
+      },
+      "address": "801 Fairview Road, Asheville, NC 28803"
+    },
+    {
+      "name": "British Swim School at East Charlotte – Aldersgate",
+      "chain": "British Swim School",
+      "city": "Charlotte",
+      "state": "NC",
+      "website": "https://britishswimschool.com/metro-charlotte/location/east-charlotte-aldersgate/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "3200 Bishops Way Lane",
+        "addressLocality": "Charlotte",
+        "addressRegion": "NC",
+        "postalCode": "28215"
+      },
+      "address": "3200 Bishops Way Lane, Charlotte, NC 28215"
+    },
+    {
+      "name": "British Swim School at LA Fitness Northeast Charlotte/Concord",
+      "chain": "British Swim School",
+      "city": "Charlotte",
+      "state": "NC",
+      "website": "https://britishswimschool.com/metro-charlotte/location/la-fitness-northeast-charlotte-concord/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "3024 Prosperity Church Rd",
+        "addressLocality": "Charlotte",
+        "addressRegion": "NC",
+        "postalCode": "28269"
+      },
+      "address": "3024 Prosperity Church Rd, Charlotte, NC 28269"
+    },
+    {
+      "name": "British Swim School at LA Fitness – Ballantyne",
+      "chain": "British Swim School",
+      "city": "Charlotte",
+      "state": "NC",
+      "website": "https://britishswimschool.com/metro-charlotte/location/la-fitness-ballantyne/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "12325 Copper Way",
+        "addressLocality": "Charlotte",
+        "addressRegion": "NC",
+        "postalCode": "28277"
+      },
+      "address": "12325 Copper Way, Charlotte, NC 28277"
+    },
+    {
+      "name": "British Swim School at Matthews/Arboretum Providence HS",
+      "chain": "British Swim School",
+      "city": "Charlotte",
+      "state": "NC",
+      "website": "https://britishswimschool.com/metro-charlotte/location/matthews-arboretum-providence-hs/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "1800 Pineville Matthews Rd",
+        "addressLocality": "Charlotte",
+        "addressRegion": "NC",
+        "postalCode": "28270"
+      },
+      "address": "1800 Pineville Matthews Rd, Charlotte, NC 28270"
+    },
+    {
+      "name": "British Swim School at Sleep Inn Northlake",
+      "chain": "British Swim School",
+      "city": "Charlotte",
+      "state": "NC",
+      "website": "https://britishswimschool.com/metro-charlotte/location/sleep-inn-northlake/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "6300 Banner Elk Dr.",
+        "addressLocality": "Charlotte",
+        "addressRegion": "NC",
+        "postalCode": "28216"
+      },
+      "address": "6300 Banner Elk Dr., Charlotte, NC 28216"
+    },
+    {
+      "name": "British Swim School at UNC Charlotte Belk Gym",
+      "chain": "British Swim School",
+      "city": "Charlotte",
+      "state": "NC",
+      "website": "https://britishswimschool.com/metro-charlotte/location/unc-charlotte-belk-gym/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "8911 University Road",
+        "addressLocality": "Charlotte",
+        "addressRegion": "NC",
+        "postalCode": "28262"
+      },
+      "address": "8911 University Road, Charlotte, NC 28262"
+    },
+    {
+      "name": "British Swim School at Wingate by Wyndham – Fletcher / Asheville Airport",
+      "chain": "British Swim School",
+      "city": "Fletcher",
+      "state": "NC",
+      "website": "https://britishswimschool.com/asheville/location/wingate-by-wyndham-fletcher-at-asheville-airport/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "31 Airport Park Rd",
+        "addressLocality": "Fletcher",
+        "addressRegion": "NC",
+        "postalCode": "28732"
+      },
+      "address": "31 Airport Park Rd, Fletcher, NC 28732"
+    },
+    {
+      "name": "British Swim School at Home2 Suites – Hendersonville / Willow Brook",
+      "chain": "British Swim School",
+      "city": "Hendersonville",
+      "state": "NC",
+      "website": "https://britishswimschool.com/asheville/location/home2-suites-hendersonville-146-sugarloaf-rd/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "146 Sugarloaf Rd",
+        "addressLocality": "Hendersonville",
+        "addressRegion": "NC",
+        "postalCode": "28792"
+      },
+      "address": "146 Sugarloaf Rd, Hendersonville, NC 28792"
+    },
+    {
+      "name": "British Swim School at Matthews-Holiday Inn Express",
+      "chain": "British Swim School",
+      "city": "Matthews",
+      "state": "NC",
+      "website": "https://britishswimschool.com/metro-charlotte/location/matthews-holiday-inn-express/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "9420 E Independence Blvd",
+        "addressLocality": "Matthews",
+        "addressRegion": "NC",
+        "postalCode": "28105"
+      },
+      "address": "9420 E Independence Blvd, Matthews, NC 28105"
+    },
+    {
+      "name": "British Swim School at Celebration at Six Forks",
+      "chain": "British Swim School",
+      "city": "Raleigh",
+      "state": "NC",
+      "website": "https://britishswimschool.com/raleigh/location/celebration-at-six-forks/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "7337 Six Forks Rd",
+        "addressLocality": "Raleigh",
+        "addressRegion": "NC",
+        "postalCode": "27615"
+      },
+      "address": "7337 Six Forks Rd, Raleigh, NC 27615"
+    },
+    {
+      "name": "British Swim School at Clarion Pointe",
+      "chain": "British Swim School",
+      "city": "Wake Forest",
+      "state": "NC",
+      "website": "https://britishswimschool.com/raleigh/location/clarion-pointe/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "12401 Wake Union Church Rd",
+        "addressLocality": "Wake Forest",
+        "addressRegion": "NC",
+        "postalCode": "27587"
+      },
+      "address": "12401 Wake Union Church Rd, Wake Forest, NC 27587"
+    },
+    {
+      "name": "British Swim School at Hampton Inn and Suites – Winston-Salem",
+      "chain": "British Swim School",
+      "city": "Winston-Salem",
+      "state": "NC",
+      "website": "https://britishswimschool.com/winston-salem/location/hampton-inn-and-suites-winston-salem/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "309 Summit Square Ct",
+        "addressLocality": "Winston-Salem",
+        "addressRegion": "NC",
+        "postalCode": "27105"
+      },
+      "address": "309 Summit Square Ct, Winston-Salem, NC 27105"
+    },
+    {
       "name": "Goldfish Swim School - Cary",
       "chain": "Goldfish Swim School",
       "city": "Cary",
@@ -11723,6 +16311,108 @@ const SWIM_SCHOOLS_DATA = {
     }
   ],
   "OH": [
+    {
+      "name": "British Swim School at Cuyahoga Community College – Cleveland Metro",
+      "chain": "British Swim School",
+      "city": "Cleveland",
+      "state": "OH",
+      "website": "https://britishswimschool.com/cleveland-east-side/location/cuyahoga-community-college-metropolitan-campus/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "2900 Community College Ave",
+        "addressLocality": "Cleveland",
+        "addressRegion": "OH",
+        "postalCode": "44115"
+      },
+      "address": "2900 Community College Ave, Cleveland, OH 44115"
+    },
+    {
+      "name": "British Swim School at Esporta Fitness Columbus – Goodale Blvd",
+      "chain": "British Swim School",
+      "city": "Columbus",
+      "state": "OH",
+      "website": "https://britishswimschool.com/north-columbus/location/esporta-fitness-columbus-goodale-blvd/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "850 Goodale Blvd",
+        "addressLocality": "Columbus",
+        "addressRegion": "OH",
+        "postalCode": "43212"
+      },
+      "address": "850 Goodale Blvd, Columbus, OH 43212"
+    },
+    {
+      "name": "British Swim School at Wesley Glen Wellness Center",
+      "chain": "British Swim School",
+      "city": "Columbus",
+      "state": "OH",
+      "website": "https://britishswimschool.com/north-columbus/location/wesley-glen-wellness-center/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "5155 N. High St.",
+        "addressLocality": "Columbus",
+        "addressRegion": "OH",
+        "postalCode": "43214"
+      },
+      "address": "5155 N. High St., Columbus, OH 43214"
+    },
+    {
+      "name": "British Swim School at Hampton Inn – Madison",
+      "chain": "British Swim School",
+      "city": "Madison",
+      "state": "OH",
+      "website": "https://britishswimschool.com/lake-north-geauga-counties/location/hampton-inn-madison/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "171 Water Tower Dr",
+        "addressLocality": "Madison",
+        "addressRegion": "OH",
+        "postalCode": "44057"
+      },
+      "address": "171 Water Tower Dr, Madison, OH 44057"
+    },
+    {
+      "name": "British Swim School at The Harcum Fitness & Aquatic Center",
+      "chain": "British Swim School",
+      "city": "Reynoldsburg",
+      "state": "OH",
+      "website": "https://britishswimschool.com/eastcolumbus-delawarecounty/location/the-harcum-fitness-aquatic-center/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "2227 Taylor Park Drive",
+        "addressLocality": "Reynoldsburg",
+        "addressRegion": "OH",
+        "postalCode": "43068"
+      },
+      "address": "2227 Taylor Park Drive, Reynoldsburg, OH 43068"
+    },
+    {
+      "name": "British Swim School at LA Fitness Crocker Park Westlake",
+      "chain": "British Swim School",
+      "city": "Westlake",
+      "state": "OH",
+      "website": "https://britishswimschool.com/cleveland-west-shore/location/la-fitness-crocker-park-westlake/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "131 Market St",
+        "addressLocality": "Westlake",
+        "addressRegion": "OH",
+        "postalCode": "44145"
+      },
+      "address": "131 Market St, Westlake, OH 44145"
+    },
     {
       "name": "Goldfish Swim School - Dublin",
       "chain": "Goldfish Swim School",
@@ -12694,6 +17384,74 @@ const SWIM_SCHOOLS_DATA = {
   ],
   "OR": [
     {
+      "name": "British Swim School at 24 Hour Fitness – Tanasbourne Super Sport",
+      "chain": "British Swim School",
+      "city": "Beaverton",
+      "state": "OR",
+      "website": "https://britishswimschool.com/west-portland-suburbs/location/24-hour-fitness-tanasbourne-super-sport/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "1265 NW Waterhouse Ave",
+        "addressLocality": "Beaverton",
+        "addressRegion": "OR",
+        "postalCode": "97006"
+      },
+      "address": "1265 NW Waterhouse Ave, Beaverton, OR 97006"
+    },
+    {
+      "name": "British Swim School at 24 Hour Fitness – Gladstone",
+      "chain": "British Swim School",
+      "city": "Gladstone",
+      "state": "OR",
+      "website": "https://britishswimschool.com/southeast-portland/location/24-hour-fitness-gladstone/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "465 W. Arlington Street",
+        "addressLocality": "Gladstone",
+        "addressRegion": "OR",
+        "postalCode": "97027"
+      },
+      "address": "465 W. Arlington Street, Gladstone, OR 97027"
+    },
+    {
+      "name": "British Swim School at 24 Hour Fitness – Hillsboro",
+      "chain": "British Swim School",
+      "city": "Hillsboro",
+      "state": "OR",
+      "website": "https://britishswimschool.com/west-portland-suburbs/location/24-hour-fitness-hillsboro/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "6095 SE Tualatin Valley Hwy",
+        "addressLocality": "Hillsboro",
+        "addressRegion": "OR",
+        "postalCode": "97123"
+      },
+      "address": "6095 SE Tualatin Valley Hwy, Hillsboro, OR 97123"
+    },
+    {
+      "name": "British Swim School at 24 Hour Fitness – Portland McLoughlin",
+      "chain": "British Swim School",
+      "city": "Portland",
+      "state": "OR",
+      "website": "https://britishswimschool.com/vancouver-south-portland/location/24-hour-fitness-portland-mcloughlin/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "4546 SE McLoughlin Blvd",
+        "addressLocality": "Portland",
+        "addressRegion": "OR",
+        "postalCode": "97202"
+      },
+      "address": "4546 SE McLoughlin Blvd, Portland, OR 97202"
+    },
+    {
       "name": "SWIMBABES",
       "chain": "Independent",
       "city": "Milwaukie",
@@ -12971,6 +17729,91 @@ const SWIM_SCHOOLS_DATA = {
   ],
   "PA": [
     {
+      "name": "British Swim School at LA Fitness – Allentown",
+      "chain": "British Swim School",
+      "city": "Allentown",
+      "state": "PA",
+      "website": "https://britishswimschool.com/lehigh-valley/location/la-fitness-allentown/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "1515 Mauch Chunk Road",
+        "addressLocality": "Allentown",
+        "addressRegion": "PA",
+        "postalCode": "18102"
+      },
+      "address": "1515 Mauch Chunk Road, Allentown, PA 18102"
+    },
+    {
+      "name": "British Swim School at Holiday Inn Express & Suites – Bethlehem",
+      "chain": "British Swim School",
+      "city": "Bethlehem",
+      "state": "PA",
+      "website": "https://britishswimschool.com/lehigh-valley/location/holiday-inn-express-suites-bethlehem/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "2201 Cherry Lane",
+        "addressLocality": "Bethlehem",
+        "addressRegion": "PA",
+        "postalCode": "18015"
+      },
+      "address": "2201 Cherry Lane, Bethlehem, PA 18015"
+    },
+    {
+      "name": "British Swim School at LA Fitness – Bridgeville",
+      "chain": "British Swim School",
+      "city": "Bridgeville",
+      "state": "PA",
+      "website": "https://britishswimschool.com/pittsburgh/location/bridgeville-la-fitness/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "1155 Washington Pike",
+        "addressLocality": "Bridgeville",
+        "addressRegion": "PA",
+        "postalCode": "15017"
+      },
+      "address": "1155 Washington Pike, Bridgeville, PA 15017"
+    },
+    {
+      "name": "British Swim School at LA Fitness – Camp Hill",
+      "chain": "British Swim School",
+      "city": "Camp Hill",
+      "state": "PA",
+      "website": "https://britishswimschool.com/greater-harrisburg/location/la-fitness-camp-hill/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "3321 E Trindle Road",
+        "addressLocality": "Camp Hill",
+        "addressRegion": "PA",
+        "postalCode": "17011"
+      },
+      "address": "3321 E Trindle Road, Camp Hill, PA 17011"
+    },
+    {
+      "name": "British Swim School at Sleep Inn – Carlisle",
+      "chain": "British Swim School",
+      "city": "Carlisle",
+      "state": "PA",
+      "website": "https://britishswimschool.com/greater-harrisburg/location/sleep-inn-carlisle/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "5 E Garland Drive",
+        "addressLocality": "Carlisle",
+        "addressRegion": "PA",
+        "postalCode": "17013"
+      },
+      "address": "5 E Garland Drive, Carlisle, PA 17013"
+    },
+    {
       "name": "British Swim School at LA Fitness Cheltenham",
       "chain": "British Swim School",
       "city": "Cheltenham",
@@ -12985,9 +17828,6 @@ const SWIM_SCHOOLS_DATA = {
       ],
       "indoor": true,
       "yearRound": true,
-      "cityAliases": [
-        "Philadelphia"
-      ],
       "postalAddress": {
         "streetAddress": "2401 Cheltenham Avenue Ste M3",
         "addressLocality": "Cheltenham",
@@ -12996,6 +17836,74 @@ const SWIM_SCHOOLS_DATA = {
       },
       "address": "2401 Cheltenham Avenue Ste M3, Cheltenham, PA 19150",
       "phone": "+12672970000"
+    },
+    {
+      "name": "British Swim School at Courtyard Marriott – Collegeville",
+      "chain": "British Swim School",
+      "city": "Collegeville",
+      "state": "PA",
+      "website": "https://britishswimschool.com/montgomery-county-pa/location/courtyard-marriott-collegeville/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "600 Campus Dr",
+        "addressLocality": "Collegeville",
+        "addressRegion": "PA",
+        "postalCode": "19426"
+      },
+      "address": "600 Campus Dr, Collegeville, PA 19426"
+    },
+    {
+      "name": "British Swim School at LA Fitness – Downingtown / Ackworth",
+      "chain": "British Swim School",
+      "city": "Downingtown",
+      "state": "PA",
+      "website": "https://britishswimschool.com/downingtown-reading/location/la-fitness-downingtown/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "109 Quarry Road",
+        "addressLocality": "Downingtown",
+        "addressRegion": "PA",
+        "postalCode": "19335"
+      },
+      "address": "109 Quarry Road, Downingtown, PA 19335"
+    },
+    {
+      "name": "British Swim School at Wildwood-Hampton Township",
+      "chain": "British Swim School",
+      "city": "Gibsonia",
+      "state": "PA",
+      "website": "https://britishswimschool.com/pittsburgh/location/wildwood-hampton-township/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "2344 Wildwood Rd",
+        "addressLocality": "Gibsonia",
+        "addressRegion": "PA",
+        "postalCode": "15044"
+      },
+      "address": "2344 Wildwood Rd, Gibsonia, PA 15044"
+    },
+    {
+      "name": "British Swim School at Country Inn & Suites – Harrisburg",
+      "chain": "British Swim School",
+      "city": "Harrisburg",
+      "state": "PA",
+      "website": "https://britishswimschool.com/greater-harrisburg/location/country-inn-suites-harrisburg/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "1025 Peiffers Ln",
+        "addressLocality": "Harrisburg",
+        "addressRegion": "PA",
+        "postalCode": "17109"
+      },
+      "address": "1025 Peiffers Ln, Harrisburg, PA 17109"
     },
     {
       "name": "British Swim School of Lancaster",
@@ -13022,75 +17930,259 @@ const SWIM_SCHOOLS_DATA = {
       "phone": "+17179456114"
     },
     {
-      "name": "British Swim School of Pittsburgh",
+      "name": "British Swim School at Brethren Village – Lancaster/Lititz",
+      "chain": "British Swim School",
+      "city": "Lititz",
+      "state": "PA",
+      "website": "https://britishswimschool.com/lancaster-york/location/brethren-village-lancaster-lititz/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "3001 Lititz Pike",
+        "addressLocality": "Lititz",
+        "addressRegion": "PA",
+        "postalCode": "17543"
+      },
+      "address": "3001 Lititz Pike, Lititz, PA 17543"
+    },
+    {
+      "name": "British Swim School at Fairfield Inn & Suites by Marriott Mechanicsburg",
+      "chain": "British Swim School",
+      "city": "Mechanicsburg",
+      "state": "PA",
+      "website": "https://britishswimschool.com/greater-harrisburg/location/fairfield-inn-suites-by-marriott-mechanicsburg/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "503 Winding Creek Blvd",
+        "addressLocality": "Mechanicsburg",
+        "addressRegion": "PA",
+        "postalCode": "17050"
+      },
+      "address": "503 Winding Creek Blvd, Mechanicsburg, PA 17050"
+    },
+    {
+      "name": "British Swim School at DoubleTree by Hilton – Moon",
+      "chain": "British Swim School",
+      "city": "Moon Twp",
+      "state": "PA",
+      "website": "https://britishswimschool.com/pittsburgh/location/doubletree-by-hilton-moon/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "8402 University Blvd",
+        "addressLocality": "Moon Twp",
+        "addressRegion": "PA",
+        "postalCode": "15108"
+      },
+      "address": "8402 University Blvd, Moon Twp, PA 15108"
+    },
+    {
+      "name": "British Swim School at Hyatt House – Shadyside",
       "chain": "British Swim School",
       "city": "Pittsburgh",
       "state": "PA",
-      "website": "https://britishswimschool.com/pittsburgh/",
-      "programs": [
-        "infant",
-        "toddler",
-        "preschool",
-        "school-age",
-        "adult"
-      ],
-      "indoor": true,
-      "yearRound": true,
-      "phone": "+17242418602",
-      "poolAddresses": [
-        {
-          "venue": "LA Fitness - Bridgeville",
-          "address": "1155 Washington Pike Bridgeville, PA 15017"
-        },
-        {
-          "venue": "Aqua Active at Woodlands Foundation - Wexford",
-          "address": "134 Shenot Road Wexford, PA 15090"
-        },
-        {
-          "venue": "Residence Inn - Monroeville",
-          "address": "3455 William Penn Hwy Pittsburgh, PA 15235"
-        },
-        {
-          "venue": "St. Barnabas Crystal Conservatories - Valencia",
-          "address": "100 Conservatories Ct Valencia, PA 16059"
-        },
-        {
-          "venue": "Hyatt House - Shadyside",
-          "address": "5335 Baum Blvd Pittsburgh, PA 15224"
-        },
-        {
-          "venue": "Woodlands Foundation - Wexford",
-          "address": "134 Shenot Road Wexford, PA 15090"
-        },
-        {
-          "venue": "Kingsley Association - East Liberty",
-          "address": "6435 Frankstown Avenue Pittsburgh, PA 15206"
-        }
-      ]
+      "website": "https://britishswimschool.com/pittsburgh/location/hyatt-house-shadyside/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "5335 Baum Blvd",
+        "addressLocality": "Pittsburgh",
+        "addressRegion": "PA",
+        "postalCode": "15224"
+      },
+      "address": "5335 Baum Blvd, Pittsburgh, PA 15224"
     },
     {
-      "name": "British Swim School of Wexford",
+      "name": "British Swim School at Kingsley Association – East Liberty",
+      "chain": "British Swim School",
+      "city": "Pittsburgh",
+      "state": "PA",
+      "website": "https://britishswimschool.com/pittsburgh/location/kingsley-association-east-liberty/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "6435 Frankstown Avenue",
+        "addressLocality": "Pittsburgh",
+        "addressRegion": "PA",
+        "postalCode": "15206"
+      },
+      "address": "6435 Frankstown Avenue, Pittsburgh, PA 15206"
+    },
+    {
+      "name": "British Swim School at Residence Inn – Monroeville",
+      "chain": "British Swim School",
+      "city": "Pittsburgh",
+      "state": "PA",
+      "website": "https://britishswimschool.com/pittsburgh/location/residence-inn-monroeville/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "3455 William Penn Hwy",
+        "addressLocality": "Pittsburgh",
+        "addressRegion": "PA",
+        "postalCode": "15235"
+      },
+      "address": "3455 William Penn Hwy, Pittsburgh, PA 15235"
+    },
+    {
+      "name": "British Swim School at LA Fitness – Pottstown",
+      "chain": "British Swim School",
+      "city": "Pottstown",
+      "state": "PA",
+      "website": "https://britishswimschool.com/montgomery-county-pa/location/la-fitness-pottstown/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "120 Upland Square Drive Ste 120",
+        "addressLocality": "Pottstown",
+        "addressRegion": "PA",
+        "postalCode": "19464"
+      },
+      "address": "120 Upland Square Drive Ste 120, Pottstown, PA 19464"
+    },
+    {
+      "name": "British Swim School at St. Barnabas Crystal Conservatories – Valencia",
+      "chain": "British Swim School",
+      "city": "Valencia",
+      "state": "PA",
+      "website": "https://britishswimschool.com/pittsburgh/location/st-barnabas-crystal-conservatories-valencia/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "100 Conservatories Court",
+        "addressLocality": "Valencia",
+        "addressRegion": "PA",
+        "postalCode": "16059"
+      },
+      "address": "100 Conservatories Court, Valencia, PA 16059"
+    },
+    {
+      "name": "British Swim School at Courtyard Marriott – Washington / Meadowlands",
+      "chain": "British Swim School",
+      "city": "Washington",
+      "state": "PA",
+      "website": "https://britishswimschool.com/washington-county-pa/location/courtyard-marriott-meadowlands/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "1800 Tanger Blvd",
+        "addressLocality": "Washington",
+        "addressRegion": "PA",
+        "postalCode": "15301"
+      },
+      "address": "1800 Tanger Blvd, Washington, PA 15301"
+    },
+    {
+      "name": "British Swim School at Fairfield Inn & Suites – Washington Casino Area",
+      "chain": "British Swim School",
+      "city": "Washington",
+      "state": "PA",
+      "website": "https://britishswimschool.com/washington-county-pa/location/fairfield-inn-suites-washington-casino-area/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "451 Race Track Rd",
+        "addressLocality": "Washington",
+        "addressRegion": "PA",
+        "postalCode": "15301"
+      },
+      "address": "451 Race Track Rd, Washington, PA 15301"
+    },
+    {
+      "name": "British Swim School at Holiday Inn Express & Suites – West Chester / Dilworthtown",
+      "chain": "British Swim School",
+      "city": "West Chester",
+      "state": "PA",
+      "website": "https://britishswimschool.com/downingtown-reading/location/holiday-inn-west-chester/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "1310 Wilmington Pike",
+        "addressLocality": "West Chester",
+        "addressRegion": "PA",
+        "postalCode": "19382"
+      },
+      "address": "1310 Wilmington Pike, West Chester, PA 19382"
+    },
+    {
+      "name": "British Swim School at Aqua Active at Woodlands Foundation – Wexford",
       "chain": "British Swim School",
       "city": "Wexford",
       "state": "PA",
-      "website": "https://britishswimschool.com/pittsburgh/woodlands-foundation-wexford/",
-      "programs": [
-        "infant",
-        "toddler",
-        "preschool",
-        "school-age",
-        "adult"
-      ],
-      "indoor": true,
-      "yearRound": true,
+      "website": "https://britishswimschool.com/pittsburgh/location/aqua-active-at-woodlands-foundation-wexford/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
       "postalAddress": {
         "streetAddress": "134 Shenot Road",
         "addressLocality": "Wexford",
         "addressRegion": "PA",
         "postalCode": "15090"
       },
-      "address": "134 Shenot Road, Wexford, PA 15090",
-      "phone": "+17242418602"
+      "address": "134 Shenot Road, Wexford, PA 15090"
+    },
+    {
+      "name": "British Swim School at Woodlands Foundation – Wexford",
+      "chain": "British Swim School",
+      "city": "Wexford",
+      "state": "PA",
+      "website": "https://britishswimschool.com/pittsburgh/location/woodlands-foundation-wexford/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "134 Shenot Road",
+        "addressLocality": "Wexford",
+        "addressRegion": "PA",
+        "postalCode": "15090"
+      },
+      "address": "134 Shenot Road, Wexford, PA 15090"
+    },
+    {
+      "name": "British Swim School at Willow Valley – Lancaster/Willow Street",
+      "chain": "British Swim School",
+      "city": "Willow Street",
+      "state": "PA",
+      "website": "https://britishswimschool.com/lancaster-york/location/willow-valley-lancaster-willow-street/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "900 Willow Valley Lakes Dr.",
+        "addressLocality": "Willow Street",
+        "addressRegion": "PA",
+        "postalCode": "17584"
+      },
+      "address": "900 Willow Valley Lakes Dr., Willow Street, PA 17584"
+    },
+    {
+      "name": "British Swim School at PA Fitness – York Galleria",
+      "chain": "British Swim School",
+      "city": "York",
+      "state": "PA",
+      "website": "https://britishswimschool.com/lancaster-york/location/pa-fitness-york-galleria/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "2899 Whiteford Road Bldg F",
+        "addressLocality": "York",
+        "addressRegion": "PA",
+        "postalCode": "17402"
+      },
+      "address": "2899 Whiteford Road Bldg F, York, PA 17402"
     },
     {
       "name": "Goldfish Swim School - Bethlehem",
@@ -13466,6 +18558,91 @@ const SWIM_SCHOOLS_DATA = {
   ],
   "SC": [
     {
+      "name": "British Swim School at Onelife Fitness – Forest Acres",
+      "chain": "British Swim School",
+      "city": "Columbia",
+      "state": "SC",
+      "website": "https://britishswimschool.com/columbia-lexington/location/onelife-fitness-forest-acres/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "4114 Forest Dr",
+        "addressLocality": "Columbia",
+        "addressRegion": "SC",
+        "postalCode": "29206"
+      },
+      "address": "4114 Forest Dr, Columbia, SC 29206"
+    },
+    {
+      "name": "British Swim School at The Lido – Goose Creek",
+      "chain": "British Swim School",
+      "city": "Goose Creek",
+      "state": "SC",
+      "website": "https://britishswimschool.com/summerville/location/the-lido-goose-creek/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "208 Donatella Drive",
+        "addressLocality": "Goose Creek",
+        "addressRegion": "SC",
+        "postalCode": "29445"
+      },
+      "address": "208 Donatella Drive, Goose Creek, SC 29445"
+    },
+    {
+      "name": "British Swim School at LA Fitness – Rock Hill",
+      "chain": "British Swim School",
+      "city": "Rock Hill",
+      "state": "SC",
+      "website": "https://britishswimschool.com/metro-charlotte/location/la-fitness-rock-hill/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "745 Arden Lane",
+        "addressLocality": "Rock Hill",
+        "addressRegion": "SC",
+        "postalCode": "29732"
+      },
+      "address": "745 Arden Lane, Rock Hill, SC 29732"
+    },
+    {
+      "name": "British Swim School at Fiddleback (Hewing Farms Residents Only)",
+      "chain": "British Swim School",
+      "city": "Summerville",
+      "state": "SC",
+      "website": "https://britishswimschool.com/summerville/location/fiddleback/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "256 Fiddleback Drive",
+        "addressLocality": "Summerville",
+        "addressRegion": "SC",
+        "postalCode": "29486"
+      },
+      "address": "256 Fiddleback Drive, Summerville, SC 29486"
+    },
+    {
+      "name": "British Swim School at Still Hopes Retirement Center",
+      "chain": "British Swim School",
+      "city": "West Columbia",
+      "state": "SC",
+      "website": "https://britishswimschool.com/columbia-lexington/location/still-hopes-retirement-center/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "1 Still Hopes Drive",
+        "addressLocality": "West Columbia",
+        "addressRegion": "SC",
+        "postalCode": "29169"
+      },
+      "address": "1 Still Hopes Drive, West Columbia, SC 29169"
+    },
+    {
       "name": "Goldfish Swim School - Greenville",
       "chain": "Goldfish Swim School",
       "city": "Greenville",
@@ -13705,6 +18882,193 @@ const SWIM_SCHOOLS_DATA = {
   ],
   "TN": [
     {
+      "name": "British Swim School at South Wind Apartments – Franklin",
+      "chain": "British Swim School",
+      "city": "Franklin",
+      "state": "TN",
+      "website": "https://britishswimschool.com/nashville-south/location/south-wind-apartments/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "549 Southwinds Drive",
+        "addressLocality": "Franklin",
+        "addressRegion": "TN",
+        "postalCode": "37064"
+      },
+      "address": "549 Southwinds Drive, Franklin, TN 37064"
+    },
+    {
+      "name": "British Swim School at Staybridge Suites – Johnson City",
+      "chain": "British Swim School",
+      "city": "Johnson City",
+      "state": "TN",
+      "website": "https://britishswimschool.com/greater-johnson-city/location/staybridge-suites-jc/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "10 Mark Twain Ct",
+        "addressLocality": "Johnson City",
+        "addressRegion": "TN",
+        "postalCode": "37604"
+      },
+      "address": "10 Mark Twain Ct, Johnson City, TN 37604"
+    },
+    {
+      "name": "British Swim School at Holiday Inn Express & Suites – Kingsport",
+      "chain": "British Swim School",
+      "city": "Kingsport",
+      "state": "TN",
+      "website": "https://britishswimschool.com/greater-johnson-city/location/holiday-inn-express-suites-kingsport/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "1217 Stewball Cir",
+        "addressLocality": "Kingsport",
+        "addressRegion": "TN",
+        "postalCode": "37660"
+      },
+      "address": "1217 Stewball Cir, Kingsport, TN 37660"
+    },
+    {
+      "name": "British Swim School at Covenant Health Center",
+      "chain": "British Swim School",
+      "city": "Knoxville",
+      "state": "TN",
+      "website": "https://britishswimschool.com/smoky-mountains/location/covenant-health-center/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "270 Fort Sanders W Blvd",
+        "addressLocality": "Knoxville",
+        "addressRegion": "TN",
+        "postalCode": "37922"
+      },
+      "address": "270 Fort Sanders W Blvd, Knoxville, TN 37922"
+    },
+    {
+      "name": "British Swim School at National Fitness Center – North Knoxville",
+      "chain": "British Swim School",
+      "city": "Knoxville",
+      "state": "TN",
+      "website": "https://britishswimschool.com/smoky-mountains/location/national-fitness-center-north-knoxville/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "3030 Tazewell Pk",
+        "addressLocality": "Knoxville",
+        "addressRegion": "TN",
+        "postalCode": "37918"
+      },
+      "address": "3030 Tazewell Pk, Knoxville, TN 37918"
+    },
+    {
+      "name": "British Swim School at National Fitness Center – Signature Club",
+      "chain": "British Swim School",
+      "city": "Knoxville",
+      "state": "TN",
+      "website": "https://britishswimschool.com/smoky-mountains/location/national-fitness-center-signature-club/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "8511 Walbrook Drive",
+        "addressLocality": "Knoxville",
+        "addressRegion": "TN",
+        "postalCode": "37923"
+      },
+      "address": "8511 Walbrook Drive, Knoxville, TN 37923"
+    },
+    {
+      "name": "British Swim School at National Fitness Center – Maryville",
+      "chain": "British Swim School",
+      "city": "Maryville",
+      "state": "TN",
+      "website": "https://britishswimschool.com/smoky-mountains/location/national-fitness-center-maryville/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "1644 W Broadway Ave",
+        "addressLocality": "Maryville",
+        "addressRegion": "TN",
+        "postalCode": "37801"
+      },
+      "address": "1644 W Broadway Ave, Maryville, TN 37801"
+    },
+    {
+      "name": "British Swim School at National Fitness Center – Morristown",
+      "chain": "British Swim School",
+      "city": "Morristown",
+      "state": "TN",
+      "website": "https://britishswimschool.com/smoky-mountains/location/national-fitness-center-morristown/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "1950 W Andrew Johnson Hwy",
+        "addressLocality": "Morristown",
+        "addressRegion": "TN",
+        "postalCode": "37814"
+      },
+      "address": "1950 W Andrew Johnson Hwy, Morristown, TN 37814"
+    },
+    {
+      "name": "British Swim School at Fitness 1440 – South Nashville / Antioch",
+      "chain": "British Swim School",
+      "city": "Nashville",
+      "state": "TN",
+      "website": "https://britishswimschool.com/nashville-south/location/fitness-1440-nashville/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "411 Metroplex Drive",
+        "addressLocality": "Nashville",
+        "addressRegion": "TN",
+        "postalCode": "37211"
+      },
+      "address": "411 Metroplex Drive, Nashville, TN 37211"
+    },
+    {
+      "name": "British Swim School at National Fitness Center – Oak Ridge",
+      "chain": "British Swim School",
+      "city": "Oak Ridge",
+      "state": "TN",
+      "website": "https://britishswimschool.com/smoky-mountains/location/national-fitness-center-oak-ridge/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "750 Briarcliff Ave",
+        "addressLocality": "Oak Ridge",
+        "addressRegion": "TN",
+        "postalCode": "37830"
+      },
+      "address": "750 Briarcliff Ave, Oak Ridge, TN 37830"
+    },
+    {
+      "name": "British Swim School at National Fitness Center – Sevierville",
+      "chain": "British Swim School",
+      "city": "Sevierville",
+      "state": "TN",
+      "website": "https://britishswimschool.com/smoky-mountains/location/national-fitness-center-sevierville/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "950 Dolly Parton Parkway",
+        "addressLocality": "Sevierville",
+        "addressRegion": "TN",
+        "postalCode": "37862"
+      },
+      "address": "950 Dolly Parton Parkway, Sevierville, TN 37862"
+    },
+    {
       "name": "Goldfish Swim School - Franklin",
       "chain": "Goldfish Swim School",
       "city": "Franklin",
@@ -13914,6 +19278,397 @@ const SWIM_SCHOOLS_DATA = {
   ],
   "TX": [
     {
+      "name": "British Swim School at Arlington LA Fitness – Little Road",
+      "chain": "British Swim School",
+      "city": "Arlington",
+      "state": "TX",
+      "website": "https://britishswimschool.com/arlington-south-grand-prairie/location/arlington-la-fitness-little-road/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "4850 Little Road",
+        "addressLocality": "Arlington",
+        "addressRegion": "TX",
+        "postalCode": "76017"
+      },
+      "address": "4850 Little Road, Arlington, TX 76017"
+    },
+    {
+      "name": "British Swim School at 24 Hour Fitness – Austin NW",
+      "chain": "British Swim School",
+      "city": "Austin",
+      "state": "TX",
+      "website": "https://britishswimschool.com/austin/location/24-hour-fitness-austin-nw/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "10616 Research Blvd",
+        "addressLocality": "Austin",
+        "addressRegion": "TX",
+        "postalCode": "78759"
+      },
+      "address": "10616 Research Blvd, Austin, TX 78759"
+    },
+    {
+      "name": "British Swim School at 24-Hour Fitness – Hancock Center",
+      "chain": "British Swim School",
+      "city": "Austin",
+      "state": "TX",
+      "website": "https://britishswimschool.com/austin/location/24-hour-fitness-hancock-center/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "1000 East 41st St",
+        "addressLocality": "Austin",
+        "addressRegion": "TX",
+        "postalCode": "78751"
+      },
+      "address": "1000 East 41st St, Austin, TX 78751"
+    },
+    {
+      "name": "British Swim School at Courtyard – Austin Parmer/Tech Ridge",
+      "chain": "British Swim School",
+      "city": "Austin",
+      "state": "TX",
+      "website": "https://britishswimschool.com/austin/location/courtyard-austin-parmer/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "12330 N Interstate Hwy 35",
+        "addressLocality": "Austin",
+        "addressRegion": "TX",
+        "postalCode": "78753"
+      },
+      "address": "12330 N Interstate Hwy 35, Austin, TX 78753"
+    },
+    {
+      "name": "British Swim School at LA Fitness – South Lamar",
+      "chain": "British Swim School",
+      "city": "Austin",
+      "state": "TX",
+      "website": "https://britishswimschool.com/austin/location/la-fitness-south-lamar/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "4001 S Lamar Blvd",
+        "addressLocality": "Austin",
+        "addressRegion": "TX",
+        "postalCode": "78704"
+      },
+      "address": "4001 S Lamar Blvd, Austin, TX 78704"
+    },
+    {
+      "name": "British Swim School at Paragon Prep – Austin",
+      "chain": "British Swim School",
+      "city": "Austin",
+      "state": "TX",
+      "website": "https://britishswimschool.com/austin/location/paragon-prep-austin/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "831 Houston St",
+        "addressLocality": "Austin",
+        "addressRegion": "TX",
+        "postalCode": "78756"
+      },
+      "address": "831 Houston St, Austin, TX 78756"
+    },
+    {
+      "name": "British Swim School at Austin South/Buda – Holiday Inn Express",
+      "chain": "British Swim School",
+      "city": "Buda",
+      "state": "TX",
+      "website": "https://britishswimschool.com/austin/location/austin-south-buda-holiday-inn-express/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "15295 I-35",
+        "addressLocality": "Buda",
+        "addressRegion": "TX",
+        "postalCode": "78610"
+      },
+      "address": "15295 I-35, Buda, TX 78610"
+    },
+    {
+      "name": "British Swim School at Sunfield – Buda",
+      "chain": "British Swim School",
+      "city": "Buda",
+      "state": "TX",
+      "website": "https://britishswimschool.com/austin/location/sunfield-buda/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "1328 Sunbright Blvd",
+        "addressLocality": "Buda",
+        "addressRegion": "TX",
+        "postalCode": "78610"
+      },
+      "address": "1328 Sunbright Blvd, Buda, TX 78610"
+    },
+    {
+      "name": "British Swim School at LA Fitness – Cedar Park",
+      "chain": "British Swim School",
+      "city": "Cedar Park",
+      "state": "TX",
+      "website": "https://britishswimschool.com/williamson-county/location/la-fitness-cedar-park/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "825 W. Whitestone Blvd.",
+        "addressLocality": "Cedar Park",
+        "addressRegion": "TX",
+        "postalCode": "78613"
+      },
+      "address": "825 W. Whitestone Blvd., Cedar Park, TX 78613"
+    },
+    {
+      "name": "British Swim School at LA Fitness – Cypress",
+      "chain": "British Swim School",
+      "city": "Cypress",
+      "state": "TX",
+      "website": "https://britishswimschool.com/cypress-spring/location/la-fitness-cypress/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "12304 Barker Cypress Rd",
+        "addressLocality": "Cypress",
+        "addressRegion": "TX",
+        "postalCode": "77429"
+      },
+      "address": "12304 Barker Cypress Rd, Cypress, TX 77429"
+    },
+    {
+      "name": "British Swim School at LA Fitness – Denton",
+      "chain": "British Swim School",
+      "city": "Denton",
+      "state": "TX",
+      "website": "https://britishswimschool.com/northwest-dallas/location/la-fitness-denton/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "1350 S Loop 288",
+        "addressLocality": "Denton",
+        "addressRegion": "TX",
+        "postalCode": "76205"
+      },
+      "address": "1350 S Loop 288, Denton, TX 76205"
+    },
+    {
+      "name": "British Swim School at LA Fitness – Euless",
+      "chain": "British Swim School",
+      "city": "Euless",
+      "state": "TX",
+      "website": "https://britishswimschool.com/north-central-dfw/location/la-fitness-euless/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "2600 Highway 121",
+        "addressLocality": "Euless",
+        "addressRegion": "TX",
+        "postalCode": "76039"
+      },
+      "address": "2600 Highway 121, Euless, TX 76039"
+    },
+    {
+      "name": "British Swim School at LA Fitness – Frisco",
+      "chain": "British Swim School",
+      "city": "Frisco",
+      "state": "TX",
+      "website": "https://britishswimschool.com/north-dallas/location/la-fitness-frisco/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "6345 Custer Bridge Rd.",
+        "addressLocality": "Frisco",
+        "addressRegion": "TX",
+        "postalCode": "75035"
+      },
+      "address": "6345 Custer Bridge Rd., Frisco, TX 75035"
+    },
+    {
+      "name": "British Swim School at Grand Prairie LA Fitness",
+      "chain": "British Swim School",
+      "city": "Grand Prairie",
+      "state": "TX",
+      "website": "https://britishswimschool.com/arlington-south-grand-prairie/location/grand-prairie-la-fitness/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "2803 West Interstate Highway 20",
+        "addressLocality": "Grand Prairie",
+        "addressRegion": "TX",
+        "postalCode": "75052"
+      },
+      "address": "2803 West Interstate Highway 20, Grand Prairie, TX 75052"
+    },
+    {
+      "name": "British Swim School at LA Fitness – Highland Village",
+      "chain": "British Swim School",
+      "city": "Highland Village",
+      "state": "TX",
+      "website": "https://britishswimschool.com/northwest-dallas/location/la-fitness-highland-village/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "3198 Justin Rd FM 407",
+        "addressLocality": "Highland Village",
+        "addressRegion": "TX",
+        "postalCode": "75077"
+      },
+      "address": "3198 Justin Rd FM 407, Highland Village, TX 75077"
+    },
+    {
+      "name": "British Swim School at Float Hockley",
+      "chain": "British Swim School",
+      "city": "Hockley",
+      "state": "TX",
+      "website": "https://britishswimschool.com/cypress-spring/location/float-hockley/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "18610 Kermier Rd",
+        "addressLocality": "Hockley",
+        "addressRegion": "TX",
+        "postalCode": "77447"
+      },
+      "address": "18610 Kermier Rd, Hockley, TX 77447"
+    },
+    {
+      "name": "British Swim School at 24 Hour Fitness – West Houston",
+      "chain": "British Swim School",
+      "city": "Houston",
+      "state": "TX",
+      "website": "https://britishswimschool.com/westward-houston-katy/location/24-hour-fitness-west-houston/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "12553 Westheimer Rd",
+        "addressLocality": "Houston",
+        "addressRegion": "TX",
+        "postalCode": "77077"
+      },
+      "address": "12553 Westheimer Rd, Houston, TX 77077"
+    },
+    {
+      "name": "British Swim School at 24 HR Fitness – Houston Heights",
+      "chain": "British Swim School",
+      "city": "Houston",
+      "state": "TX",
+      "website": "https://britishswimschool.com/nw-central-houston/location/24-hr-fitness-houston-heights/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "1513 W 18th St",
+        "addressLocality": "Houston",
+        "addressRegion": "TX",
+        "postalCode": "77008"
+      },
+      "address": "1513 W 18th St, Houston, TX 77008"
+    },
+    {
+      "name": "British Swim School at 24 HR – Copperfield",
+      "chain": "British Swim School",
+      "city": "Houston",
+      "state": "TX",
+      "website": "https://britishswimschool.com/cypress-spring/location/24-hr-copperfield/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "15542 Fm 529",
+        "addressLocality": "Houston",
+        "addressRegion": "TX",
+        "postalCode": "77095"
+      },
+      "address": "15542 Fm 529, Houston, TX 77095"
+    },
+    {
+      "name": "British Swim School at Clear Lake Recreation Center",
+      "chain": "British Swim School",
+      "city": "Houston",
+      "state": "TX",
+      "website": "https://britishswimschool.com/bay-area-houston/location/clear-lake-recreation-center/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "16511 Diana Ln",
+        "addressLocality": "Houston",
+        "addressRegion": "TX",
+        "postalCode": "77062"
+      },
+      "address": "16511 Diana Ln, Houston, TX 77062"
+    },
+    {
+      "name": "British Swim School at LA Fitness – Houston N Shepherd at 43rd",
+      "chain": "British Swim School",
+      "city": "Houston",
+      "state": "TX",
+      "website": "https://britishswimschool.com/nw-central-houston/location/la-fitness-houston-n-shepherd-at-43rd/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "4412 N Shepherd Dr",
+        "addressLocality": "Houston",
+        "addressRegion": "TX",
+        "postalCode": "77018"
+      },
+      "address": "4412 N Shepherd Dr, Houston, TX 77018"
+    },
+    {
+      "name": "British Swim School at LA Fitness – Houston Yale and Katy Freeway",
+      "chain": "British Swim School",
+      "city": "Houston",
+      "state": "TX",
+      "website": "https://britishswimschool.com/nw-central-houston/location/la-fitness-houston-yale-and-katy-freeway/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "195 Yale St",
+        "addressLocality": "Houston",
+        "addressRegion": "TX",
+        "postalCode": "77007"
+      },
+      "address": "195 Yale St, Houston, TX 77007"
+    },
+    {
+      "name": "British Swim School at The Blue Triangle Community Center",
+      "chain": "British Swim School",
+      "city": "Houston",
+      "state": "TX",
+      "website": "https://britishswimschool.com/downtown-houston-east/location/the-blue-triangle-community-center/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "3005 McGowen St",
+        "addressLocality": "Houston",
+        "addressRegion": "TX",
+        "postalCode": "77004"
+      },
+      "address": "3005 McGowen St, Houston, TX 77004"
+    },
+    {
       "name": "British Swim School of Houston",
       "chain": "British Swim School",
       "city": "Houston",
@@ -13936,6 +19691,125 @@ const SWIM_SCHOOLS_DATA = {
       },
       "address": "2500 Dunstan Rd, Houston, TX 77005",
       "phone": "+17133242075"
+    },
+    {
+      "name": "British Swim School at LA Fitness – Las Colinas",
+      "chain": "British Swim School",
+      "city": "Irving",
+      "state": "TX",
+      "website": "https://britishswimschool.com/north-central-dfw/location/la-fitness-las-colinas/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "5550 N MacArthur Blvd",
+        "addressLocality": "Irving",
+        "addressRegion": "TX",
+        "postalCode": "75038"
+      },
+      "address": "5550 N MacArthur Blvd, Irving, TX 75038"
+    },
+    {
+      "name": "British Swim School at EoS Fitness – Katy",
+      "chain": "British Swim School",
+      "city": "Katy",
+      "state": "TX",
+      "website": "https://britishswimschool.com/westward-houston-katy/location/eos-katy/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "1719 Spring Green Blvd",
+        "addressLocality": "Katy",
+        "addressRegion": "TX",
+        "postalCode": "77494"
+      },
+      "address": "1719 Spring Green Blvd, Katy, TX 77494"
+    },
+    {
+      "name": "British Swim School at LA Fitness Keller",
+      "chain": "British Swim School",
+      "city": "Keller",
+      "state": "TX",
+      "website": "https://britishswimschool.com/fort-worth-westlake/location/la-fitness-keller/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "1861 Main St",
+        "addressLocality": "Keller",
+        "addressRegion": "TX",
+        "postalCode": "76248"
+      },
+      "address": "1861 Main St, Keller, TX 76248"
+    },
+    {
+      "name": "British Swim School at James Adkins Pool – City of Kyle",
+      "chain": "British Swim School",
+      "city": "Kyle",
+      "state": "TX",
+      "website": "https://britishswimschool.com/austin/location/james-adkins-pool-city-of-kyle/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "1100 W Center St",
+        "addressLocality": "Kyle",
+        "addressRegion": "TX",
+        "postalCode": "78640"
+      },
+      "address": "1100 W Center St, Kyle, TX 78640"
+    },
+    {
+      "name": "British Swim School at LA Fitness – Leon Valley",
+      "chain": "British Swim School",
+      "city": "Leon Valley",
+      "state": "TX",
+      "website": "https://britishswimschool.com/north-san-antonio/location/la-fitness-leon-valley/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "5601 Bandera Rd",
+        "addressLocality": "Leon Valley",
+        "addressRegion": "TX",
+        "postalCode": "78238"
+      },
+      "address": "5601 Bandera Rd, Leon Valley, TX 78238"
+    },
+    {
+      "name": "British Swim School at 24 Hour Fitness – Castle Hills",
+      "chain": "British Swim School",
+      "city": "Lewisville",
+      "state": "TX",
+      "website": "https://britishswimschool.com/northwest-dallas/location/24-hours-fitness-castle-hills/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "4866 TX-121",
+        "addressLocality": "Lewisville",
+        "addressRegion": "TX",
+        "postalCode": "75056"
+      },
+      "address": "4866 TX-121, Lewisville, TX 75056"
+    },
+    {
+      "name": "British Swim School at Mansfield 24 Hour Fitness",
+      "chain": "British Swim School",
+      "city": "Mansfield",
+      "state": "TX",
+      "website": "https://britishswimschool.com/arlington-south-grand-prairie/location/mansfield-24-hour-fitness/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "1101 N Walnut Creek Dr",
+        "addressLocality": "Mansfield",
+        "addressRegion": "TX",
+        "postalCode": "76063"
+      },
+      "address": "1101 N Walnut Creek Dr, Mansfield, TX 76063"
     },
     {
       "name": "British Swim School of McKinney",
@@ -13962,6 +19836,125 @@ const SWIM_SCHOOLS_DATA = {
       "phone": "+19722807621"
     },
     {
+      "name": "British Swim School at Wingate – New Braunfels",
+      "chain": "British Swim School",
+      "city": "New Braunfels",
+      "state": "TX",
+      "website": "https://britishswimschool.com/austin/location/wingate-new-braunfels/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "245 FM306",
+        "addressLocality": "New Braunfels",
+        "addressRegion": "TX",
+        "postalCode": "78130"
+      },
+      "address": "245 FM306, New Braunfels, TX 78130"
+    },
+    {
+      "name": "British Swim School at 24 Hour Fitness – Pearland Super Sport",
+      "chain": "British Swim School",
+      "city": "Pearland",
+      "state": "TX",
+      "website": "https://britishswimschool.com/pearland-manvel/location/24-hour-fitness-pearland-super-sport/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "10011 Broadway St Suite 107",
+        "addressLocality": "Pearland",
+        "addressRegion": "TX",
+        "postalCode": "77584"
+      },
+      "address": "10011 Broadway St Suite 107, Pearland, TX 77584"
+    },
+    {
+      "name": "British Swim School at LA Fitness – Pearland",
+      "chain": "British Swim School",
+      "city": "Pearland",
+      "state": "TX",
+      "website": "https://britishswimschool.com/pearland-manvel/location/la-fitness/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "2850 Pearland Pkwy",
+        "addressLocality": "Pearland",
+        "addressRegion": "TX",
+        "postalCode": "77581"
+      },
+      "address": "2850 Pearland Pkwy, Pearland, TX 77581"
+    },
+    {
+      "name": "British Swim School at LA Fitness- Aliana Richmond",
+      "chain": "British Swim School",
+      "city": "Richmond",
+      "state": "TX",
+      "website": "https://britishswimschool.com/greater-sugar-land/location/la-fitness-aliana-richmond/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "19409 W BELLFORT ST",
+        "addressLocality": "Richmond",
+        "addressRegion": "TX",
+        "postalCode": "77407"
+      },
+      "address": "19409 W BELLFORT ST, Richmond, TX 77407"
+    },
+    {
+      "name": "British Swim School at LA Fitness – Center Palm Valley",
+      "chain": "British Swim School",
+      "city": "Round Rock",
+      "state": "TX",
+      "website": "https://britishswimschool.com/williamson-county/location/la-fitness-center-palm-valley/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "1000 North A.W. Grimes Blvd.",
+        "addressLocality": "Round Rock",
+        "addressRegion": "TX",
+        "postalCode": "78665"
+      },
+      "address": "1000 North A.W. Grimes Blvd., Round Rock, TX 78665"
+    },
+    {
+      "name": "British Swim School at LA Fitness – Rowlett",
+      "chain": "British Swim School",
+      "city": "Rowlett",
+      "state": "TX",
+      "website": "https://britishswimschool.com/garland-rowlett/location/la-fitness-rowlett/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "4401 Lakeview Pkwy",
+        "addressLocality": "Rowlett",
+        "addressRegion": "TX",
+        "postalCode": "75088"
+      },
+      "address": "4401 Lakeview Pkwy, Rowlett, TX 75088"
+    },
+    {
+      "name": "British Swim School at LA Fitness San Antonio – W. Loop 1604",
+      "chain": "British Swim School",
+      "city": "San Antonio",
+      "state": "TX",
+      "website": "https://britishswimschool.com/north-san-antonio/location/la-fitness-san-antonio-w-loop-1604/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "522 West 1604 North",
+        "addressLocality": "San Antonio",
+        "addressRegion": "TX",
+        "postalCode": "78251"
+      },
+      "address": "522 West 1604 North, San Antonio, TX 78251"
+    },
+    {
       "name": "British Swim School of San Antonio",
       "chain": "British Swim School",
       "city": "San Antonio",
@@ -13984,6 +19977,74 @@ const SWIM_SCHOOLS_DATA = {
       },
       "address": "17138 Autry Pond Rd, San Antonio, TX 78247",
       "phone": "+12108018489"
+    },
+    {
+      "name": "British Swim School at San Marcos Academy",
+      "chain": "British Swim School",
+      "city": "San Marcos",
+      "state": "TX",
+      "website": "https://britishswimschool.com/austin/location/san-marcos-academy/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "2801 Ranch Rd 12",
+        "addressLocality": "San Marcos",
+        "addressRegion": "TX",
+        "postalCode": "78666"
+      },
+      "address": "2801 Ranch Rd 12, San Marcos, TX 78666"
+    },
+    {
+      "name": "British Swim School at San Marcos – Rio Vista Pool",
+      "chain": "British Swim School",
+      "city": "San Marcos",
+      "state": "TX",
+      "website": "https://britishswimschool.com/austin/location/san-marcos-rio-vista-pool/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "555 Cheatham St.",
+        "addressLocality": "San Marcos",
+        "addressRegion": "TX",
+        "postalCode": "78666"
+      },
+      "address": "555 Cheatham St., San Marcos, TX 78666"
+    },
+    {
+      "name": "British Swim School at 24 HR – Spring Energy",
+      "chain": "British Swim School",
+      "city": "Spring",
+      "state": "TX",
+      "website": "https://britishswimschool.com/cypress-spring/location/24-hr-spring-energy/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "1000 Lake Plaza Dr.",
+        "addressLocality": "Spring",
+        "addressRegion": "TX",
+        "postalCode": "77389"
+      },
+      "address": "1000 Lake Plaza Dr., Spring, TX 77389"
+    },
+    {
+      "name": "British Swim School at 24 Hour Fitness – The Woodlands",
+      "chain": "British Swim School",
+      "city": "The Woodlands",
+      "state": "TX",
+      "website": "https://britishswimschool.com/the-woodlands/location/24hr-fitness-the-woodlands/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "1800 Lake Woodlands Dr",
+        "addressLocality": "The Woodlands",
+        "addressRegion": "TX",
+        "postalCode": "77380"
+      },
+      "address": "1800 Lake Woodlands Dr, The Woodlands, TX 77380"
     },
     {
       "name": "Goldfish Swim School - Carrollton",
@@ -16643,6 +22704,125 @@ const SWIM_SCHOOLS_DATA = {
   ],
   "UT": [
     {
+      "name": "British Swim School at EoS Fitness – Bountiful / North Salt Lake",
+      "chain": "British Swim School",
+      "city": "Bountiful",
+      "state": "UT",
+      "website": "https://britishswimschool.com/wasatch-front/location/bountiful/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "2399 S Main Street",
+        "addressLocality": "Bountiful",
+        "addressRegion": "UT",
+        "postalCode": "84010"
+      },
+      "address": "2399 S Main Street, Bountiful, UT 84010"
+    },
+    {
+      "name": "British Swim School at Dive Addicts",
+      "chain": "British Swim School",
+      "city": "Draper",
+      "state": "UT",
+      "website": "https://britishswimschool.com/lehi-draper/location/dive-addicts/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "12356 S 900 E  #102",
+        "addressLocality": "Draper",
+        "addressRegion": "UT",
+        "postalCode": "84020"
+      },
+      "address": "12356 S 900 E  #102, Draper, UT 84020"
+    },
+    {
+      "name": "British Swim School at EoS Fitness – University Pkwy",
+      "chain": "British Swim School",
+      "city": "Orem",
+      "state": "UT",
+      "website": "https://britishswimschool.com/orem-provo/location/eos-university-pkwy/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "52 E. University Parkway",
+        "addressLocality": "Orem",
+        "addressRegion": "UT",
+        "postalCode": "84058"
+      },
+      "address": "52 E. University Parkway, Orem, UT 84058"
+    },
+    {
+      "name": "British Swim School at EoS Fitness – Sandy",
+      "chain": "British Swim School",
+      "city": "Sandy",
+      "state": "UT",
+      "website": "https://britishswimschool.com/wasatch-front/location/eos-fitness-sandy/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "10365 S 1300 E",
+        "addressLocality": "Sandy",
+        "addressRegion": "UT",
+        "postalCode": "84094"
+      },
+      "address": "10365 S 1300 E, Sandy, UT 84094"
+    },
+    {
+      "name": "British Swim School at Embassy Suites – South Jordan / Sandy",
+      "chain": "British Swim School",
+      "city": "South Jordan",
+      "state": "UT",
+      "website": "https://britishswimschool.com/wasatch-front/location/embassy-suites-by-hilton-south-jordan/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "10333 S Jordan Gateway",
+        "addressLocality": "South Jordan",
+        "addressRegion": "UT",
+        "postalCode": "84095"
+      },
+      "address": "10333 S Jordan Gateway, South Jordan, UT 84095"
+    },
+    {
+      "name": "British Swim School at EoS Fitness – Syracuse / Clearfield",
+      "chain": "British Swim School",
+      "city": "Syracuse",
+      "state": "UT",
+      "website": "https://britishswimschool.com/wasatch-front/location/eos-fitness-syracuse/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "1207 W 1700 S",
+        "addressLocality": "Syracuse",
+        "addressRegion": "UT",
+        "postalCode": "84075"
+      },
+      "address": "1207 W 1700 S, Syracuse, UT 84075"
+    },
+    {
+      "name": "British Swim School at Northern Utah Dermatology – Syracuse / West Point",
+      "chain": "British Swim School",
+      "city": "Syracuse",
+      "state": "UT",
+      "website": "https://britishswimschool.com/wasatch-front/location/northern-utah-dermatology/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "736 S 2000 W",
+        "addressLocality": "Syracuse",
+        "addressRegion": "UT",
+        "postalCode": "84075"
+      },
+      "address": "736 S 2000 W, Syracuse, UT 84075"
+    },
+    {
       "name": "Goldfish Swim School - South Jordan",
       "chain": "Goldfish Swim School",
       "city": "South Jordan",
@@ -16954,20 +23134,225 @@ const SWIM_SCHOOLS_DATA = {
   ],
   "VA": [
     {
-      "name": "British Swim School of Alexandria",
+      "name": "British Swim School at Aloft Dulles Airport North – Ashburn",
       "chain": "British Swim School",
-      "city": "Alexandria",
+      "city": "Ashburn",
       "state": "VA",
-      "website": "https://britishswimschool.com/",
-      "programs": [
-        "infant",
-        "toddler",
-        "preschool",
-        "school-age",
-        "adult"
-      ],
-      "indoor": true,
-      "yearRound": true
+      "website": "https://britishswimschool.com/loudoun/location/aloft-dulles-airport-north-ashburn/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "22390 Flagstaff Plaza",
+        "addressLocality": "Ashburn",
+        "addressRegion": "VA",
+        "postalCode": "20148"
+      },
+      "address": "22390 Flagstaff Plaza, Ashburn, VA 20148"
+    },
+    {
+      "name": "British Swim School at Onelife Fitness – Burke",
+      "chain": "British Swim School",
+      "city": "Burke",
+      "state": "VA",
+      "website": "https://britishswimschool.com/north-washington-dc-capital-suburbs/location/onelife-fitness-burke/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "9250 Old Keene Mill Rd",
+        "addressLocality": "Burke",
+        "addressRegion": "VA",
+        "postalCode": "22015"
+      },
+      "address": "9250 Old Keene Mill Rd, Burke, VA 22015"
+    },
+    {
+      "name": "British Swim School at Wingate by Wyndham – Chantilly / Dulles",
+      "chain": "British Swim School",
+      "city": "Chantilly",
+      "state": "VA",
+      "website": "https://britishswimschool.com/chantilly-fairfax/location/wingate-by-wyndham-chantilly/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "3940 Centerview Dr",
+        "addressLocality": "Chantilly",
+        "addressRegion": "VA",
+        "postalCode": "20151"
+      },
+      "address": "3940 Centerview Dr, Chantilly, VA 20151"
+    },
+    {
+      "name": "British Swim School at Onelife Fitness – Chesapeake Square",
+      "chain": "British Swim School",
+      "city": "Chesapeake",
+      "state": "VA",
+      "website": "https://britishswimschool.com/greater-virginia-beach/location/onelife-fitness-chesapeake-square/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "4628 Portsmouth Blvd",
+        "addressLocality": "Chesapeake",
+        "addressRegion": "VA",
+        "postalCode": "23321"
+      },
+      "address": "4628 Portsmouth Blvd, Chesapeake, VA 23321"
+    },
+    {
+      "name": "British Swim School at The Glebe",
+      "chain": "British Swim School",
+      "city": "Daleville",
+      "state": "VA",
+      "website": "https://britishswimschool.com/roanoke-lynchburg/location/the-glebe/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "200 Glebe Rd",
+        "addressLocality": "Daleville",
+        "addressRegion": "VA",
+        "postalCode": "24083"
+      },
+      "address": "200 Glebe Rd, Daleville, VA 24083"
+    },
+    {
+      "name": "British Swim School at Onelife Fitness – Falls Church",
+      "chain": "British Swim School",
+      "city": "Falls Church",
+      "state": "VA",
+      "website": "https://britishswimschool.com/north-washington-dc-capital-suburbs/location/onelife-fitness-falls-church/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "1000 E Broad St",
+        "addressLocality": "Falls Church",
+        "addressRegion": "VA",
+        "postalCode": "22046"
+      },
+      "address": "1000 E Broad St, Falls Church, VA 22046"
+    },
+    {
+      "name": "British Swim School at Onelife Fitness – Gainesville / Haymarket",
+      "chain": "British Swim School",
+      "city": "Gainesville",
+      "state": "VA",
+      "website": "https://britishswimschool.com/bull-run-gainesville/location/one-life-fitness-gainesville/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "7201 Heritage Village Plaza",
+        "addressLocality": "Gainesville",
+        "addressRegion": "VA",
+        "postalCode": "20155"
+      },
+      "address": "7201 Heritage Village Plaza, Gainesville, VA 20155"
+    },
+    {
+      "name": "British Swim School at Randolph College",
+      "chain": "British Swim School",
+      "city": "Lynchburg",
+      "state": "VA",
+      "website": "https://britishswimschool.com/roanoke-lynchburg/location/randolph-college/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "139 Norfolk Ave",
+        "addressLocality": "Lynchburg",
+        "addressRegion": "VA",
+        "postalCode": "24503"
+      },
+      "address": "139 Norfolk Ave, Lynchburg, VA 24503"
+    },
+    {
+      "name": "British Swim School at Onelife Fitness – Manassas / Bull Run",
+      "chain": "British Swim School",
+      "city": "Manassas",
+      "state": "VA",
+      "website": "https://britishswimschool.com/bull-run-gainesville/location/onelife-fitness-manassas/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "8025 Sudley Rd",
+        "addressLocality": "Manassas",
+        "addressRegion": "VA",
+        "postalCode": "20109"
+      },
+      "address": "8025 Sudley Rd, Manassas, VA 20109"
+    },
+    {
+      "name": "British Swim School at Gold’s Gym – Westchester Commons",
+      "chain": "British Swim School",
+      "city": "Midlothian",
+      "state": "VA",
+      "website": "https://britishswimschool.com/west-end-rva/location/golds-gym-westchester-commons/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "345 Schofield Dr",
+        "addressLocality": "Midlothian",
+        "addressRegion": "VA",
+        "postalCode": "23113"
+      },
+      "address": "345 Schofield Dr, Midlothian, VA 23113"
+    },
+    {
+      "name": "British Swim School at Norfolk Academy",
+      "chain": "British Swim School",
+      "city": "Norfolk",
+      "state": "VA",
+      "website": "https://britishswimschool.com/greater-virginia-beach/location/norfolk-academy/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "1585 Wesleyan Drive",
+        "addressLocality": "Norfolk",
+        "addressRegion": "VA",
+        "postalCode": "23502"
+      },
+      "address": "1585 Wesleyan Drive, Norfolk, VA 23502"
+    },
+    {
+      "name": "British Swim School at SpringHill Suites – Richmond Northwest",
+      "chain": "British Swim School",
+      "city": "Richmond",
+      "state": "VA",
+      "website": "https://britishswimschool.com/west-end-rva/location/springhill-suites-richmond-northwest/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "9960 Independence Park Drive",
+        "addressLocality": "Richmond",
+        "addressRegion": "VA",
+        "postalCode": "23233"
+      },
+      "address": "9960 Independence Park Drive, Richmond, VA 23233"
+    },
+    {
+      "name": "British Swim School at Brandon Oaks",
+      "chain": "British Swim School",
+      "city": "Roanoke",
+      "state": "VA",
+      "website": "https://britishswimschool.com/roanoke-lynchburg/location/brandon-oaks/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "3804 Brandon Ave SW",
+        "addressLocality": "Roanoke",
+        "addressRegion": "VA",
+        "postalCode": "24018"
+      },
+      "address": "3804 Brandon Ave SW, Roanoke, VA 24018"
     },
     {
       "name": "British Swim School of Roanoke",
@@ -16992,6 +23377,91 @@ const SWIM_SCHOOLS_DATA = {
       },
       "address": "5002 Airport Rd NW, Roanoke, VA 24012",
       "phone": "+15404865057"
+    },
+    {
+      "name": "British Swim School at OneLife Fitness – Sterling",
+      "chain": "British Swim School",
+      "city": "Sterling",
+      "state": "VA",
+      "website": "https://britishswimschool.com/loudoun/location/onelife-fitness-sterling/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "46262 Cranston St",
+        "addressLocality": "Sterling",
+        "addressRegion": "VA",
+        "postalCode": "20165"
+      },
+      "address": "46262 Cranston St, Sterling, VA 20165"
+    },
+    {
+      "name": "British Swim School at Sweet Briar College",
+      "chain": "British Swim School",
+      "city": "Sweet Briar",
+      "state": "VA",
+      "website": "https://britishswimschool.com/roanoke-lynchburg/location/sweet-briar-college/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "134 Chapel Road",
+        "addressLocality": "Sweet Briar",
+        "addressRegion": "VA",
+        "postalCode": "24595"
+      },
+      "address": "134 Chapel Road, Sweet Briar, VA 24595"
+    },
+    {
+      "name": "British Swim School at Alanton Baycliff Recreation Center",
+      "chain": "British Swim School",
+      "city": "Virginia Beach",
+      "state": "VA",
+      "website": "https://britishswimschool.com/greater-virginia-beach/location/alanton-baycliff-recreation-center/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "1500 Stephens Road",
+        "addressLocality": "Virginia Beach",
+        "addressRegion": "VA",
+        "postalCode": "23454"
+      },
+      "address": "1500 Stephens Road, Virginia Beach, VA 23454"
+    },
+    {
+      "name": "British Swim School at Onelife Fitness – Virginia Beach Boulevard",
+      "chain": "British Swim School",
+      "city": "Virginia Beach",
+      "state": "VA",
+      "website": "https://britishswimschool.com/greater-virginia-beach/location/onelife-fitness-virginia-beach-boulevard/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "2844 Virginia Beach Blvd",
+        "addressLocality": "Virginia Beach",
+        "addressRegion": "VA",
+        "postalCode": "23452"
+      },
+      "address": "2844 Virginia Beach Blvd, Virginia Beach, VA 23452"
+    },
+    {
+      "name": "British Swim School at Virginia Wesleyan University",
+      "chain": "British Swim School",
+      "city": "Virginia Beach",
+      "state": "VA",
+      "website": "https://britishswimschool.com/greater-virginia-beach/location/virginia-wesleyan-university/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "Soon to be Batten University,",
+        "addressLocality": "Virginia Beach",
+        "addressRegion": "VA",
+        "postalCode": "23455"
+      },
+      "address": "Soon to be Batten University,, Virginia Beach, VA 23455"
     },
     {
       "name": "Goldfish Swim School - Alexandria",
@@ -17594,51 +24064,276 @@ const SWIM_SCHOOLS_DATA = {
   ],
   "WA": [
     {
-      "name": "British Swim School of Seattle",
+      "name": "British Swim School at LA Fitness – Auburn",
+      "chain": "British Swim School",
+      "city": "Auburn",
+      "state": "WA",
+      "website": "https://britishswimschool.com/south-renton-covington/location/la-fitness-auburn/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "1347 Auburn Way North",
+        "addressLocality": "Auburn",
+        "addressRegion": "WA",
+        "postalCode": "98002"
+      },
+      "address": "1347 Auburn Way North, Auburn, WA 98002"
+    },
+    {
+      "name": "British Swim School at Sonesta Select – Bellevue",
+      "chain": "British Swim School",
+      "city": "Bellevue",
+      "state": "WA",
+      "website": "https://britishswimschool.com/eastside-seattle/location/bellevue/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "14615 NE 29th Place",
+        "addressLocality": "Bellevue",
+        "addressRegion": "WA",
+        "postalCode": "98007"
+      },
+      "address": "14615 NE 29th Place, Bellevue, WA 98007"
+    },
+    {
+      "name": "British Swim School at 24 Hour Fitness – Bothell",
+      "chain": "British Swim School",
+      "city": "Bothell",
+      "state": "WA",
+      "website": "https://britishswimschool.com/seattle/location/24-hour-fitness-bothell/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "18006 120th Ave NE",
+        "addressLocality": "Bothell",
+        "addressRegion": "WA",
+        "postalCode": "98011"
+      },
+      "address": "18006 120th Ave NE, Bothell, WA 98011"
+    },
+    {
+      "name": "British Swim School at The Retreat at Bothell",
+      "chain": "British Swim School",
+      "city": "Bothell",
+      "state": "WA",
+      "website": "https://britishswimschool.com/seattle/location/the-retreat-at-bothell/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "18112 126th Ave NE",
+        "addressLocality": "Bothell",
+        "addressRegion": "WA",
+        "postalCode": "98011"
+      },
+      "address": "18112 126th Ave NE, Bothell, WA 98011"
+    },
+    {
+      "name": "British Swim School at LA Fitness – Burien",
+      "chain": "British Swim School",
+      "city": "Burien",
+      "state": "WA",
+      "website": "https://britishswimschool.com/seattle/location/la-fitness-burien/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "14905 4th Ave SW",
+        "addressLocality": "Burien",
+        "addressRegion": "WA",
+        "postalCode": "98166"
+      },
+      "address": "14905 4th Ave SW, Burien, WA 98166"
+    },
+    {
+      "name": "British Swim School at LA Fitness – Covington",
+      "chain": "British Swim School",
+      "city": "Covington",
+      "state": "WA",
+      "website": "https://britishswimschool.com/south-renton-covington/location/la-fitness-covington/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "27245 172nd Avenue SE",
+        "addressLocality": "Covington",
+        "addressRegion": "WA",
+        "postalCode": "98042"
+      },
+      "address": "27245 172nd Avenue SE, Covington, WA 98042"
+    },
+    {
+      "name": "British Swim School at 24 Hour Fitness – Issaquah / Black Nugget",
+      "chain": "British Swim School",
+      "city": "Issaquah",
+      "state": "WA",
+      "website": "https://britishswimschool.com/eastside-seattle/location/24hr-fitness-issaquah-black-nugget/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "5712 E Lake Sammamish Pkwy",
+        "addressLocality": "Issaquah",
+        "addressRegion": "WA",
+        "postalCode": "98029"
+      },
+      "address": "5712 E Lake Sammamish Pkwy, Issaquah, WA 98029"
+    },
+    {
+      "name": "British Swim School at 24 Hour Fitness – Lynnwood",
+      "chain": "British Swim School",
+      "city": "Lynnwood",
+      "state": "WA",
+      "website": "https://britishswimschool.com/seattle/location/24-hour-fitness-lynnwood/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "18930 29th Ave W",
+        "addressLocality": "Lynnwood",
+        "addressRegion": "WA",
+        "postalCode": "98036"
+      },
+      "address": "18930 29th Ave W, Lynnwood, WA 98036"
+    },
+    {
+      "name": "British Swim School at Mercer Island – Mary Wayte Pool",
+      "chain": "British Swim School",
+      "city": "Mercer Island",
+      "state": "WA",
+      "website": "https://britishswimschool.com/eastside-seattle/location/mercer-island-mary-wayte-pool/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "8815 SE 40th St",
+        "addressLocality": "Mercer Island",
+        "addressRegion": "WA",
+        "postalCode": "98040"
+      },
+      "address": "8815 SE 40th St, Mercer Island, WA 98040"
+    },
+    {
+      "name": "British Swim School at Redmond Pool",
+      "chain": "British Swim School",
+      "city": "Redmond",
+      "state": "WA",
+      "website": "https://britishswimschool.com/eastside-seattle/location/redmond-pool/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "17535 NE 104th St",
+        "addressLocality": "Redmond",
+        "addressRegion": "WA",
+        "postalCode": "98052"
+      },
+      "address": "17535 NE 104th St, Redmond, WA 98052"
+    },
+    {
+      "name": "British Swim School at 24 Hour Fitness – Northgate",
       "chain": "British Swim School",
       "city": "Seattle",
       "state": "WA",
-      "website": "https://britishswimschool.com/seattle/",
-      "programs": [
-        "infant",
-        "toddler",
-        "preschool",
-        "school-age",
-        "adult"
-      ],
-      "indoor": true,
-      "yearRound": true,
-      "phone": "+14253187390",
-      "poolAddresses": [
-        {
-          "venue": "West Seattle Health Club",
-          "address": "2629 SW Andover Street Seattle, WA 98126"
-        },
-        {
-          "venue": "LA Fitness - West Seattle",
-          "address": "3900 SW Alaska St Seattle, WA 98116"
-        },
-        {
-          "venue": "LA Fitness - Burien",
-          "address": "14905 4th Ave SW Burien, WA 98166"
-        },
-        {
-          "venue": "24 Hour Fitness - Northgate",
-          "address": "507 NE Northgate Way Seattle, WA 98125"
-        },
-        {
-          "venue": "24 Hour Fitness - Lynnwood",
-          "address": "18930 29th Ave W Lynnwood, WA 98036"
-        },
-        {
-          "venue": "24 Hour Fitness - Bothell",
-          "address": "18006 120th Ave NE Bothell, WA 98011"
-        },
-        {
-          "venue": "LA Fitness - Ballard",
-          "address": "1416 NW Ballard Way Seattle, WA 98107"
-        }
-      ]
+      "website": "https://britishswimschool.com/seattle/location/24-hour-fitness-northgate/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "507 NE Northgate Way",
+        "addressLocality": "Seattle",
+        "addressRegion": "WA",
+        "postalCode": "98125"
+      },
+      "address": "507 NE Northgate Way, Seattle, WA 98125"
+    },
+    {
+      "name": "British Swim School at LA Fitness – Ballard",
+      "chain": "British Swim School",
+      "city": "Seattle",
+      "state": "WA",
+      "website": "https://britishswimschool.com/seattle/location/la-fitness-ballard/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "1416 NW Ballard Way",
+        "addressLocality": "Seattle",
+        "addressRegion": "WA",
+        "postalCode": "98107"
+      },
+      "address": "1416 NW Ballard Way, Seattle, WA 98107"
+    },
+    {
+      "name": "British Swim School at LA Fitness – West Seattle",
+      "chain": "British Swim School",
+      "city": "Seattle",
+      "state": "WA",
+      "website": "https://britishswimschool.com/seattle/location/la-fitness-west-seattle/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "3900 SW Alaska St",
+        "addressLocality": "Seattle",
+        "addressRegion": "WA",
+        "postalCode": "98116"
+      },
+      "address": "3900 SW Alaska St, Seattle, WA 98116"
+    },
+    {
+      "name": "British Swim School at West Seattle Health Club",
+      "chain": "British Swim School",
+      "city": "Seattle",
+      "state": "WA",
+      "website": "https://britishswimschool.com/seattle/location/west-seattle-health-club/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "2629 SW Andover Street",
+        "addressLocality": "Seattle",
+        "addressRegion": "WA",
+        "postalCode": "98126"
+      },
+      "address": "2629 SW Andover Street, Seattle, WA 98126"
+    },
+    {
+      "name": "British Swim School at 24 Hour Fitness – Columbia Tech Center",
+      "chain": "British Swim School",
+      "city": "Vancouver",
+      "state": "WA",
+      "website": "https://britishswimschool.com/vancouver-south-portland/location/24-hour-fitness-columbia-tech-center/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "800 SE Tech Center Dr",
+        "addressLocality": "Vancouver",
+        "addressRegion": "WA",
+        "postalCode": "98683"
+      },
+      "address": "800 SE Tech Center Dr, Vancouver, WA 98683"
+    },
+    {
+      "name": "British Swim School at Hampton Inn & Suites",
+      "chain": "British Swim School",
+      "city": "Vancouver",
+      "state": "WA",
+      "website": "https://britishswimschool.com/vancouver-south-portland/location/hampton-inn-suites/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "315 SE Olympia Dr",
+        "addressLocality": "Vancouver",
+        "addressRegion": "WA",
+        "postalCode": "98684"
+      },
+      "address": "315 SE Olympia Dr, Vancouver, WA 98684"
     },
     {
       "name": "British Swim School of Vancouver",
@@ -18144,6 +24839,91 @@ const SWIM_SCHOOLS_DATA = {
     }
   ],
   "WI": [
+    {
+      "name": "British Swim School at South Shore Athletic Club – Cudahy",
+      "chain": "British Swim School",
+      "city": "Cudahy",
+      "state": "WI",
+      "website": "https://britishswimschool.com/milwaukee-south-and-western-suburbs/location/victory-christian-academy/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "3244 E College Ave",
+        "addressLocality": "Cudahy",
+        "addressRegion": "WI",
+        "postalCode": "53110"
+      },
+      "address": "3244 E College Ave, Cudahy, WI 53110"
+    },
+    {
+      "name": "British Swim School at St. John’s Northwestern Academies",
+      "chain": "British Swim School",
+      "city": "Delafield",
+      "state": "WI",
+      "website": "https://britishswimschool.com/milwaukee-south-and-western-suburbs/location/st-johns-northwestern-academies/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "1101 N Genesee St",
+        "addressLocality": "Delafield",
+        "addressRegion": "WI",
+        "postalCode": "53108"
+      },
+      "address": "1101 N Genesee St, Delafield, WI 53108"
+    },
+    {
+      "name": "British Swim School at Quality Inn Edgerton",
+      "chain": "British Swim School",
+      "city": "Edgerton",
+      "state": "WI",
+      "website": "https://britishswimschool.com/rock-county/location/quality-inn-edgerton/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "11102 North Goede Road",
+        "addressLocality": "Edgerton",
+        "addressRegion": "WI",
+        "postalCode": "53534"
+      },
+      "address": "11102 North Goede Road, Edgerton, WI 53534"
+    },
+    {
+      "name": "British Swim School at Tru by Hilton – Janesville",
+      "chain": "British Swim School",
+      "city": "Janesville",
+      "state": "WI",
+      "website": "https://britishswimschool.com/rock-county/location/tru-by-hilton/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "2702 Pontiac Place",
+        "addressLocality": "Janesville",
+        "addressRegion": "WI",
+        "postalCode": "53545"
+      },
+      "address": "2702 Pontiac Place, Janesville, WI 53545"
+    },
+    {
+      "name": "British Swim School at Baymont by Wyndham Mequon",
+      "chain": "British Swim School",
+      "city": "Mequon",
+      "state": "WI",
+      "website": "https://britishswimschool.com/greater-falls-west-bend-mequon/location/baymont-by-wyndham-mequon/",
+      "programs": [],
+      "indoor": false,
+      "yearRound": false,
+      "postalAddress": {
+        "streetAddress": "10330 N Port Washington Road",
+        "addressLocality": "Mequon",
+        "addressRegion": "WI",
+        "postalCode": "53092"
+      },
+      "address": "10330 N Port Washington Road, Mequon, WI 53092"
+    },
     {
       "name": "Goldfish Swim School - Brookfield",
       "chain": "Goldfish Swim School",
