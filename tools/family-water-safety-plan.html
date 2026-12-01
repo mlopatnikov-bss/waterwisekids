@@ -512,6 +512,20 @@
     var AGE_LABEL={infant:'under 1',toddler:'1–4',child:'5–9',older:'10–14',teen:'15+'};
     var SKILL_LABEL={none:'non-swimmer',beginner:'beginner',basic:'can swim ~25 yds',strong:'strong swimmer'};
 
+    function trackAction(name){
+      window.dataLayer=window.dataLayer||[];
+      (function(){window.dataLayer.push(arguments);})('event',name,{
+        source_path:location.pathname,send_to:'G-KP7R3NLS4F',transport_type:'beacon'
+      });
+    }
+    document.getElementById('fwsp-result').addEventListener('click',function(event){
+      if(!event.target.closest('.fwsp-print'))return;
+      trackAction('buoy_plan_print');
+      window.print();
+    });
+    document.querySelector('[data-cta="buoy-partner-card"]').addEventListener('click',function(){
+      trackAction('buoy_partner_card_download');
+    });
     document.getElementById('fwsp-go').addEventListener('click',function(){
       var kids=[];
       Array.prototype.slice.call(childWrap.children).forEach(function(row){
@@ -646,7 +660,7 @@
 
       // Actions
       html+='<div class="fwsp-actions">'+
-        '<button type="button" class="fwsp-btn" onclick="window.print()">Print or Save as PDF</button>'+
+        '<button type="button" class="fwsp-btn fwsp-print">Print or Save as PDF</button>'+
         '<a class="fwsp-btn alt" href="/education/family-water-safety-plan.html">Read the full guide</a>'+
         '<a class="fwsp-btn alt" href="/swim-lessons/">Find swim lessons</a>'+
       '</div>';
@@ -655,6 +669,7 @@
 
       var res=document.getElementById('fwsp-result');
       res.innerHTML=html;
+      trackAction('buoy_plan_generated');
       res.scrollIntoView({behavior:'smooth',block:'start'});
     }
   })();
