@@ -159,9 +159,18 @@
     {key:'cheltenham',state:'PA',town:'Cheltenham',school:'British Swim School at LA Fitness Cheltenham',level:'Starfish · ages 3+',times:'Sunday 10:00–10:30 AM and 11:00–11:30 AM; Tuesday and Thursday 5:30–6:00 PM',source:'https://britishswimschool.com/northwest-philadelphia/location/la-fitness-cheltenham/',nonWaitlist:true},
     {key:'goldfish-media',state:'PA',town:'Media',school:'Goldfish Swim School Media',level:'Junior 1',times:'Sunday 9:00–9:30 AM',source:'https://portal.iclasspro.com/gssmedia/booking',nonWaitlist:true}
   ];
-  const fresh=Date.now()>=Date.parse(checked) && Date.now()<Date.parse(expires);
+  const status=document.getElementById('opening-status');
+  const fallback=status.cloneNode(true);
+  const region=document.getElementById('region');
+  const list=document.getElementById('observed-list');
+  const section=document.getElementById('observed-section');
+  const until=Date.parse(expires), since=Date.parse(checked);
+  function inWindow(now){return now>=since && now<until;}
+  let fresh=inWindow(Date.now());
+  let expiryTimer;
+  status.setAttribute('role','status');
+  status.setAttribute('aria-atomic','true');
   if(fresh){
-    const list=document.getElementById('observed-list');
     for(const item of observed){
       if(!item.nonWaitlist) continue;
       const card=document.createElement('article');card.className='pilot-card';card.dataset.state=item.state;card.dataset.school=item.key;
@@ -171,12 +180,55 @@
       const source=document.createElement('a');source.href=item.source;source.target='_blank';source.rel='noopener';source.dataset.cta='availability-observed-provider';source.textContent='Check live times and enroll';card.appendChild(source);
       list.appendChild(card);
     }
-    document.getElementById('observed-section').hidden=false;
+    section.hidden=!list.childElementCount;
     document.getElementById('opening-status').textContent='Official booking-page snapshot checked December 12 at 9:20 AM ET. Posted times can fill at any moment; confirm the current seat with the provider. Snapshot expires December 13 at 9:00 AM ET.';
   }
-  const region=document.getElementById('region');
-  function filter(){for(const card of document.querySelectorAll('.pilot [data-state]')){const duplicate=fresh&&card.closest('#school-list')&&observed.some(item=>item.key===card.dataset.school);card.hidden=duplicate||(region.value!=='all'&&card.dataset.state!==region.value)}}
-  region.addEventListener('change',filter);filter();
+  function filter(){
+    for(const card of document.querySelectorAll('.pilot [data-state]')){
+      const duplicate=fresh && card.closest('#school-list') &&
+        observed.some(item=>item.nonWaitlist && item.key===card.dataset.school);
+      card.hidden=duplicate || (region.value!=='all' && card.dataset.state!==region.value);
+    }
+  }
+  // Restore the page's own fallback. Never revive an expired set in this tab.
+  function expireIfNeeded(){
+    if(!fresh || inWindow(Date.now()))return false;
+    fresh=false;
+    clearTimeout(expiryTimer);
+    const current=list.contains(document.activeElement) && document.activeElement.closest('[data-school]');
+    section.hidden=true;
+    list.replaceChildren();
+    status.replaceChildren(...fallback.childNodes);
+    filter();
+    if(current){
+      const next=Array.from(document.querySelectorAll('#school-list [data-school]'))
+        .find(card=>!card.hidden && card.dataset.school===current.dataset.school);
+      ((next && next.querySelector('a[href]')) || region).focus();
+    }
+    return true;
+  }
+  function checkExpiry(){
+    if(!fresh || expireIfNeeded())return;
+    clearTimeout(expiryTimer);
+    expiryTimer=setTimeout(checkExpiry,Math.min(60000,Math.max(1,until-Date.now())));
+  }
+  region.addEventListener('change',()=>{if(!expireIfNeeded())filter();});
+  if(fresh){
+    window.addEventListener('pageshow',checkExpiry);
+    window.addEventListener('focus',checkExpiry);
+    document.addEventListener('visibilitychange',checkExpiry);
+    function guard(event){
+      if(!list.contains(event.target))return;
+      if(expireIfNeeded()){
+        event.preventDefault();
+        event.stopPropagation();
+      }
+    }
+    window.addEventListener('click',guard,true);
+    window.addEventListener('auxclick',guard,true);
+    checkExpiry();
+  }
+  filter();
 })();
 </script>
   <script src="/assets/js/main.js?v=20261013outcomes030"></script>
