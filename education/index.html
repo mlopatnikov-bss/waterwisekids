@@ -114,7 +114,35 @@
       #articlesGrid .illustrated-guide .article-card-image { float: left; width: 45%; }
       #articlesGrid .illustrated-guide .article-card-body { margin-left: 45%; padding: 18px !important; }
     }
+    /* Keep native lazy loading and the existing image dimensions and sources. */
+    @media screen and (max-width: 768px) {
+      .pace-guide-art #articlesGrid > .illustrated-guide:nth-child(n+3):not(:focus-within) > .article-card-image:not(.art-near) {
+        content-visibility: auto;
+      }
+    }
   </style>
+  <script>
+    (function () {
+      if (!window.IntersectionObserver || !window.matchMedia ||
+          !window.matchMedia('(max-width: 768px)').matches ||
+          !window.CSS || !CSS.supports('content-visibility', 'auto')) return;
+
+      // Give the next screen of artwork time to download before it scrolls into view.
+      var ahead = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          if (!entry.isIntersecting) return;
+          entry.target.classList.add('art-near');
+          ahead.unobserve(entry.target);
+        });
+      }, { rootMargin: '920px 0px' });
+
+      document.addEventListener('DOMContentLoaded', function () {
+        var boxes = document.querySelectorAll('#articlesGrid > .illustrated-guide:nth-child(n+3) > .article-card-image');
+        for (var i = 0; i < boxes.length; i++) ahead.observe(boxes[i]);
+      });
+      document.documentElement.classList.add('pace-guide-art');
+    })();
+  </script>
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Water Safety Education: The Skills and Layers That Prevent Drowning">
 <meta name="twitter:description" content="Browse our full water safety library for kids - the 5 competency skills, the layers that prevent drowning, and free guides, checklists and printables by age.">
