@@ -155,7 +155,24 @@
       html[data-edu-print="sheet"] .edu-printable.is-print-target{break-before:auto}
     }
   </style>
-<link rel="stylesheet" href="/assets/css/m-app.css?v=20261009p1" media="(max-width:768px)"><link rel="stylesheet" id="wwk-v4-css" href="/assets/css/wwk-v4.css?v=026care1"><noscript><style>.v4-program-filters{display:none!important}@media(max-width:768px){footer .footer-links{display:flex!important;flex-wrap:wrap;justify-content:center;gap:0 4px;margin:0 0 12px}footer .footer-links a{display:inline-block;min-height:44px;line-height:44px;padding:0 8px}}</style></noscript><script src="/assets/js/wwk-v4.js?v=026care1" defer=""></script></head>
+<link rel="stylesheet" href="/assets/css/m-app.css?v=20261009p1" media="(max-width:768px)"><link rel="stylesheet" id="wwk-v4-css" href="/assets/css/wwk-v4.css?v=026care1"><noscript><style>.v4-program-filters{display:none!important}@media(max-width:768px){footer .footer-links{display:flex!important;flex-wrap:wrap;justify-content:center;gap:0 4px;margin:0 0 12px}footer .footer-links a{display:inline-block;min-height:44px;line-height:44px;padding:0 8px}}</style></noscript><script src="/assets/js/wwk-v4.js?v=026care1" defer=""></script>  <style>
+    @media screen {
+      .page-hero.field-header { position:relative; isolation:isolate; overflow:hidden }
+      .field-header .feature-image { display:block; object-fit:cover }
+    }
+    @media screen and (min-width:769px) {
+      .page-hero.field-header { background:#07364b; text-align:left; padding-inline:0 }
+      .field-header .feature-image { position:absolute; inset:0 0 0 auto; width:54%; height:100%; z-index:-2 }
+      .field-header::before { content:""; position:absolute; inset:0; background:linear-gradient(90deg,#07364b 46%,transparent 71%); z-index:-1 }
+      .field-header .hero-content,.edu-hero.field-header .container > * { max-width:51%; margin-inline:0 }
+      .page-hero.field-header .hero-sub { color:white; margin-inline:0 }
+    }
+    @media screen and (max-width:768px) {
+      .page-hero.field-header .feature-image { width:100%; height:clamp(74px,21vw,136px); border-radius:10px; margin:0 0 14px }
+    }
+    @media print { .feature-image { display:none } }
+  </style>
+</head>
 <body>
   <!-- Google Tag Manager (noscript) -->
   <noscript style="--v4-original-order: 0;"><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-5DN8B3QT" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
@@ -195,7 +212,7 @@
     </div>
   </header>
   <nav class="page-breadcrumb" aria-label="Breadcrumb" style="--v4-original-order: 2;"><div class="container"><a href="/">Home</a> › <span aria-current="page">For Educators</span></div></nav>
-  <section class="edu-hero page-hero" style="--v4-original-order: 3;"><div class="container"><h1>For Educators</h1><p>Free water safety resources for teachers, child care providers and school staff, organized by the ages you teach. No sign-up, no cost.</p><p class="edu-hero-meta">Updated October 12, 2026 · Sources checked October 12, 2026</p></div></section>
+  <section class="edu-hero page-hero field-header" style="--v4-original-order: 3;"><img class="feature-image" fetchpriority="high" alt="" width="640" height="177" src="/assets/images/field-notes/desk640-f847c74f1.webp" srcset="/assets/images/field-notes/desk640-f847c74f1.webp 640w, /assets/images/field-notes/desk960-0a562b1a5.webp 960w, /assets/images/field-notes/desk1456-4379540e0.webp 1456w" sizes="(max-width: 768px) 100vw, 54vw"><div class="container"><h1>For Educators</h1><p>Free water safety resources for teachers, child care providers and school staff, organized by the ages you teach. No sign-up, no cost.</p><p class="edu-hero-meta">Updated October 12, 2026 · Sources checked October 12, 2026</p></div></section>
   <main class="edu-wrap" id="main" style="--v4-original-order: 4;">
 <section class="edu-sec" aria-labelledby="packages-h">
   <h2 id="packages-h">Ready-to-teach classroom packages</h2>

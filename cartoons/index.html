@@ -704,7 +704,30 @@
     ]
   }
   </script>
-<link rel="stylesheet" href="/assets/css/m-app.css?v=20261009p1" media="(max-width:768px)"><link rel="stylesheet" id="wwk-v4-css" href="/assets/css/wwk-v4.css?v=026care1"><noscript><style>.v4-program-filters{display:none!important}@media(max-width:768px){footer .footer-links{display:flex!important;flex-wrap:wrap;justify-content:center;gap:0 4px;margin:0 0 12px}footer .footer-links a{display:inline-block;min-height:44px;line-height:44px;padding:0 8px}}</style></noscript><script src="/assets/js/wwk-v4.js?v=026care1" defer=""></script></head>
+<link rel="stylesheet" href="/assets/css/m-app.css?v=20261009p1" media="(max-width:768px)"><link rel="stylesheet" id="wwk-v4-css" href="/assets/css/wwk-v4.css?v=026care1"><noscript><style>.v4-program-filters{display:none!important}@media(max-width:768px){footer .footer-links{display:flex!important;flex-wrap:wrap;justify-content:center;gap:0 4px;margin:0 0 12px}footer .footer-links a{display:inline-block;min-height:44px;line-height:44px;padding:0 8px}}</style></noscript><script src="/assets/js/wwk-v4.js?v=026care1" defer=""></script>  <style>
+    @media screen {
+      .pace-cards .episode-grid .episode-card:nth-child(n+3) > .wwk-video:not(.art-near):not(:focus-within) { content-visibility:auto }
+    }
+  </style>
+  <script>
+    (function () {
+      if (!window.IntersectionObserver || !window.CSS || !CSS.supports('content-visibility','auto')) return;
+      // Reserve the existing box. Let native lazy loading handle images as they approach.
+      var ahead = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          if (!entry.isIntersecting) return;
+          entry.target.classList.add('art-near');
+          ahead.unobserve(entry.target);
+        });
+      }, {rootMargin:'680px 0px'});
+      document.addEventListener('DOMContentLoaded', function () {
+        var boxes = document.querySelectorAll('.episode-grid .episode-card:nth-child(n+3) > .wwk-video');
+        for (var i = 0; i < boxes.length; i++) ahead.observe(boxes[i]);
+      });
+      document.documentElement.classList.add('pace-cards');
+    })();
+  </script>
+</head>
 <body>
   <!-- Google Tag Manager (noscript) -->
   <noscript style="--v4-original-order: 0;"><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-5DN8B3QT" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
@@ -805,7 +828,7 @@
         <article class="episode-card" id="episode-10">
           <div class="wwk-video">
             <a href="https://www.youtube.com/watch?v=zIZHCEq-QiE" target="_blank" rel="noopener" data-yt="zIZHCEq-QiE" data-title="Too Quiet!: water safety cartoon for kids" data-cta="cartoons-play-ep10" aria-label="Play Too Quiet!, a 3-minute water safety cartoon for kids">
-              <img src="/assets/images/wwk-show-ep10-too-quiet.jpg" alt="3D cartoon scene: Ziggy the little raccoon struggles quietly at the water line of an indoor pool, his mouth at the water and his arms pressing down" width="1280" height="720" decoding="async" />
+              <img loading="lazy" src="/assets/images/wwk-show-ep10-too-quiet.jpg" alt="3D cartoon scene: Ziggy the little raccoon struggles quietly at the water line of an indoor pool, his mouth at the water and his arms pressing down" width="1280" height="720" decoding="async" />
               <span class="wwk-play" aria-hidden="true"></span>
             </a>
           </div>
@@ -819,7 +842,7 @@
         <article class="episode-card" id="episode-9">
           <div class="wwk-video">
             <a href="https://www.youtube.com/watch?v=b7Y3XxvX_tg" target="_blank" rel="noopener" data-yt="b7Y3XxvX_tg" data-title="Scout's Super Floaties!: water safety cartoon for kids" data-cta="cartoons-play-ep9" aria-label="Play Scout's Super Floaties!, a 3-minute water safety cartoon for kids">
-              <img src="/assets/images/wwk-show-ep9-scouts-super-floaties.jpg" alt="3D cartoon scene: a yellow floatie slides off the flipper of Scout the penguin in an indoor pool" width="1280" height="720" decoding="async" />
+              <img loading="lazy" src="/assets/images/wwk-show-ep9-scouts-super-floaties.jpg" alt="3D cartoon scene: a yellow floatie slides off the flipper of Scout the penguin in an indoor pool" width="1280" height="720" decoding="async" />
               <span class="wwk-play" aria-hidden="true"></span>
             </a>
           </div>
@@ -833,7 +856,7 @@
         <article class="episode-card" id="episode-8">
           <div class="wwk-video">
             <a href="https://www.youtube.com/watch?v=jRsDW5dPe1M" target="_blank" rel="noopener" data-yt="jRsDW5dPe1M" data-title="The Hot Tub!: water safety cartoon for kids" data-cta="cartoons-play-ep8" aria-label="Play The Hot Tub!, a 3-minute water safety cartoon for kids">
-              <img src="/assets/images/wwk-show-ep8-the-hot-tub.jpg" alt="3D cartoon scene: Scout the penguin, flushed and droopy, in a steaming backyard hot tub while Tilly the rabbit looks worried and Gus the hippo opens his eyes" width="1280" height="720" decoding="async" />
+              <img loading="lazy" src="/assets/images/wwk-show-ep8-the-hot-tub.jpg" alt="3D cartoon scene: Scout the penguin, flushed and droopy, in a steaming backyard hot tub while Tilly the rabbit looks worried and Gus the hippo opens his eyes" width="1280" height="720" decoding="async" />
               <span class="wwk-play" aria-hidden="true"></span>
             </a>
           </div>
@@ -847,7 +870,7 @@
         <article class="episode-card" id="episode-7">
           <div class="wwk-video">
             <a href="https://www.youtube.com/watch?v=9LGap3jcA-I" target="_blank" rel="noopener" data-yt="9LGap3jcA-I" data-title="Bath Time: water safety cartoon for kids" data-cta="cartoons-play-ep7" aria-label="Play Bath Time, a 2-minute water safety cartoon for kids">
-              <img src="/assets/images/wwk-show-ep7-bath-time.jpg" alt="3D cartoon scene: Tilly the rabbit in pink pajamas gasps as little Ziggy the raccoon slips in the bathtub after Gus stepped out to get a towel" width="1280" height="720" decoding="async" />
+              <img loading="lazy" src="/assets/images/wwk-show-ep7-bath-time.jpg" alt="3D cartoon scene: Tilly the rabbit in pink pajamas gasps as little Ziggy the raccoon slips in the bathtub after Gus stepped out to get a towel" width="1280" height="720" decoding="async" />
               <span class="wwk-play" aria-hidden="true"></span>
             </a>
           </div>
@@ -861,7 +884,7 @@
         <article class="episode-card" id="episode-6">
           <div class="wwk-video">
             <a href="https://www.youtube.com/watch?v=9eJzdHqmAQQ" target="_blank" rel="noopener" data-yt="9eJzdHqmAQQ" data-title="After the Rain: water safety cartoon for kids" data-cta="cartoons-play-ep6" aria-label="Play After the Rain, a 2-minute water safety cartoon for kids">
-              <img src="/assets/images/wwk-show-ep6-after-the-rain.jpg" alt="3D cartoon scene: Gus the hippo walks Tilly the rabbit, Scout the penguin and little Ziggy the raccoon in rain coats along a wet park path beside a storm drain" width="1280" height="720" decoding="async">
+              <img loading="lazy" src="/assets/images/wwk-show-ep6-after-the-rain.jpg" alt="3D cartoon scene: Gus the hippo walks Tilly the rabbit, Scout the penguin and little Ziggy the raccoon in rain coats along a wet park path beside a storm drain" width="1280" height="720" decoding="async">
               <span class="wwk-play" aria-hidden="true"></span>
             </a>
           </div>
@@ -875,7 +898,7 @@
         <article class="episode-card" id="episode-5">
           <div class="wwk-video">
             <a href="https://www.youtube.com/watch?v=02zy04zpo4U" target="_blank" rel="noopener" data-yt="02zy04zpo4U" data-title="Bobbing for Apples: water safety cartoon for kids" data-cta="cartoons-play-ep5" aria-label="Play Bobbing for Apples, a 2-minute water safety cartoon for kids">
-              <img src="/assets/images/wwk-show-ep5-bobbing-for-apples.jpg" alt="Cartoon scene: little Ziggy the raccoon stands alone beside a metal tub of water with floating apples in a backyard decorated for Halloween" width="1280" height="720" decoding="async">
+              <img loading="lazy" src="/assets/images/wwk-show-ep5-bobbing-for-apples.jpg" alt="Cartoon scene: little Ziggy the raccoon stands alone beside a metal tub of water with floating apples in a backyard decorated for Halloween" width="1280" height="720" decoding="async">
               <span class="wwk-play" aria-hidden="true"></span>
             </a>
           </div>
@@ -889,7 +912,7 @@
         <article class="episode-card" id="episode-4">
           <div class="wwk-video">
             <a href="https://www.youtube.com/watch?v=eNg545fuI90" target="_blank" rel="noopener" data-yt="eNg545fuI90" data-title="The Pool Is Closed!: water safety cartoon for kids" data-cta="cartoons-play-ep4" aria-label="Play The Pool Is Closed!, a 2-minute water safety cartoon for kids">
-              <img src="/assets/images/wwk-show-ep4-the-pool-is-closed.jpg" alt="Cartoon scene: Gus the hippo holds little Ziggy the raccoon beside a backyard pool closed for winter, with a puddle on the green cover" width="1280" height="720" decoding="async">
+              <img loading="lazy" src="/assets/images/wwk-show-ep4-the-pool-is-closed.jpg" alt="Cartoon scene: Gus the hippo holds little Ziggy the raccoon beside a backyard pool closed for winter, with a puddle on the green cover" width="1280" height="720" decoding="async">
               <span class="wwk-play" aria-hidden="true"></span>
             </a>
           </div>
@@ -903,7 +926,7 @@
         <article class="episode-card" id="episode-3">
           <div class="wwk-video">
             <a href="https://www.youtube.com/watch?v=XX3D12Aa31I" target="_blank" rel="noopener" data-yt="XX3D12Aa31I" data-title="Weekend with Nana Flo: water safety cartoon for kids" data-cta="cartoons-play-ep3" aria-label="Play Weekend with Nana Flo, a 2-minute water safety cartoon for kids">
-              <img src="/assets/images/wwk-show-ep3-weekend-with-nana-flo.jpg" alt="Cartoon scene: Tilly the rabbit in a pink swimsuit walks along the edge of the backyard pool under the words Who's watching?" width="1280" height="720" decoding="async">
+              <img loading="lazy" src="/assets/images/wwk-show-ep3-weekend-with-nana-flo.jpg" alt="Cartoon scene: Tilly the rabbit in a pink swimsuit walks along the edge of the backyard pool under the words Who's watching?" width="1280" height="720" decoding="async">
               <span class="wwk-play" aria-hidden="true"></span>
             </a>
           </div>
@@ -917,7 +940,7 @@
         <article class="episode-card" id="episode-2">
           <div class="wwk-video">
             <a href="https://www.youtube.com/watch?v=m8KZCjGQkEY" target="_blank" rel="noopener" data-yt="m8KZCjGQkEY" data-title="Nana Flo's Thirty Minutes: water safety cartoon for kids" data-cta="cartoons-play-ep2" aria-label="Play Nana Flo's Thirty Minutes, a 2-minute water safety cartoon for kids">
-              <img src="/assets/images/wwk-show-ep2-nana-flos-thirty-minutes.jpg" alt="Cartoon scene: Nana Flo the flamingo holds up a red kitchen timer beside a backyard pool" width="1280" height="720" decoding="async">
+              <img loading="lazy" src="/assets/images/wwk-show-ep2-nana-flos-thirty-minutes.jpg" alt="Cartoon scene: Nana Flo the flamingo holds up a red kitchen timer beside a backyard pool" width="1280" height="720" decoding="async">
               <span class="wwk-play" aria-hidden="true"></span>
             </a>
           </div>
@@ -931,7 +954,7 @@
         <article class="episode-card" id="episode-1">
           <div class="wwk-video">
             <a href="https://www.youtube.com/watch?v=7QhfmW-_EJ0" target="_blank" rel="noopener" data-yt="7QhfmW-_EJ0" data-title="The Bright Swimsuit: water safety cartoon for kids" data-cta="cartoons-play-ep1" aria-label="Play The Bright Swimsuit, a 2-minute water safety cartoon for kids">
-              <img src="/assets/images/wwk-show-ep1-bright-swimsuit.jpg" alt="Cartoon scene: Gus the hippo looks for Tilly the rabbit, whose navy swimsuit blends into the pool water" width="1280" height="720" decoding="async">
+              <img loading="lazy" src="/assets/images/wwk-show-ep1-bright-swimsuit.jpg" alt="Cartoon scene: Gus the hippo looks for Tilly the rabbit, whose navy swimsuit blends into the pool water" width="1280" height="720" decoding="async">
               <span class="wwk-play" aria-hidden="true"></span>
             </a>
           </div>

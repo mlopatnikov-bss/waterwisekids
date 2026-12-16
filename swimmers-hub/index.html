@@ -67,7 +67,49 @@
 <meta name="twitter:title" content="Swimmer's Hub: Stroke Technique, Training &amp; Open-Water Safety">
 <meta name="twitter:description" content="Learn all 4 swimming strokes: which to learn first, how to swim faster without exhaustion, how often to train, and adult learn-to-swim guidance.">
 <meta name="twitter:image" content="https://www.waterwisekids.com/assets/images/waterwisekids-og.png">
-<link rel="stylesheet" href="/assets/css/m-app.css?v=20261009p1" media="(max-width:768px)"><link rel="stylesheet" id="wwk-v4-css" href="/assets/css/wwk-v4.css?v=026care1"><noscript><style>.v4-program-filters{display:none!important}@media(max-width:768px){footer .footer-links{display:flex!important;flex-wrap:wrap;justify-content:center;gap:0 4px;margin:0 0 12px}footer .footer-links a{display:inline-block;min-height:44px;line-height:44px;padding:0 8px}}</style></noscript><script src="/assets/js/wwk-v4.js?v=026care1" defer=""></script></head>
+<link rel="stylesheet" href="/assets/css/m-app.css?v=20261009p1" media="(max-width:768px)"><link rel="stylesheet" id="wwk-v4-css" href="/assets/css/wwk-v4.css?v=026care1"><noscript><style>.v4-program-filters{display:none!important}@media(max-width:768px){footer .footer-links{display:flex!important;flex-wrap:wrap;justify-content:center;gap:0 4px;margin:0 0 12px}footer .footer-links a{display:inline-block;min-height:44px;line-height:44px;padding:0 8px}}</style></noscript><script src="/assets/js/wwk-v4.js?v=026care1" defer=""></script>  <style>
+    @media screen {
+      .page-hero.field-header { position:relative; isolation:isolate; overflow:hidden }
+      .field-header .feature-image { display:block; object-fit:cover }
+      .pillar-card-visual img { width:100%; height:100%; object-fit:cover }
+      .pillar-grid .pillar-card-visual { height:auto; aspect-ratio:16/9; flex-shrink:0 }
+    }
+    @media screen and (min-width:769px) {
+      .page-hero.field-header { background:#07364b; text-align:left; padding-inline:0 }
+      .field-header .feature-image { position:absolute; inset:0 0 0 auto; width:54%; height:100%; z-index:-2 }
+      .field-header::before { content:""; position:absolute; inset:0; background:linear-gradient(90deg,#07364b 46%,transparent 71%); z-index:-1 }
+      .field-header .hero-content,.edu-hero.field-header .container > * { max-width:51%; margin-inline:0 }
+      .page-hero.field-header .hero-sub { color:white; margin-inline:0 }
+    }
+    @media screen and (max-width:768px) {
+      .page-hero.field-header .feature-image { width:100%; height:clamp(74px,21vw,136px); border-radius:10px; margin:0 0 14px }
+    }
+    @media print { .feature-image { display:none } }
+  </style>
+  <style>
+    @media screen {
+      .pace-cards .pillar-card > .pillar-card-visual:not(.art-near):not(:focus-within) { content-visibility:auto }
+    }
+  </style>
+  <script>
+    (function () {
+      if (!window.IntersectionObserver || !window.CSS || !CSS.supports('content-visibility','auto')) return;
+      // Reserve the existing box. Let native lazy loading handle images as they approach.
+      var ahead = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          if (!entry.isIntersecting) return;
+          entry.target.classList.add('art-near');
+          ahead.unobserve(entry.target);
+        });
+      }, {rootMargin:'520px 0px'});
+      document.addEventListener('DOMContentLoaded', function () {
+        var boxes = document.querySelectorAll('.pillar-card > .pillar-card-visual');
+        for (var i = 0; i < boxes.length; i++) ahead.observe(boxes[i]);
+      });
+      document.documentElement.classList.add('pace-cards');
+    })();
+  </script>
+</head>
 <body>
   <!-- Google Tag Manager (noscript) -->
   <noscript style="--v4-original-order: 0;"><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-5DN8B3QT" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
@@ -115,7 +157,7 @@
     </div>
   </nav>
 
-  <section class="page-hero page-hero--hub" style="--v4-original-order: 3;">
+  <section class="page-hero page-hero--hub field-header" style="--v4-original-order: 3;"><img class="feature-image" fetchpriority="high" alt="" width="640" height="177" src="/assets/images/field-notes/lanes640-53cad20e9.webp" srcset="/assets/images/field-notes/lanes640-53cad20e9.webp 640w, /assets/images/field-notes/lanes960-57c890616.webp 960w, /assets/images/field-notes/lanes1456-f36b50fb8.webp 1456w" sizes="(max-width: 768px) 100vw, 54vw">
     <div class="container">
       <div class="hero-content">
         <h1>Swimmer's Hub</h1>
@@ -137,14 +179,7 @@
         <!-- Freestyle -->
         <a href="/swimmers-hub/freestyle-complete-guide.html" class="pillar-card pillar-card--freestyle">
           <div class="pillar-card-visual">
-            <svg aria-hidden="true" focusable="false" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
-              <circle cx="40" cy="20" r="8" fill="rgba(255,255,255,0.9)"></circle>
-              <path d="M20 45 Q30 35 40 40 Q50 45 60 35" stroke="rgba(255,255,255,0.9)" stroke-width="3" fill="none" stroke-linecap="round"></path>
-              <path d="M35 38 L22 28" stroke="rgba(255,255,255,0.9)" stroke-width="3" stroke-linecap="round"></path>
-              <path d="M45 38 L58 25" stroke="rgba(255,255,255,0.9)" stroke-width="3" stroke-linecap="round"></path>
-              <path d="M10 58 Q25 50 40 58 Q55 66 70 58" stroke="rgba(255,255,255,0.4)" stroke-width="2" fill="none"></path>
-              <path d="M10 65 Q25 57 40 65 Q55 73 70 65" stroke="rgba(255,255,255,0.25)" stroke-width="2" fill="none"></path>
-            </svg>
+            <img loading="lazy" decoding="async" alt="" width="416" height="234" src="/assets/images/field-notes/freestyle416-7cb3d15ae.webp" srcset="/assets/images/field-notes/freestyle416-7cb3d15ae.webp 416w, /assets/images/field-notes/freestyle736-b0d40cbc2.webp 736w, /assets/images/field-notes/freestyle920-14e8d4181.webp 920w" sizes="(max-width: 768px) calc(100vw - 42px), (max-width: 1024px) 46vw, 262px">
           </div>
           <div class="pillar-card-body">
             <span class="pillar-card-stroke">Freestyle</span>
@@ -157,14 +192,7 @@
         <!-- Backstroke -->
         <a href="/swimmers-hub/backstroke-complete-guide.html" class="pillar-card pillar-card--backstroke">
           <div class="pillar-card-visual">
-            <svg aria-hidden="true" focusable="false" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
-              <circle cx="40" cy="22" r="8" fill="rgba(255,255,255,0.9)"></circle>
-              <path d="M20 40 Q30 48 40 42 Q50 36 60 44" stroke="rgba(255,255,255,0.9)" stroke-width="3" fill="none" stroke-linecap="round"></path>
-              <path d="M35 40 L20 30" stroke="rgba(255,255,255,0.9)" stroke-width="3" stroke-linecap="round"></path>
-              <path d="M45 40 L60 50" stroke="rgba(255,255,255,0.9)" stroke-width="3" stroke-linecap="round"></path>
-              <path d="M10 58 Q25 50 40 58 Q55 66 70 58" stroke="rgba(255,255,255,0.4)" stroke-width="2" fill="none"></path>
-              <path d="M10 65 Q25 57 40 65 Q55 73 70 65" stroke="rgba(255,255,255,0.25)" stroke-width="2" fill="none"></path>
-            </svg>
+            <img loading="lazy" decoding="async" alt="" width="416" height="234" src="/assets/images/field-notes/backstroke416-3170bf257.webp" srcset="/assets/images/field-notes/backstroke416-3170bf257.webp 416w, /assets/images/field-notes/backstroke736-457771eb2.webp 736w, /assets/images/field-notes/backstroke920-2e6de3730.webp 920w" sizes="(max-width: 768px) calc(100vw - 42px), (max-width: 1024px) 46vw, 262px">
           </div>
           <div class="pillar-card-body">
             <span class="pillar-card-stroke">Backstroke</span>
@@ -177,13 +205,7 @@
         <!-- Breaststroke -->
         <a href="/swimmers-hub/breaststroke-complete-guide.html" class="pillar-card pillar-card--breaststroke">
           <div class="pillar-card-visual">
-            <svg aria-hidden="true" focusable="false" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
-              <circle cx="40" cy="20" r="8" fill="rgba(255,255,255,0.9)"></circle>
-              <path d="M25 40 L40 35 L55 40" stroke="rgba(255,255,255,0.9)" stroke-width="3" fill="none" stroke-linecap="round"></path>
-              <path d="M30 52 Q35 48 40 52 Q45 48 50 52" stroke="rgba(255,255,255,0.9)" stroke-width="3" fill="none" stroke-linecap="round"></path>
-              <path d="M10 62 Q25 54 40 62 Q55 70 70 62" stroke="rgba(255,255,255,0.4)" stroke-width="2" fill="none"></path>
-              <path d="M10 69 Q25 61 40 69 Q55 77 70 69" stroke="rgba(255,255,255,0.25)" stroke-width="2" fill="none"></path>
-            </svg>
+            <img loading="lazy" decoding="async" alt="" width="416" height="234" src="/assets/images/field-notes/breaststroke416-bb053ed0b.webp" srcset="/assets/images/field-notes/breaststroke416-bb053ed0b.webp 416w, /assets/images/field-notes/breaststroke736-0ccf2176c.webp 736w, /assets/images/field-notes/breaststroke920-ccfe3cd63.webp 920w" sizes="(max-width: 768px) calc(100vw - 42px), (max-width: 1024px) 46vw, 262px">
           </div>
           <div class="pillar-card-body">
             <span class="pillar-card-stroke">Breaststroke</span>
@@ -196,13 +218,7 @@
         <!-- Butterfly -->
         <a href="/swimmers-hub/butterfly-complete-guide.html" class="pillar-card pillar-card--butterfly">
           <div class="pillar-card-visual">
-            <svg aria-hidden="true" focusable="false" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
-              <circle cx="40" cy="18" r="8" fill="rgba(255,255,255,0.9)"></circle>
-              <path d="M18 38 L40 32 L62 38" stroke="rgba(255,255,255,0.9)" stroke-width="3" fill="none" stroke-linecap="round"></path>
-              <path d="M28 50 Q34 44 40 50 Q46 44 52 50" stroke="rgba(255,255,255,0.9)" stroke-width="3" fill="none" stroke-linecap="round"></path>
-              <path d="M10 60 Q25 52 40 60 Q55 68 70 60" stroke="rgba(255,255,255,0.4)" stroke-width="2" fill="none"></path>
-              <path d="M10 67 Q25 59 40 67 Q55 75 70 67" stroke="rgba(255,255,255,0.25)" stroke-width="2" fill="none"></path>
-            </svg>
+            <img loading="lazy" decoding="async" alt="" width="416" height="234" src="/assets/images/field-notes/butterfly416-36aec3d67.webp" srcset="/assets/images/field-notes/butterfly416-36aec3d67.webp 416w, /assets/images/field-notes/butterfly736-60a6f8bd6.webp 736w, /assets/images/field-notes/butterfly920-aa7e93563.webp 920w" sizes="(max-width: 768px) calc(100vw - 42px), (max-width: 1024px) 46vw, 262px">
           </div>
           <div class="pillar-card-body">
             <span class="pillar-card-stroke">Butterfly</span>
