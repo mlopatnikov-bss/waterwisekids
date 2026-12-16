@@ -1,0 +1,40 @@
+@media screen {
+[data-wwk-scene] { position:relative; isolation:isolate; overflow:hidden }
+[data-wwk-scene] > img.wwk-scene { display:block; object-fit:cover; object-position:57% center; max-width:none }
+[data-wwk-scene]::after { display:none!important }
+[data-wwk-scene] .hero-content,[data-wwk-scene] > div:first-of-type { box-sizing:border-box }
+}
+@media screen and (min-width:769px) {
+html body [data-wwk-scene] { background:#07364b!important; padding:clamp(34px,3.3vw,60px) max(4vw,calc((100vw - 1112px)/2))!important; text-align:left!important; display:block!important; min-height:0!important }
+[data-wwk-scene] > img.wwk-scene { position:absolute; inset:0 0 0 auto; height:100%; width:52%; z-index:-2 }
+html body [data-wwk-scene]::before { content:""; position:absolute; inset:0; width:auto;height:auto; opacity:1; transform:none; background:linear-gradient(90deg,#07364b 48%,transparent 69%)!important; z-index:-1; pointer-events:none }
+html body [data-wwk-scene] > div:first-of-type { width:50%!important; max-width:50%!important; padding:0!important; margin:0!important; text-align:left!important }
+html body [data-wwk-scene] .hero-content,html body [data-wwk-scene] p { max-width:none; margin-inline:0; text-align:left }
+html body [data-wwk-scene] h1 { font-size:clamp(1.85rem,2.65vw,2.6rem)!important; line-height:1.13; text-align:left; color:white!important; text-wrap:balance; letter-spacing:-.025em }
+html body [data-wwk-scene] p { color:#edf9fc!important; text-wrap:pretty }
+html body [data-wwk-scene] .hero-ctas,html body [data-wwk-scene] .stats-bar { justify-content:flex-start;flex-wrap:wrap }
+html body [data-wwk-scene=school-search] > div:first-of-type { width:100%!important; max-width:100%!important }
+html body [data-wwk-scene=school-search] h1 { max-width:51% }
+html body [data-wwk-scene=school-search] .hero-search-grid { text-align:center }
+}
+@media screen and (max-width:768px) {
+html body [data-wwk-scene] > img.wwk-scene { display:block; width:100%; height:clamp(76px,22vw,151px); border-radius:10px; margin:0 0 14px }
+html body [data-wwk-scene]::before { display:none!important }
+}
+@media print { .wwk-scene {display:none!important} }
+@media screen {
+[data-wwk-scene=lighthouse] > img.wwk-scene { object-position:70% 0 }
+[data-wwk-scene=duck] > img.wwk-scene { object-position:50% 30% }
+[data-wwk-scene=ring] > img.wwk-scene { object-position:68% center }
+[data-wwk-scene=boat] > img.wwk-scene { object-position:60% 22% }
+}
+@media screen and (max-width:768px) {
+html body [data-wwk-scene=adult],html body [data-wwk-scene=school-search] { background:#fff!important; padding:12px 20px 8px!important; text-align:left!important }
+html body [data-wwk-scene=adult] h1,html body [data-wwk-scene=school-search] h1 { color:#181818!important;font-size:1.6rem!important;line-height:1.17!important;margin-bottom:12px!important }
+html body [data-wwk-scene=adult] p { color:#414141!important; font-size:1rem!important }
+}
+@media screen and (min-width:769px) {
+html body [data-wwk-scene=whistle] .stats-bar { grid-template-columns:repeat(2,minmax(0,1fr));padding:1rem;gap:1rem;margin-top:1.4rem }
+html body [data-wwk-scene=whistle] .stat { min-width:0 }
+html body [data-wwk-scene=whistle] .stat-value { font-size:clamp(1.25rem,2vw,1.8rem);line-height:1.2 }
+}

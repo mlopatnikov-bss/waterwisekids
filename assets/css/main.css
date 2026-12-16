@@ -745,3 +745,14 @@ ul.wwk-navlist > li > a.pool-state-link{display:block !important;align-items:nor
 html[data-v4-static] .v4-program-filters .v4-chip[aria-pressed="true"]{color:#fff !important;border-color:#0369a1;}}
 :where(.sidebar-box) > :where(ul:not([style*="list-style"])),
 :where(.school-card details) > :where(ul:not([class])){margin-left:1.4em;}
+
+/* The independently published jobs board also uses this stylesheet. */
+@media screen and (min-width:769px){
+ html[data-jobs-mobile] body section.page-hero{background:#07364b!important;text-align:left;isolation:isolate;position:relative}
+ html[data-jobs-mobile] body section.page-hero::before{content:"";position:absolute;inset:0 0 0 auto;width:52%;background:linear-gradient(90deg,#07364b,transparent 45%),url("/assets/images/sections/tower-1012-3196fc317.webp") 65% center/cover no-repeat;z-index:-1}
+ html[data-jobs-mobile] body section.page-hero .hero-content{max-width:1112px;margin:auto}
+ html[data-jobs-mobile] body section.page-hero .hero-content>*{max-width:49%;margin-inline:0}
+}
+@media screen and (max-width:768px){
+ html[data-jobs-mobile] body section.page-hero::before{content:"";display:block;position:static;background:url("/assets/images/sections/tower-764-72bdbf3fe.webp") center/cover no-repeat;width:100%;height:clamp(76px,22vw,151px);border-radius:10px;margin-bottom:14px}
+}
