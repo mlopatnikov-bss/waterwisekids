@@ -104,6 +104,17 @@
   </script>
   <link rel="stylesheet" href="/assets/css/main.css?v=20261013navflow2">
   <link rel="stylesheet" href="/assets/css/education-hub.css?v=20260924m">
+  <style>
+    /* Keep the whole scene visible when filters expand one or two illustrated guides. */
+    #articlesGrid .illustrated-guide { container: guide / inline-size; }
+    @container guide (min-width: 365px) {
+      #articlesGrid .illustrated-guide .article-card-image { height: auto !important; aspect-ratio: 16 / 9; }
+    }
+    @container guide (min-width: 620px) {
+      #articlesGrid .illustrated-guide .article-card-image { float: left; width: 45%; }
+      #articlesGrid .illustrated-guide .article-card-body { margin-left: 45%; padding: 18px !important; }
+    }
+  </style>
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Water Safety Education: The Skills and Layers That Prevent Drowning">
 <meta name="twitter:description" content="Browse our full water safety library for kids - the 5 competency skills, the layers that prevent drowning, and free guides, checklists and printables by age.">
@@ -279,8 +290,8 @@
       <h2 class="section-title">Featured Guides</h2>
       <div class="articles-grid" id="articlesGrid">
         <!-- NEW 2026-11-27: Winter Getaway Water Safety Checklist for Families -->
-        <a href="/education/winter-getaway-water-safety-checklist.html" class="article-card">
-          <div class="article-card-image"><img src="/assets/images/cards/winter-getaway-water-safety-checklist.svg" alt="Illustration: a suitcase beside a palm tree, a pool, a beach flag and a checklist" width="600" height="360" decoding="async" loading="lazy"></div>
+        <a href="/education/winter-getaway-water-safety-checklist.html" class="article-card illustrated-guide">
+          <div class="article-card-image"><img src="/assets/images/cards/winter-getaway-water-safety-checklist-800-d2f9e2c4.webp" srcset="/assets/images/cards/winter-getaway-water-safety-checklist-480-45f37214.webp 480w, /assets/images/cards/winter-getaway-water-safety-checklist-800-d2f9e2c4.webp 800w" sizes="auto, (max-width: 660px) 94vw, (max-width: 1024px) 46vw, 360px" alt="An open suitcase holds a checklist, swim goggles, a striped towel and a sun hat." width="800" height="450" decoding="async" loading="lazy"></div>
           <div class="article-card-body">
             <span class="article-card-category">Travel Safety</span>
             <h3 class="article-card-title">Winter Getaway Water Safety Checklist for Families</h3>
@@ -289,8 +300,8 @@
           </div>
         </a>
         <!-- NEW 2026-11-26: First Swim Lesson Picture Story for Kids -->
-        <a href="/education/first-swim-lesson-picture-story.html" class="article-card">
-          <div class="article-card-image"><img src="/assets/images/cards/first-swim-lesson-picture-story.svg" alt="Illustration: an open picture book showing a child beside a pool, with lines of story text" width="600" height="360" decoding="async" loading="lazy"></div>
+        <a href="/education/first-swim-lesson-picture-story.html" class="article-card illustrated-guide">
+          <div class="article-card-image"><img src="/assets/images/cards/first-swim-lesson-picture-story-800-94a84ad1.webp" srcset="/assets/images/cards/first-swim-lesson-picture-story-480-3d9f46d4.webp 480w, /assets/images/cards/first-swim-lesson-picture-story-800-94a84ad1.webp 800w" sizes="auto, (max-width: 660px) 94vw, (max-width: 1024px) 46vw, 360px" alt="A father and daughter read a swimming picture book beside a towel and goggles." width="800" height="450" decoding="async" loading="lazy"></div>
           <div class="article-card-body">
             <span class="article-card-category">Parent Guides</span>
             <h3 class="article-card-title">First Swim Lesson Picture Story for Kids</h3>
@@ -309,8 +320,8 @@
           </div>
         </a>
         <!-- NEW 2026-11-24: Swim Lesson Vision Plan for Kids Who Wear Glasses -->
-        <a href="/education/swim-lesson-glasses-vision-plan.html" class="article-card">
-          <div class="article-card-image"><img src="/assets/images/cards/swim-lesson-glasses-vision-plan.svg" alt="Illustration: a pair of eyeglasses in an open case beside prescription swim goggles and a pool" width="600" height="360" decoding="async" loading="lazy"></div>
+        <a href="/education/swim-lesson-glasses-vision-plan.html" class="article-card illustrated-guide">
+          <div class="article-card-image"><img src="/assets/images/cards/swim-lesson-glasses-vision-plan-800-435c82b6.webp" srcset="/assets/images/cards/swim-lesson-glasses-vision-plan-480-15beb833.webp 480w, /assets/images/cards/swim-lesson-glasses-vision-plan-800-435c82b6.webp 800w" sizes="auto, (max-width: 660px) 94vw, (max-width: 1024px) 46vw, 360px" alt="A boy wearing glasses examines swim goggles with his mother." width="800" height="450" decoding="async" loading="lazy"></div>
           <div class="article-card-body">
             <span class="article-card-category">Parent Guides</span>
             <h3 class="article-card-title">Swim Lesson Vision Plan for Kids Who Wear Glasses</h3>
@@ -1812,8 +1823,8 @@
         </a>
 
         <!-- NEW 2026-06-17: Beach Day Safety Checklist (Free Printable) -->
-        <a href="/education/beach-day-safety-checklist.html" class="article-card">
-          <div class="article-card-image"><img src="/assets/images/cards/beach-day-safety-checklist.jpg" alt="Cartoon illustration: Beach Day Safety Checklist for Families" width="600" height="360" decoding="async" loading="lazy"></div>
+        <a href="/education/beach-day-safety-checklist.html" class="article-card illustrated-guide">
+          <div class="article-card-image"><img src="/assets/images/cards/beach-day-safety-checklist-800-29631cae.webp" srcset="/assets/images/cards/beach-day-safety-checklist-480-985bd82c.webp 480w, /assets/images/cards/beach-day-safety-checklist-800-29631cae.webp 800w" sizes="auto, (max-width: 660px) 94vw, (max-width: 1024px) 46vw, 360px" alt="A mother and child hold hands on dry sand facing a staffed lifeguard tower." width="800" height="450" decoding="async" loading="lazy"></div>
           <div class="article-card-body">
             <span class="article-card-category">Parent Guides</span>
             <h3 class="article-card-title">Beach Day Safety Checklist (Free Printable)</h3>
