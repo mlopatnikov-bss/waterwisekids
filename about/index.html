@@ -286,6 +286,32 @@
 }
 </script>
 <link rel="stylesheet" href="/assets/css/m-app.css?v=20261009p1" media="(max-width:768px)"><link rel="stylesheet" id="wwk-v4-css" href="/assets/css/wwk-v4.css?v=026care1"><noscript><style>.v4-program-filters{display:none!important}@media(max-width:768px){footer .footer-links{display:flex!important;flex-wrap:wrap;justify-content:center;gap:0 4px;margin:0 0 12px}footer .footer-links a{display:inline-block;min-height:44px;line-height:44px;padding:0 8px}}</style></noscript><script src="/assets/js/wwk-v4.js?v=026care1" defer=""></script>  <link rel="stylesheet" href="/assets/css/section-photo-1ba23c854.css">
+  <style>
+    .wwk-panel { display:block; position:relative; flex:none; overflow:hidden; background:#e3f1f3; border-radius:12px 12px 0 0; margin:calc(-1 * var(--art-pad,2rem)) calc(-1 * var(--art-pad,2rem)) 1.2rem; }
+    .wwk-panel::before { content:""; display:block; padding-top:var(--art-height,56.25%); }
+    .wwk-panel img { display:block; position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
+    @media screen { .defer-panel-art .wwk-panel:not(.panel-ready) img { display:none; } }
+    @media print { .wwk-panel { display:none; } }
+    .panel-about { --art-height:44.44%; }
+    @media(max-width:768px) { .panel-about { --art-pad:20px; border-radius:15px 15px 0 0; } }
+  </style>
+  <script>
+    (function () {
+      if (!window.IntersectionObserver) return;
+      // Reserve the frame and let native lazy loading handle nearby artwork.
+      var observer = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          if (!entry.isIntersecting) return;
+          entry.target.classList.add('panel-ready');
+          observer.unobserve(entry.target);
+        });
+      }, {rootMargin:'230px 0px'});
+      document.addEventListener('DOMContentLoaded', function () {
+        document.querySelectorAll('.wwk-panel').forEach(function (box) { observer.observe(box); });
+      });
+      document.documentElement.classList.add('defer-panel-art');
+    })();
+  </script>
 </head>
 <body>
   <!-- Google Tag Manager (noscript) -->
@@ -357,17 +383,17 @@
       <h2>What We Offer</h2>
       <div class="offer-cards">
         <div class="offer-card">
-          <div class="offer-card-icon"><svg class="wwk-mark" role="img" aria-label="Education" focusable="false" width="48" height="48" viewBox="0 0 48 48" style="vertical-align:middle;flex:none"><circle cx="24" cy="24" r="23" fill="#def5f1"></circle><circle cx="31" cy="16" r="9" fill="#ffca70"></circle><path d="M24 16Q17 11 8 13V35Q17 33 24 38Q31 33 40 35V13Q31 11 24 16V38 M13 20L19 21M13 25L19 26M29 21L35 20M29 26L35 25" stroke="#08465a" fill="none" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"></path></svg></div>
+          <span class="wwk-panel panel-about"><picture><source type="image/avif" srcset="/assets/images/panels/book-480-15a417f061.avif 480w, /assets/images/panels/book-764-cfc70c275d.avif 764w" sizes="(max-width: 768px) calc(100vw - 40px), 352px"><img src="/assets/images/sections/book-480-68c5dde63.webp" srcset="/assets/images/sections/book-480-68c5dde63.webp 480w, /assets/images/sections/book-764-5b37dd5bd.webp 764w" sizes="(max-width: 768px) calc(100vw - 40px), 352px" width="480" height="173" alt="" loading="lazy" decoding="async" fetchpriority="low"></picture></span>
           <h3>Hundreds of Free Water Safety Guides</h3>
           <p>In-depth articles covering <a href="/education/drowning-prevention-guide.html">drowning prevention</a>, <a href="/education/pool-safety-rules.html">pool safety</a>, <a href="/education/first-swim-lesson.html">first swim lessons</a>, <a href="/education/vacation-water-safety.html">vacation water safety</a>, <a href="/education/water-safety-special-needs.html">special needs</a>, and more — with new guides publishing regularly.</p>
         </div>
         <div class="offer-card">
-          <div class="offer-card-icon"><svg class="wwk-mark" role="img" aria-label="Find Lessons" focusable="false" width="48" height="48" viewBox="0 0 48 48" style="vertical-align:middle;flex:none"><circle cx="24" cy="24" r="23" fill="#def5f1"></circle><circle cx="31" cy="16" r="9" fill="#ffca70"></circle><path d="M24 39C19 32 12 26 12 19A12 12 0 1 1 36 19Q36 27 24 39Z M29 19A5 5 0 1 1 19 19A5 5 0 1 1 29 19Z" stroke="#08465a" fill="none" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"></path></svg></div>
+          <span class="wwk-panel panel-about"><picture><source type="image/avif" srcset="/assets/images/panels/boards-480-a3ed7a91e0.avif 480w, /assets/images/panels/boards-764-0929bcbc74.avif 764w" sizes="(max-width: 768px) calc(100vw - 40px), 352px"><img src="/assets/images/sections/boards-480-3a66c807c.webp" srcset="/assets/images/sections/boards-480-3a66c807c.webp 480w, /assets/images/sections/boards-764-9c34552d4.webp 764w" sizes="(max-width: 768px) calc(100vw - 40px), 352px" width="480" height="173" alt="" loading="lazy" decoding="async" fetchpriority="low"></picture></span>
           <h3>Find Swim Lesson Options</h3>
           <p>A <a href="/swim-lessons/directory/">nationwide directory</a> of swim programs across all 50 states. We check listed locations against operators' published information; families should confirm qualifications and program details directly.</p>
         </div>
         <div class="offer-card">
-          <div class="offer-card-icon"><svg class="wwk-mark" role="img" aria-label="Partnerships" focusable="false" width="48" height="48" viewBox="0 0 48 48" style="vertical-align:middle;flex:none"><circle cx="24" cy="24" r="23" fill="#def5f1"></circle><circle cx="31" cy="16" r="9" fill="#ffca70"></circle><path d="M7 19L24 9L41 19ZM11 36H37M15 24V31M24 24V31M33 24V31M8 40H40" stroke="#08465a" fill="none" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"></path></svg></div>
+          <span class="wwk-panel panel-about"><picture><source type="image/avif" srcset="/assets/images/panels/coach-480-dc3824b27f.avif 480w, /assets/images/panels/coach-764-f9ec5c9906.avif 764w" sizes="(max-width: 768px) calc(100vw - 40px), 352px"><img src="/assets/images/sections/coach-480-2f0564a91.webp" srcset="/assets/images/sections/coach-480-2f0564a91.webp 480w, /assets/images/sections/coach-764-84be823a1.webp 764w" sizes="(max-width: 768px) calc(100vw - 40px), 352px" width="480" height="173" alt="" loading="lazy" decoding="async" fetchpriority="low"></picture></span>
           <h3>Swim School Partnerships</h3>
           <p>Swim schools can request a standard directory listing or separately labeled promotional placement. <a href="/for-swim-schools/">Learn about listing and disclosure rules</a>.</p>
         </div>

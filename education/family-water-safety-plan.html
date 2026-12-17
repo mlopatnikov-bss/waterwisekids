@@ -174,7 +174,32 @@
   ]
 }
 </script>
-<link rel="stylesheet" href="/assets/css/m-app.css?v=20261009p1" media="(max-width:768px)"><link rel="stylesheet" id="wwk-v4-css" href="/assets/css/wwk-v4.css?v=026care1"><noscript><style>.v4-program-filters{display:none!important}@media(max-width:768px){footer .footer-links{display:flex!important;flex-wrap:wrap;justify-content:center;gap:0 4px;margin:0 0 12px}footer .footer-links a{display:inline-block;min-height:44px;line-height:44px;padding:0 8px}}</style></noscript><script src="/assets/js/wwk-v4.js?v=026care1" defer=""></script></head>
+<link rel="stylesheet" href="/assets/css/m-app.css?v=20261009p1" media="(max-width:768px)"><link rel="stylesheet" id="wwk-v4-css" href="/assets/css/wwk-v4.css?v=026care1"><noscript><style>.v4-program-filters{display:none!important}@media(max-width:768px){footer .footer-links{display:flex!important;flex-wrap:wrap;justify-content:center;gap:0 4px;margin:0 0 12px}footer .footer-links a{display:inline-block;min-height:44px;line-height:44px;padding:0 8px}}</style></noscript><script src="/assets/js/wwk-v4.js?v=026care1" defer=""></script>  <style>
+    .wwk-panel { display:block; position:relative; flex:none; overflow:hidden; background:#e3f1f3; border-radius:12px 12px 0 0; margin:calc(-1 * var(--art-pad,2rem)) calc(-1 * var(--art-pad,2rem)) 1.2rem; }
+    .wwk-panel::before { content:""; display:block; padding-top:var(--art-height,56.25%); }
+    .wwk-panel img { display:block; position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
+    @media screen { .defer-panel-art .wwk-panel:not(.panel-ready) img { display:none; } }
+    @media print { .wwk-panel { display:none; } }
+    .panel-related { --art-pad:0px; margin-bottom:12px; border-radius:8px; --art-height:43%; }
+  </style>
+  <script>
+    (function () {
+      if (!window.IntersectionObserver) return;
+      // Reserve the frame and let native lazy loading handle nearby artwork.
+      var observer = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          if (!entry.isIntersecting) return;
+          entry.target.classList.add('panel-ready');
+          observer.unobserve(entry.target);
+        });
+      }, {rootMargin:'230px 0px'});
+      document.addEventListener('DOMContentLoaded', function () {
+        document.querySelectorAll('.wwk-panel').forEach(function (box) { observer.observe(box); });
+      });
+      document.documentElement.classList.add('defer-panel-art');
+    })();
+  </script>
+</head>
 <body>
   <!-- Google Tag Manager (noscript) -->
   <noscript style="--v4-original-order: 0;"><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-5DN8B3QT" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
@@ -604,7 +629,7 @@
                 <span class="related-card-link">Read Article →</span>
               </a>
               <a href="/education/pool-safety-rules-printable.html" class="related-card">
-                <div class="related-card-title">🖨️ Your Free Pool Safety Rules Poster Is Ready</div>
+                <span class="wwk-panel panel-related"><picture><source type="image/avif" srcset="/assets/images/panels/pool-safety-rules-352-fc0edec0a5.avif 352w" sizes="230px"><img src="/assets/images/cards/pool-safety-rules-352-f1fd4530.webp" width="352" height="198" alt="" loading="lazy" decoding="async" fetchpriority="low"></picture></span><div class="related-card-title">Your Free Pool Safety Rules Poster Is Ready</div>
                 <span class="related-card-link">Read Article →</span>
               </a>
               <a href="/education/summer-safety-checklist-printable.html" class="related-card">

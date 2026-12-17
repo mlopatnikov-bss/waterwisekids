@@ -53,6 +53,33 @@
   }
 </script>
 <link rel="stylesheet" href="/assets/css/m-app.css?v=20261009p1" media="(max-width:768px)"><link rel="stylesheet" id="wwk-v4-css" href="/assets/css/wwk-v4.css?v=026care1"><noscript><style>.v4-program-filters{display:none!important}@media(max-width:768px){footer .footer-links{display:flex!important;flex-wrap:wrap;justify-content:center;gap:0 4px;margin:0 0 12px}footer .footer-links a{display:inline-block;min-height:44px;line-height:44px;padding:0 8px}}</style></noscript><script src="/assets/js/wwk-v4.js?v=026care1" defer=""></script>  <link rel="stylesheet" href="/assets/css/section-photo-1ba23c854.css">
+  <style>
+    .wwk-panel { display:block; position:relative; flex:none; overflow:hidden; background:#e3f1f3; border-radius:12px 12px 0 0; margin:calc(-1 * var(--art-pad,2rem)) calc(-1 * var(--art-pad,2rem)) 1.2rem; }
+    .wwk-panel::before { content:""; display:block; padding-top:var(--art-height,56.25%); }
+    .wwk-panel img { display:block; position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
+    @media screen { .defer-panel-art .wwk-panel:not(.panel-ready) img { display:none; } }
+    @media print { .wwk-panel { display:none; } }
+    .panel-step { --art-pad:0px; --art-height:46%; border-radius:12px; }
+    .panel-quality { --art-pad:20px; }
+    @media(max-width:680px) { div:has(> div > .panel-step) { grid-template-columns:1fr!important; } }
+  </style>
+  <script>
+    (function () {
+      if (!window.IntersectionObserver) return;
+      // Reserve the frame and let native lazy loading handle nearby artwork.
+      var observer = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          if (!entry.isIntersecting) return;
+          entry.target.classList.add('panel-ready');
+          observer.unobserve(entry.target);
+        });
+      }, {rootMargin:'230px 0px'});
+      document.addEventListener('DOMContentLoaded', function () {
+        document.querySelectorAll('.wwk-panel').forEach(function (box) { observer.observe(box); });
+      });
+      document.documentElement.classList.add('defer-panel-art');
+    })();
+  </script>
 </head>
 <body>
   <!-- Google Tag Manager (noscript) -->
@@ -170,17 +197,17 @@
       <h2 style="text-align: center; margin: 0 0 40px 0; color: #13304a; font-size: 24px; font-weight: 700; font-family: inherit;">How It Works</h2>
       <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px; text-align: center; font-family: inherit;">
         <div>
-          <div style="margin-bottom:16px;"><svg class="wwk-mark" role="img" aria-label="Search" focusable="false" width="64" height="64" viewBox="0 0 48 48" style="vertical-align:middle;flex:none"><circle cx="24" cy="24" r="23" fill="#def5f1"></circle><circle cx="31" cy="16" r="9" fill="#ffca70"></circle><path d="M33 21A12 12 0 1 1 9 21A12 12 0 1 1 33 21ZM30 30L39 39" stroke="#08465a" fill="none" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"></path></svg></div>
+          <span class="wwk-panel panel-step"><picture><img src="/assets/images/sections/map-480-daa6227d9.webp" srcset="/assets/images/sections/map-480-daa6227d9.webp 480w, /assets/images/sections/map-764-7e6bf58c1.webp 764w" sizes="(max-width: 680px) calc(100vw - 40px), (max-width: 1200px) 31vw, 380px" width="480" height="173" alt="" loading="lazy" decoding="async" fetchpriority="low"></picture></span>
           <h3 style="margin: 0 0 12px 0; font-size: 16px; font-weight: 700; color: #0d4d77;">1. Search</h3>
           <p style="margin: 0; font-size: 14px; line-height: 1.6; color: #13304a;">Find swim lessons by location, age group, and program type.</p>
         </div>
         <div>
-          <div style="margin-bottom:16px;"><svg class="wwk-mark" role="img" aria-label="Reviews" focusable="false" width="64" height="64" viewBox="0 0 48 48" style="vertical-align:middle;flex:none"><circle cx="24" cy="24" r="23" fill="#def5f1"></circle><circle cx="31" cy="16" r="9" fill="#ffca70"></circle><path d="M27 24H20L12 30V24H8V10H31V20M23 24V33H30L36 39V33H40V20H31M14 17H24" stroke="#08465a" fill="none" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"></path></svg></div>
+          <span class="wwk-panel panel-step"><picture><source type="image/avif" srcset="/assets/images/panels/swim-school-comparison-worksheet-352-c47e4c8755.avif 352w, /assets/images/panels/swim-school-comparison-worksheet-480-1d23e5c75d.avif 480w, /assets/images/panels/swim-school-comparison-worksheet-800-037b63c821.avif 800w" sizes="(max-width: 680px) calc(100vw - 40px), (max-width: 1200px) 31vw, 380px"><img src="/assets/images/cards/swim-school-comparison-worksheet-352-e8e178e4.webp" srcset="/assets/images/cards/swim-school-comparison-worksheet-352-e8e178e4.webp 352w, /assets/images/cards/swim-school-comparison-worksheet-480-044246f9.webp 480w, /assets/images/cards/swim-school-comparison-worksheet-800-1ff01c61.webp 800w" sizes="(max-width: 680px) calc(100vw - 40px), (max-width: 1200px) 31vw, 380px" width="352" height="198" alt="" loading="lazy" decoding="async" fetchpriority="low"></picture></span>
           <h3 style="margin: 0 0 12px 0; font-size: 16px; font-weight: 700; color: #0d4d77;">2. Compare Programs</h3>
           <p style="margin: 0; font-size: 14px; line-height: 1.6; color: #13304a;">Compare credentials, class ratios, pool conditions, and policies.</p>
         </div>
         <div>
-          <div style="margin-bottom:16px;"><svg class="wwk-mark" role="img" aria-label="Book and rate" focusable="false" width="64" height="64" viewBox="0 0 48 48" style="vertical-align:middle;flex:none"><circle cx="24" cy="24" r="23" fill="#def5f1"></circle><circle cx="31" cy="16" r="9" fill="#ffca70"></circle><path d="M10 14H38V37H10ZM10 21H38M17 10V17M31 10V17M18 28L22 32L29 25" stroke="#08465a" fill="none" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"></path></svg></div>
+          <span class="wwk-panel panel-step"><picture><source type="image/avif" srcset="/assets/images/panels/swim-school-pool-tour-checklist-352-876f32a031.avif 352w, /assets/images/panels/swim-school-pool-tour-checklist-480-bca96cdee9.avif 480w, /assets/images/panels/swim-school-pool-tour-checklist-800-5f53a06523.avif 800w" sizes="(max-width: 680px) calc(100vw - 40px), (max-width: 1200px) 31vw, 380px"><img src="/assets/images/cards/swim-school-pool-tour-checklist-352-58262766.webp" srcset="/assets/images/cards/swim-school-pool-tour-checklist-352-58262766.webp 352w, /assets/images/cards/swim-school-pool-tour-checklist-480-d5e3d00b.webp 480w, /assets/images/cards/swim-school-pool-tour-checklist-800-d88587c0.webp 800w" sizes="(max-width: 680px) calc(100vw - 40px), (max-width: 1200px) 31vw, 380px" width="352" height="198" alt="" loading="lazy" decoding="async" fetchpriority="low"></picture></span>
           <h3 style="margin: 0 0 12px 0; font-size: 16px; font-weight: 700; color: #0d4d77;">3. Verify Directly</h3>
           <p style="margin: 0; font-size: 14px; line-height: 1.6; color: #13304a;">Visit or call before enrolling to confirm the details that matter to your family.</p>
         </div>
@@ -270,27 +297,27 @@
       <h2 style="text-align: center; margin: 0 0 32px 0; color: #13304a; font-size: 24px; font-weight: 700; font-family: inherit;">What Makes a 5-Star Swim School?</h2>
       <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr)); gap: 20px;">
         <div style="background: #f4f8fb; padding: 20px; border-radius: 12px; font-family: inherit;">
-          <div style="font-size: 32px; margin-bottom: 12px;"><svg class="wwk-mark" aria-hidden="true" focusable="false" width="1.22em" height="1.22em" viewBox="0 0 48 48" style="vertical-align:middle;flex:none"><circle cx="24" cy="24" r="23" fill="#def5f1"></circle><circle cx="31" cy="16" r="9" fill="#ffca70"></circle><path d="M19 22L11 8H20L25 17M29 22L37 8H28L22 20 M34 30A10 10 0 1 1 14 30A10 10 0 1 1 34 30ZM20 30L23 33L28 27" stroke="#08465a" fill="none" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"></path></svg></div>
+          <span class="wwk-panel panel-quality"><picture><source type="image/avif" srcset="/assets/images/panels/swim-instructor-certifications-decoded-352-51ed3576ff.avif 352w, /assets/images/panels/swim-instructor-certifications-decoded-480-c0b63f43c6.avif 480w, /assets/images/panels/swim-instructor-certifications-decoded-800-ec2e0cf2bc.avif 800w" sizes="(max-width: 539px) calc(100vw - 40px), (max-width: 799px) calc(50vw - 30px), 340px"><img src="/assets/images/cards/swim-instructor-certifications-decoded-352-b75ebdcc.webp" srcset="/assets/images/cards/swim-instructor-certifications-decoded-352-b75ebdcc.webp 352w, /assets/images/cards/swim-instructor-certifications-decoded-480-8ff28da6.webp 480w, /assets/images/cards/swim-instructor-certifications-decoded-800-5936cc10.webp 800w" sizes="(max-width: 539px) calc(100vw - 40px), (max-width: 799px) calc(50vw - 30px), 340px" width="352" height="198" alt="" loading="lazy" decoding="async" fetchpriority="low"></picture></span>
           <h3 style="margin: 0 0 8px 0; font-size: 16px; font-weight: 700; color: #0d4d77;">Certified Instructors</h3>
           <p style="margin: 0; font-size: 13px; color: #13304a;">Red Cross, YMCA, or other recognized certifications.</p>
         </div>
         <div style="background: #f4f8fb; padding: 20px; border-radius: 12px; font-family: inherit;">
-          <div style="font-size: 32px; margin-bottom: 12px;"><svg class="wwk-mark" aria-hidden="true" focusable="false" width="1.22em" height="1.22em" viewBox="0 0 48 48" style="vertical-align:middle;flex:none"><circle cx="24" cy="24" r="23" fill="#def5f1"></circle><circle cx="31" cy="16" r="9" fill="#ffca70"></circle><path d="M10 16L16 15A7 7 0 1 1 25 23Q31 26 38 21Q42 36 26 37Q8 37 14 25L17 21L10 18Z M20 15h.3M24 29Q29 32 33 28" stroke="#08465a" fill="none" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"></path></svg></div>
+          <span class="wwk-panel panel-quality"><picture><source type="image/avif" srcset="/assets/images/panels/swim-lesson-format-decision-worksheet-352-c184c4a0d9.avif 352w, /assets/images/panels/swim-lesson-format-decision-worksheet-480-287b1e2e4b.avif 480w, /assets/images/panels/swim-lesson-format-decision-worksheet-800-dca9baae31.avif 800w" sizes="(max-width: 539px) calc(100vw - 40px), (max-width: 799px) calc(50vw - 30px), 340px"><img src="/assets/images/cards/swim-lesson-format-decision-worksheet-352-f882671a.webp" srcset="/assets/images/cards/swim-lesson-format-decision-worksheet-352-f882671a.webp 352w, /assets/images/cards/swim-lesson-format-decision-worksheet-480-273de884.webp 480w, /assets/images/cards/swim-lesson-format-decision-worksheet-800-fadd1d87.webp 800w" sizes="(max-width: 539px) calc(100vw - 40px), (max-width: 799px) calc(50vw - 30px), 340px" width="352" height="198" alt="" loading="lazy" decoding="async" fetchpriority="low"></picture></span>
           <h3 style="margin: 0 0 8px 0; font-size: 16px; font-weight: 700; color: #0d4d77;">Small Class Sizes</h3>
           <p style="margin: 0; font-size: 13px; color: #13304a;">Individual attention for each swimmer's needs.</p>
         </div>
         <div style="background: #f4f8fb; padding: 20px; border-radius: 12px; font-family: inherit;">
-          <div style="font-size: 32px; margin-bottom: 12px;"><svg class="wwk-mark" aria-hidden="true" focusable="false" width="1.22em" height="1.22em" viewBox="0 0 48 48" style="vertical-align:middle;flex:none"><circle cx="24" cy="24" r="23" fill="#def5f1"></circle><circle cx="31" cy="16" r="9" fill="#ffca70"></circle><path d="M20 26V12A4 4 0 0 1 28 12V26A8 8 0 1 1 20 26ZM24 33V19M33 14H37M33 21H35" stroke="#08465a" fill="none" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"></path></svg></div>
+          <span class="wwk-panel panel-quality"><picture><source type="image/avif" srcset="/assets/images/panels/warm-water-swim-lessons-352-ba67417b20.avif 352w, /assets/images/panels/warm-water-swim-lessons-480-8567ac21fc.avif 480w, /assets/images/panels/warm-water-swim-lessons-800-5d34e52c36.avif 800w" sizes="(max-width: 539px) calc(100vw - 40px), (max-width: 799px) calc(50vw - 30px), 340px"><img src="/assets/images/cards/warm-water-swim-lessons-352-0e371222.webp" srcset="/assets/images/cards/warm-water-swim-lessons-352-0e371222.webp 352w, /assets/images/cards/warm-water-swim-lessons-480-b2e6ce14.webp 480w, /assets/images/cards/warm-water-swim-lessons-800-f34029da.webp 800w" sizes="(max-width: 539px) calc(100vw - 40px), (max-width: 799px) calc(50vw - 30px), 340px" width="352" height="198" alt="" loading="lazy" decoding="async" fetchpriority="low"></picture></span>
           <h3 style="margin: 0 0 8px 0; font-size: 16px; font-weight: 700; color: #0d4d77;">Warm Pools</h3>
           <p style="margin: 0; font-size: 13px; color: #13304a;">Heated water (especially for toddlers).</p>
         </div>
         <div style="background: #f4f8fb; padding: 20px; border-radius: 12px; font-family: inherit;">
-          <div style="font-size: 32px; margin-bottom: 12px;"><svg class="wwk-mark" aria-hidden="true" focusable="false" width="1.22em" height="1.22em" viewBox="0 0 48 48" style="vertical-align:middle;flex:none"><circle cx="24" cy="24" r="23" fill="#def5f1"></circle><circle cx="31" cy="16" r="9" fill="#ffca70"></circle><path d="M24 7Q31 12 38 12V23Q37 33 24 40Q11 33 10 23V12Q17 12 24 7Z M17 23L22 28L31 18" stroke="#08465a" fill="none" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"></path></svg></div>
+          <span class="wwk-panel panel-quality"><picture><source type="image/avif" srcset="/assets/images/panels/drowning-prevention-guide-352-37a8700fd9.avif 352w, /assets/images/panels/drowning-prevention-guide-480-43fe766ffa.avif 480w, /assets/images/panels/drowning-prevention-guide-800-e210e9caf2.avif 800w" sizes="(max-width: 539px) calc(100vw - 40px), (max-width: 799px) calc(50vw - 30px), 340px"><img src="/assets/images/cards/drowning-prevention-guide-352-b9012e77.webp" srcset="/assets/images/cards/drowning-prevention-guide-352-b9012e77.webp 352w, /assets/images/cards/drowning-prevention-guide-480-b1302de7.webp 480w, /assets/images/cards/drowning-prevention-guide-800-f945d766.webp 800w" sizes="(max-width: 539px) calc(100vw - 40px), (max-width: 799px) calc(50vw - 30px), 340px" width="352" height="198" alt="" loading="lazy" decoding="async" fetchpriority="low"></picture></span>
           <h3 style="margin: 0 0 8px 0; font-size: 16px; font-weight: 700; color: #0d4d77;">Safety First</h3>
           <p style="margin: 0; font-size: 13px; color: #13304a;">Strong drowning prevention protocols.</p>
         </div>
         <div style="background: #f4f8fb; padding: 20px; border-radius: 12px; font-family: inherit;">
-          <div style="font-size: 32px; margin-bottom: 12px;"><svg class="wwk-mark" aria-hidden="true" focusable="false" width="1.22em" height="1.22em" viewBox="0 0 48 48" style="vertical-align:middle;flex:none"><circle cx="24" cy="24" r="23" fill="#def5f1"></circle><circle cx="31" cy="16" r="9" fill="#ffca70"></circle><path d="M13 9H18L21 17L17 21Q20 28 27 31L31 27L39 30V35Q39 41 31 39Q12 34 9 16Q8 10 13 9Z" stroke="#08465a" fill="none" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"></path></svg></div>
+          <span class="wwk-panel panel-quality"><picture><source type="image/avif" srcset="/assets/images/panels/swim-lesson-substitute-instructor-day-checklist-352-2a5141a586.avif 352w, /assets/images/panels/swim-lesson-substitute-instructor-day-checklist-480-948159dac8.avif 480w, /assets/images/panels/swim-lesson-substitute-instructor-day-checklist-800-b0545f2772.avif 800w" sizes="(max-width: 539px) calc(100vw - 40px), (max-width: 799px) calc(50vw - 30px), 340px"><img src="/assets/images/cards/swim-lesson-substitute-instructor-day-checklist-352-033a4667.webp" srcset="/assets/images/cards/swim-lesson-substitute-instructor-day-checklist-352-033a4667.webp 352w, /assets/images/cards/swim-lesson-substitute-instructor-day-checklist-480-29e2a755.webp 480w, /assets/images/cards/swim-lesson-substitute-instructor-day-checklist-800-1bbb2ee8.webp 800w" sizes="(max-width: 539px) calc(100vw - 40px), (max-width: 799px) calc(50vw - 30px), 340px" width="352" height="198" alt="" loading="lazy" decoding="async" fetchpriority="low"></picture></span>
           <h3 style="margin: 0 0 8px 0; font-size: 16px; font-weight: 700; color: #0d4d77;">Responsive Staff</h3>
           <p style="margin: 0; font-size: 13px; color: #13304a;">Quick answers to parent questions.</p>
         </div>

@@ -105,7 +105,32 @@
 <meta name="twitter:title" content="Swim Bag Checklist: What to Pack for Your Child's Swim Lessons">
 <meta name="twitter:description" content="The complete swim bag packing list for kids' swim lessons — essentials, cold-weather add-ons, and toddler extras. Free printable included.">
 <meta name="twitter:image" content="https://www.waterwisekids.com/assets/images/cards/swim-bag-checklist-share-79f9e9892f.jpg">
-<link rel="stylesheet" href="/assets/css/m-app.css?v=20261009p1" media="(max-width:768px)"><link rel="stylesheet" id="wwk-v4-css" href="/assets/css/wwk-v4.css?v=026care1"><noscript><style>.v4-program-filters{display:none!important}@media(max-width:768px){footer .footer-links{display:flex!important;flex-wrap:wrap;justify-content:center;gap:0 4px;margin:0 0 12px}footer .footer-links a{display:inline-block;min-height:44px;line-height:44px;padding:0 8px}}</style></noscript><script src="/assets/js/wwk-v4.js?v=026care1" defer=""></script></head>
+<link rel="stylesheet" href="/assets/css/m-app.css?v=20261009p1" media="(max-width:768px)"><link rel="stylesheet" id="wwk-v4-css" href="/assets/css/wwk-v4.css?v=026care1"><noscript><style>.v4-program-filters{display:none!important}@media(max-width:768px){footer .footer-links{display:flex!important;flex-wrap:wrap;justify-content:center;gap:0 4px;margin:0 0 12px}footer .footer-links a{display:inline-block;min-height:44px;line-height:44px;padding:0 8px}}</style></noscript><script src="/assets/js/wwk-v4.js?v=026care1" defer=""></script>  <style>
+    .wwk-panel { display:block; position:relative; flex:none; overflow:hidden; background:#e3f1f3; border-radius:12px 12px 0 0; margin:calc(-1 * var(--art-pad,2rem)) calc(-1 * var(--art-pad,2rem)) 1.2rem; }
+    .wwk-panel::before { content:""; display:block; padding-top:var(--art-height,56.25%); }
+    .wwk-panel img { display:block; position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
+    @media screen { .defer-panel-art .wwk-panel:not(.panel-ready) img { display:none; } }
+    @media print { .wwk-panel { display:none; } }
+    body a[data-cta^="swim-bag-related-"], body a[data-cta^="wsm-related-"] { display:block!important; } .panel-more { --art-pad:16px; --art-height:50%; border-radius:9px 9px 0 0; margin-bottom:14px; }
+  </style>
+  <script>
+    (function () {
+      if (!window.IntersectionObserver) return;
+      // Reserve the frame and let native lazy loading handle nearby artwork.
+      var observer = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          if (!entry.isIntersecting) return;
+          entry.target.classList.add('panel-ready');
+          observer.unobserve(entry.target);
+        });
+      }, {rootMargin:'230px 0px'});
+      document.addEventListener('DOMContentLoaded', function () {
+        document.querySelectorAll('.wwk-panel').forEach(function (box) { observer.observe(box); });
+      });
+      document.documentElement.classList.add('defer-panel-art');
+    })();
+  </script>
+</head>
 <body>
   <!-- Google Tag Manager (noscript) -->
   <noscript style="--v4-original-order: 0;"><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-5DN8B3QT" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
@@ -329,31 +354,31 @@
     <h2 style="font-size: 1.2rem; font-weight: 700; color: #075985; margin-bottom: 1.25rem;">Related Swim Lesson Resources</h2>
     <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(min(240px, 100%), 1fr)); gap: 16px;">
       <a href="/education/first-swim-lesson-checklist.html" style="display: block; padding: 16px; border: 1px solid #e0f2fe; border-radius: 10px; text-decoration: none; color: #1f2937; background: #f0f9ff;" data-cta="swim-bag-related-first-lesson">
-        <div style="font-weight: 700; color: #075985; margin-bottom: 4px;">🏊 First Swim Lesson Checklist</div>
+        <span class="wwk-panel panel-more"><picture><source type="image/avif" srcset="/assets/images/panels/first-swim-lesson-checklist-352-e7c3f0370d.avif 352w, /assets/images/panels/first-swim-lesson-checklist-480-7b2bcdab19.avif 480w, /assets/images/panels/first-swim-lesson-checklist-800-d929aeff78.avif 800w" sizes="(max-width: 544px) calc(100vw - 48px), (max-width: 800px) calc(50vw - 32px), 300px"><img src="/assets/images/cards/first-swim-lesson-checklist-352-2296693e.webp" srcset="/assets/images/cards/first-swim-lesson-checklist-352-2296693e.webp 352w, /assets/images/cards/first-swim-lesson-checklist-480-3ab10f64.webp 480w, /assets/images/cards/first-swim-lesson-checklist-800-5704b90c.webp 800w" sizes="(max-width: 544px) calc(100vw - 48px), (max-width: 800px) calc(50vw - 32px), 300px" width="352" height="198" alt="" loading="lazy" decoding="async" fetchpriority="low"></picture></span><div style="font-weight: 700; color: #075985; margin-bottom: 4px;">First Swim Lesson Checklist</div>
         <div style="font-size: 0.88rem; color: #475569;">Everything a first-timer needs to feel calm and ready on day one.</div>
       </a>
       <a href="/education/swim-lesson-readiness-checklist.html" style="display: block; padding: 16px; border: 1px solid #e0f2fe; border-radius: 10px; text-decoration: none; color: #1f2937; background: #f0f9ff;" data-cta="swim-bag-related-readiness">
-        <div style="font-weight: 700; color: #075985; margin-bottom: 4px;">✅ Swim Lesson Readiness Checklist</div>
+        <span class="wwk-panel panel-more"><picture><source type="image/avif" srcset="/assets/images/panels/swim-lesson-readiness-checklist-352-5a85af42fb.avif 352w, /assets/images/panels/swim-lesson-readiness-checklist-480-48d94204c3.avif 480w, /assets/images/panels/swim-lesson-readiness-checklist-800-113dcf5604.avif 800w" sizes="(max-width: 544px) calc(100vw - 48px), (max-width: 800px) calc(50vw - 32px), 300px"><img src="/assets/images/cards/swim-lesson-readiness-checklist-352-20452778.webp" srcset="/assets/images/cards/swim-lesson-readiness-checklist-352-20452778.webp 352w, /assets/images/cards/swim-lesson-readiness-checklist-480-6479475a.webp 480w, /assets/images/cards/swim-lesson-readiness-checklist-800-81f47c17.webp 800w" sizes="(max-width: 544px) calc(100vw - 48px), (max-width: 800px) calc(50vw - 32px), 300px" width="352" height="198" alt="" loading="lazy" decoding="async" fetchpriority="low"></picture></span><div style="font-weight: 700; color: #075985; margin-bottom: 4px;">Swim Lesson Readiness Checklist</div>
         <div style="font-size: 0.88rem; color: #475569;">Signs your child is ready to start — and how to prepare them.</div>
       </a>
       <a href="/education/watching-swim-lesson-parent-checklist.html" style="display: block; padding: 16px; border: 1px solid #e0f2fe; border-radius: 10px; text-decoration: none; color: #1f2937; background: #f0f9ff;" data-cta="swim-bag-related-watching">
-        <div style="font-weight: 700; color: #075985; margin-bottom: 4px;">👀 Watching Your Child's Lesson</div>
+        <span class="wwk-panel panel-more"><picture><source type="image/avif" srcset="/assets/images/panels/watching-swim-lesson-parent-checklist-352-b73c5abd7f.avif 352w, /assets/images/panels/watching-swim-lesson-parent-checklist-480-5370464ead.avif 480w, /assets/images/panels/watching-swim-lesson-parent-checklist-800-244c08294d.avif 800w" sizes="(max-width: 544px) calc(100vw - 48px), (max-width: 800px) calc(50vw - 32px), 300px"><img src="/assets/images/cards/watching-swim-lesson-parent-checklist-352-d40ceb6b.webp" srcset="/assets/images/cards/watching-swim-lesson-parent-checklist-352-d40ceb6b.webp 352w, /assets/images/cards/watching-swim-lesson-parent-checklist-480-44423014.webp 480w, /assets/images/cards/watching-swim-lesson-parent-checklist-800-cc7fe586.webp 800w" sizes="(max-width: 544px) calc(100vw - 48px), (max-width: 800px) calc(50vw - 32px), 300px" width="352" height="198" alt="" loading="lazy" decoding="async" fetchpriority="low"></picture></span><div style="font-weight: 700; color: #075985; margin-bottom: 4px;">Watching Your Child's Lesson</div>
         <div style="font-size: 0.88rem; color: #475569;">What to look for from the viewing area — and what to leave to the pros.</div>
       </a>
       <a href="/education/should-kids-learn-swim-with-goggles.html" style="display: block; padding: 16px; border: 1px solid #e0f2fe; border-radius: 10px; text-decoration: none; color: #1f2937; background: #f0f9ff;" data-cta="swim-bag-related-goggles">
-        <div style="font-weight: 700; color: #075985; margin-bottom: 4px;">🕷 Should Kids Use Goggles?</div>
+        <span class="wwk-panel panel-more"><picture><source type="image/avif" srcset="/assets/images/panels/swim-goggles-for-kids-352-33d94f06b9.avif 352w, /assets/images/panels/swim-goggles-for-kids-480-71f8620cd7.avif 480w, /assets/images/panels/swim-goggles-for-kids-800-1f3f641c1b.avif 800w" sizes="(max-width: 544px) calc(100vw - 48px), (max-width: 800px) calc(50vw - 32px), 300px"><img src="/assets/images/cards/swim-goggles-for-kids-352-9d107cde.webp" srcset="/assets/images/cards/swim-goggles-for-kids-352-9d107cde.webp 352w, /assets/images/cards/swim-goggles-for-kids-480-bfe68e19.webp 480w, /assets/images/cards/swim-goggles-for-kids-800-fb9ce169.webp 800w" sizes="(max-width: 544px) calc(100vw - 48px), (max-width: 800px) calc(50vw - 32px), 300px" width="352" height="198" alt="" loading="lazy" decoding="async" fetchpriority="low"></picture></span><div style="font-weight: 700; color: #075985; margin-bottom: 4px;">Should Kids Use Goggles?</div>
         <div style="font-size: 0.88rem; color: #475569;">When goggles help and when to skip them while learning.</div>
       </a>
       <a href="/education/when-to-start-swim-lessons.html" style="display: block; padding: 16px; border: 1px solid #e0f2fe; border-radius: 10px; text-decoration: none; color: #1f2937; background: #f0f9ff;" data-cta="swim-bag-related-when-start">
-        <div style="font-weight: 700; color: #075985; margin-bottom: 4px;">🎓 When to Start Swim Lessons</div>
+        <span class="wwk-panel panel-more"><picture><source type="image/avif" srcset="/assets/images/panels/when-to-start-swim-lessons-352-c77dc440ad.avif 352w, /assets/images/panels/when-to-start-swim-lessons-480-07a518b4a5.avif 480w, /assets/images/panels/when-to-start-swim-lessons-800-bc6914441a.avif 800w" sizes="(max-width: 544px) calc(100vw - 48px), (max-width: 800px) calc(50vw - 32px), 300px"><img src="/assets/images/cards/when-to-start-swim-lessons-352-e92a4130.webp" srcset="/assets/images/cards/when-to-start-swim-lessons-352-e92a4130.webp 352w, /assets/images/cards/when-to-start-swim-lessons-480-73b0e7d1.webp 480w, /assets/images/cards/when-to-start-swim-lessons-800-7c3dc223.webp 800w" sizes="(max-width: 544px) calc(100vw - 48px), (max-width: 800px) calc(50vw - 32px), 300px" width="352" height="198" alt="" loading="lazy" decoding="async" fetchpriority="low"></picture></span><div style="font-weight: 700; color: #075985; margin-bottom: 4px;">When to Start Swim Lessons</div>
         <div style="font-size: 0.88rem; color: #475569;">AAP guidelines and age-by-age readiness for enrolling your child.</div>
       </a>
       <a href="/education/winter-swim-lessons.html" style="display: block; padding: 16px; border: 1px solid #e0f2fe; border-radius: 10px; text-decoration: none; color: #1f2937; background: #f0f9ff;" data-cta="swim-bag-related-winter">
-        <div style="font-weight: 700; color: #075985; margin-bottom: 4px;">❄ Winter Swim Lessons</div>
+        <span class="wwk-panel panel-more"><picture><source type="image/avif" srcset="/assets/images/panels/winter-swim-lessons-352-de8162b211.avif 352w, /assets/images/panels/winter-swim-lessons-480-82aa11c7c6.avif 480w, /assets/images/panels/winter-swim-lessons-800-81021bc30e.avif 800w" sizes="(max-width: 544px) calc(100vw - 48px), (max-width: 800px) calc(50vw - 32px), 300px"><img src="/assets/images/cards/winter-swim-lessons-352-c2dc84a1.webp" srcset="/assets/images/cards/winter-swim-lessons-352-c2dc84a1.webp 352w, /assets/images/cards/winter-swim-lessons-480-f691f9b9.webp 480w, /assets/images/cards/winter-swim-lessons-800-1a98afbf.webp 800w" sizes="(max-width: 544px) calc(100vw - 48px), (max-width: 800px) calc(50vw - 32px), 300px" width="352" height="198" alt="" loading="lazy" decoding="async" fetchpriority="low"></picture></span><div style="font-weight: 700; color: #075985; margin-bottom: 4px;">Winter Swim Lessons</div>
         <div style="font-size: 0.88rem; color: #475569;">Why year-round lessons pay off — and how to keep kids comfortable.</div>
       </a>
       <a href="/swim-lessons/" style="display: block; padding: 16px; border: 1px solid #e0f2fe; border-radius: 10px; text-decoration: none; color: #1f2937; background: #f0f9ff;" data-cta="swim-bag-related-find-lessons">
-        <div style="font-weight: 700; color: #075985; margin-bottom: 4px;">📍 Find Swim Lessons Near You</div>
+        <span class="wwk-panel panel-more"><picture><source type="image/avif" srcset="/assets/images/panels/boards-480-a3ed7a91e0.avif 480w, /assets/images/panels/boards-764-0929bcbc74.avif 764w" sizes="(max-width: 544px) calc(100vw - 48px), (max-width: 800px) calc(50vw - 32px), 300px"><img src="/assets/images/sections/boards-480-3a66c807c.webp" srcset="/assets/images/sections/boards-480-3a66c807c.webp 480w, /assets/images/sections/boards-764-9c34552d4.webp 764w" sizes="(max-width: 544px) calc(100vw - 48px), (max-width: 800px) calc(50vw - 32px), 300px" width="480" height="173" alt="" loading="lazy" decoding="async" fetchpriority="low"></picture></span><div style="font-weight: 700; color: #075985; margin-bottom: 4px;">Find Swim Lessons Near You</div>
         <div style="font-size: 0.88rem; color: #475569;">Search quality, safety-first swim programs in your area.</div>
       </a>
     </div>

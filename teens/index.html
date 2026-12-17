@@ -111,6 +111,31 @@
 }
 </script>
 <link rel="stylesheet" href="/assets/css/m-app.css?v=20261009p1" media="(max-width:768px)"><link rel="stylesheet" id="wwk-v4-css" href="/assets/css/wwk-v4.css?v=026care1"><noscript><style>.v4-program-filters{display:none!important}@media(max-width:768px){footer .footer-links{display:flex!important;flex-wrap:wrap;justify-content:center;gap:0 4px;margin:0 0 12px}footer .footer-links a{display:inline-block;min-height:44px;line-height:44px;padding:0 8px}}</style></noscript><script src="/assets/js/wwk-v4.js?v=026care1" defer=""></script>  <link rel="stylesheet" href="/assets/css/section-photo-1ba23c854.css">
+  <style>
+    .wwk-panel { display:block; position:relative; flex:none; overflow:hidden; background:#e3f1f3; border-radius:12px 12px 0 0; margin:calc(-1 * var(--art-pad,2rem)) calc(-1 * var(--art-pad,2rem)) 1.2rem; }
+    .wwk-panel::before { content:""; display:block; padding-top:var(--art-height,56.25%); }
+    .wwk-panel img { display:block; position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
+    @media screen { .defer-panel-art .wwk-panel:not(.panel-ready) img { display:none; } }
+    @media print { .wwk-panel { display:none; } }
+    .panel-teen { --art-height:44.44%; border-radius:10px 10px 0 0; }
+  </style>
+  <script>
+    (function () {
+      if (!window.IntersectionObserver) return;
+      // Reserve the frame and let native lazy loading handle nearby artwork.
+      var observer = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          if (!entry.isIntersecting) return;
+          entry.target.classList.add('panel-ready');
+          observer.unobserve(entry.target);
+        });
+      }, {rootMargin:'230px 0px'});
+      document.addEventListener('DOMContentLoaded', function () {
+        document.querySelectorAll('.wwk-panel').forEach(function (box) { observer.observe(box); });
+      });
+      document.documentElement.classList.add('defer-panel-art');
+    })();
+  </script>
 </head>
 <body>
   <!-- Google Tag Manager (noscript) -->
@@ -184,7 +209,7 @@
             <h2 class="section-title">Start Your Journey</h2>
             <div class="feature-grid">
                 <div class="feature-card">
-                    <div class="feature-icon"><svg class="wwk-mark" aria-hidden="true" focusable="false" width="1.22em" height="1.22em" viewBox="0 0 48 48" style="vertical-align:middle;flex:none"><circle cx="24" cy="24" r="23" fill="#def5f1"></circle><circle cx="31" cy="16" r="9" fill="#ffca70"></circle><path d="M19 22L11 8H20L25 17M29 22L37 8H28L22 20 M34 30A10 10 0 1 1 14 30A10 10 0 1 1 34 30ZM20 30L23 33L28 27" stroke="#08465a" fill="none" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"></path></svg></div>
+                    <span class="wwk-panel panel-teen"><picture><source type="image/avif" srcset="/assets/images/panels/tower-480-0c40ee1a87.avif 480w, /assets/images/panels/tower-764-39f4e711b4.avif 764w" sizes="(max-width: 768px) calc(100vw - 40px), 352px"><img src="/assets/images/sections/tower-480-58c748082.webp" srcset="/assets/images/sections/tower-480-58c748082.webp 480w, /assets/images/sections/tower-764-72bdbf3fe.webp 764w" sizes="(max-width: 768px) calc(100vw - 40px), 352px" width="480" height="173" alt="" loading="lazy" decoding="async" fetchpriority="low"></picture></span>
                     <h3>Lifeguard Certification</h3>
                     <p>Get certified in 2–3 days. Learn rescue techniques, CPR, first aid, and water safety monitoring.</p>
                     <a href="/teens/lifeguard-certification.html" class="feature-link">
@@ -193,7 +218,7 @@
                 </div>
 
                 <div class="feature-card">
-                    <div class="feature-icon"><svg class="wwk-mark" aria-hidden="true" focusable="false" width="1.22em" height="1.22em" viewBox="0 0 48 48" style="vertical-align:middle;flex:none"><circle cx="24" cy="24" r="23" fill="#def5f1"></circle><circle cx="31" cy="16" r="9" fill="#ffca70"></circle><path d="M24 18H40V25H33L28 31A11 11 0 1 1 16 17H25V23H30V18 M21 28A4 4 0 1 1 13 28A4 4 0 1 1 21 28ZM10 19L8 13L14 12L16 17" stroke="#08465a" fill="none" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"></path></svg></div>
+                    <span class="wwk-panel panel-teen"><picture><source type="image/avif" srcset="/assets/images/panels/coach-480-dc3824b27f.avif 480w, /assets/images/panels/coach-764-f9ec5c9906.avif 764w" sizes="(max-width: 768px) calc(100vw - 40px), 352px"><img src="/assets/images/sections/coach-480-2f0564a91.webp" srcset="/assets/images/sections/coach-480-2f0564a91.webp 480w, /assets/images/sections/coach-764-84be823a1.webp 764w" sizes="(max-width: 768px) calc(100vw - 40px), 352px" width="480" height="173" alt="" loading="lazy" decoding="async" fetchpriority="low"></picture></span>
                     <h3>Become a Swim Instructor</h3>
                     <p>Teach swimming and water safety. Get WSI or YMCA certification and earn $18–22/hr.</p>
                     <a href="/teens/swim-instructor.html" class="feature-link">
@@ -202,7 +227,7 @@
                 </div>
 
                 <div class="feature-card">
-                    <div class="feature-icon"><svg class="wwk-mark" aria-hidden="true" focusable="false" width="1.22em" height="1.22em" viewBox="0 0 48 48" style="vertical-align:middle;flex:none"><circle cx="24" cy="24" r="23" fill="#def5f1"></circle><circle cx="31" cy="16" r="9" fill="#ffca70"></circle><path d="M40 24A16 16 0 1 1 8 24A16 16 0 1 1 40 24ZM31 16L27 27L16 32L21 21ZM21 21L27 27" stroke="#08465a" fill="none" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"></path></svg></div>
+                    <span class="wwk-panel panel-teen"><picture><source type="image/avif" srcset="/assets/images/panels/school-480-ddfe0ec141.avif 480w, /assets/images/panels/school-764-c10350318d.avif 764w" sizes="(max-width: 768px) calc(100vw - 40px), 352px"><img src="/assets/images/sections/school-480-4b4657d58.webp" srcset="/assets/images/sections/school-480-4b4657d58.webp 480w, /assets/images/sections/school-764-6690d3ad5.webp 764w" sizes="(max-width: 768px) calc(100vw - 40px), 352px" width="480" height="173" alt="" loading="lazy" decoding="async" fetchpriority="low"></picture></span>
                     <h3>Aquatics Career Paths</h3>
                     <p>Explore all roles: lifeguard, instructor, coach, supervisor, manager, and director positions.</p>
                     <a href="/teens/aquatics-careers.html" class="feature-link">
@@ -211,7 +236,7 @@
                 </div>
 
                 <div class="feature-card">
-                    <div class="feature-icon"><svg class="wwk-mark" aria-hidden="true" focusable="false" width="1.22em" height="1.22em" viewBox="0 0 48 48" style="vertical-align:middle;flex:none"><circle cx="24" cy="24" r="23" fill="#def5f1"></circle><circle cx="31" cy="16" r="9" fill="#ffca70"></circle><path d="M6 19L24 10L42 19L24 28Z M13 23V32Q24 40 35 32V23M41 20V32" stroke="#08465a" fill="none" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"></path></svg></div>
+                    <span class="wwk-panel panel-teen"><picture><source type="image/avif" srcset="/assets/images/panels/tuition-480-52130d7947.avif 480w, /assets/images/panels/tuition-764-ec2473d1c8.avif 764w" sizes="(max-width: 768px) calc(100vw - 40px), 352px"><img src="/assets/images/sections/tuition-480-ae0c83f36.webp" srcset="/assets/images/sections/tuition-480-ae0c83f36.webp 480w, /assets/images/sections/tuition-764-8faa48d95.webp 764w" sizes="(max-width: 768px) calc(100vw - 40px), 352px" width="480" height="173" alt="" loading="lazy" decoding="async" fetchpriority="low"></picture></span>
                     <h3>Scholarships &amp; College</h3>
                     <p>Aquatics jobs boost college applications. Find scholarships and competitive programs.</p>
                     <a href="/teens/scholarships.html" class="feature-link" aria-label="Learn more about teen swim scholarships">

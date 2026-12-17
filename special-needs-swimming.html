@@ -40,6 +40,31 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.waterwisekids.com/"},{"@type":"ListItem","position":2,"name":"Education","item":"https://www.waterwisekids.com/education/"},{"@type":"ListItem","position":3,"name":"Special Needs Swimming: Family Guide","item":"https://www.waterwisekids.com/special-needs-swimming.html"}]}
 </script>
 <link rel="stylesheet" href="/assets/css/m-app.css?v=20261009p1" media="(max-width:768px)"><link rel="stylesheet" id="wwk-v4-css" href="/assets/css/wwk-v4.css?v=026care1"><noscript><style>.v4-program-filters{display:none!important}@media(max-width:768px){footer .footer-links{display:flex!important;flex-wrap:wrap;justify-content:center;gap:0 4px;margin:0 0 12px}footer .footer-links a{display:inline-block;min-height:44px;line-height:44px;padding:0 8px}}</style></noscript><script src="/assets/js/wwk-v4.js?v=026care1" defer=""></script>  <link rel="stylesheet" href="/assets/css/section-photo-1ba23c854.css">
+  <style>
+    .wwk-panel { display:block; position:relative; flex:none; overflow:hidden; background:#e3f1f3; border-radius:12px 12px 0 0; margin:calc(-1 * var(--art-pad,2rem)) calc(-1 * var(--art-pad,2rem)) 1.2rem; }
+    .wwk-panel::before { content:""; display:block; padding-top:var(--art-height,56.25%); }
+    .wwk-panel img { display:block; position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
+    @media screen { .defer-panel-art .wwk-panel:not(.panel-ready) img { display:none; } }
+    @media print { .wwk-panel { display:none; } }
+    .panel-adaptive { --art-pad:28px; border-radius:21px 21px 0 0; }
+  </style>
+  <script>
+    (function () {
+      if (!window.IntersectionObserver) return;
+      // Reserve the frame and let native lazy loading handle nearby artwork.
+      var observer = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          if (!entry.isIntersecting) return;
+          entry.target.classList.add('panel-ready');
+          observer.unobserve(entry.target);
+        });
+      }, {rootMargin:'230px 0px'});
+      document.addEventListener('DOMContentLoaded', function () {
+        document.querySelectorAll('.wwk-panel').forEach(function (box) { observer.observe(box); });
+      });
+      document.documentElement.classList.add('defer-panel-art');
+    })();
+  </script>
 </head>
 <body>
   <!-- Google Tag Manager (noscript) -->
@@ -110,37 +135,37 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 </div>
 <div class="grid-3">
         <div class="card">
-          <span class="card-icon"><svg class="wwk-mark" aria-hidden="true" focusable="false" width="1.22em" height="1.22em" viewBox="0 0 48 48" style="vertical-align:middle;flex:none"><circle cx="24" cy="24" r="23" fill="#def5f1"></circle><circle cx="31" cy="16" r="9" fill="#ffca70"></circle><path d="M8 16Q12 11 16 16T24 16T32 16T40 16 M8 25Q12 20 16 25T24 25T32 25T40 25 M8 34Q12 29 16 34T24 34T32 34T40 34" stroke="#08465a" fill="none" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"></path></svg></span>
+          <span class="wwk-panel panel-adaptive"><picture><source type="image/avif" srcset="/assets/images/panels/swim-lessons-autism-sensory-352-70b074f80c.avif 352w, /assets/images/panels/swim-lessons-autism-sensory-480-ad09d61f7c.avif 480w, /assets/images/panels/swim-lessons-autism-sensory-800-3a60cf44f3.avif 800w" sizes="(max-width: 768px) calc(100vw - 40px), 352px"><img src="/assets/images/cards/swim-lessons-autism-sensory-352-ece875e1.webp" srcset="/assets/images/cards/swim-lessons-autism-sensory-352-ece875e1.webp 352w, /assets/images/cards/swim-lessons-autism-sensory-480-0b37c67f.webp 480w, /assets/images/cards/swim-lessons-autism-sensory-800-ae07cb52.webp 800w" sizes="(max-width: 768px) calc(100vw - 40px), 352px" width="352" height="198" alt="" loading="lazy" decoding="async" fetchpriority="low"></picture></span>
           <h3>Sensory Regulation</h3>
           <p>The water's buoyancy and pressure provide calming proprioceptive input that many children with sensory sensitivities crave. Research shows that children with autism often experience improved self-regulation, reduced anxiety, and decreased challenging behaviors after consistent water exposure. The weightless environment allows muscles to relax while the hydrostatic pressure organizes the nervous system.</p>
         </div>
 
         <div class="card">
-          <span class="card-icon"><svg class="wwk-mark" aria-hidden="true" focusable="false" width="1.22em" height="1.22em" viewBox="0 0 48 48" style="vertical-align:middle;flex:none"><circle cx="24" cy="24" r="23" fill="#def5f1"></circle><circle cx="31" cy="16" r="9" fill="#ffca70"></circle><path d="M9 19H15V30H9ZM33 19H39V30H33ZM15 24H33M6 24H9M39 24H42M15 15H19V34H15ZM29 15H33V34H29Z" stroke="#08465a" fill="none" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"></path></svg></span>
+          <span class="wwk-panel panel-adaptive"><picture><source type="image/avif" srcset="/assets/images/panels/body-awareness-exercises-swimmers-352-57b47b66fb.avif 352w, /assets/images/panels/body-awareness-exercises-swimmers-480-aa82df7966.avif 480w, /assets/images/panels/body-awareness-exercises-swimmers-800-b5c7602b85.avif 800w" sizes="(max-width: 768px) calc(100vw - 40px), 352px"><img src="/assets/images/cards/body-awareness-exercises-swimmers-352-743e39ea.webp" srcset="/assets/images/cards/body-awareness-exercises-swimmers-352-743e39ea.webp 352w, /assets/images/cards/body-awareness-exercises-swimmers-480-12eb4ed6.webp 480w, /assets/images/cards/body-awareness-exercises-swimmers-800-ed7eb85f.webp 800w" sizes="(max-width: 768px) calc(100vw - 40px), 352px" width="352" height="198" alt="" loading="lazy" decoding="async" fetchpriority="low"></picture></span>
           <h3>Motor Skill Development</h3>
           <p>Water resistance provides natural feedback that strengthens muscles while the buoyancy reduces stress on joints. Children develop bilateral coordination, core strength, and proprioceptive awareness. The low-impact nature means children can work on movements that might be painful or impossible on land, building muscle memory and confidence simultaneously.</p>
         </div>
 
         <div class="card">
-          <span class="card-icon"><svg class="wwk-mark" aria-hidden="true" focusable="false" width="1.22em" height="1.22em" viewBox="0 0 48 48" style="vertical-align:middle;flex:none"><circle cx="24" cy="24" r="23" fill="#def5f1"></circle><circle cx="31" cy="16" r="9" fill="#ffca70"></circle><path d="M27 24H20L12 30V24H8V10H31V20M23 24V33H30L36 39V33H40V20H31M14 17H24" stroke="#08465a" fill="none" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"></path></svg></span>
+          <span class="wwk-panel panel-adaptive"><picture><source type="image/avif" srcset="/assets/images/panels/water-safety-with-twins-multiples-352-3feef1680d.avif 352w, /assets/images/panels/water-safety-with-twins-multiples-480-99a5bd056e.avif 480w, /assets/images/panels/water-safety-with-twins-multiples-800-e3657c1473.avif 800w" sizes="(max-width: 768px) calc(100vw - 40px), 352px"><img src="/assets/images/cards/water-safety-with-twins-multiples-352-b622efb6.webp" srcset="/assets/images/cards/water-safety-with-twins-multiples-352-b622efb6.webp 352w, /assets/images/cards/water-safety-with-twins-multiples-480-4a3e133d.webp 480w, /assets/images/cards/water-safety-with-twins-multiples-800-8b01ebea.webp 800w" sizes="(max-width: 768px) calc(100vw - 40px), 352px" width="352" height="198" alt="" loading="lazy" decoding="async" fetchpriority="low"></picture></span>
           <h3>Social &amp; Emotional Growth</h3>
           <p>Group swim lessons provide structured social interaction in a predictable, supportive environment. Children learn to follow instructions, wait for turns, celebrate achievements, and build friendships. The accomplishment of learning new skills in water boosts self-esteem, reduces anxiety about new challenges, and creates positive associations with physical activity.</p>
         </div>
 
         <div class="card">
-          <span class="card-icon"><svg class="wwk-mark" aria-hidden="true" focusable="false" width="1.22em" height="1.22em" viewBox="0 0 48 48" style="vertical-align:middle;flex:none"><circle cx="24" cy="24" r="23" fill="#def5f1"></circle><circle cx="31" cy="16" r="9" fill="#ffca70"></circle><path d="M24 38L10 24C1 12 17 5 24 16C31 5 47 12 38 24Z M15 24H20L23 20L26 28L29 24H33" stroke="#08465a" fill="none" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"></path></svg></span>
+          <span class="wwk-panel panel-adaptive"><picture><source type="image/avif" srcset="/assets/images/panels/aquatic-therapy-kids-352-4a27d02889.avif 352w, /assets/images/panels/aquatic-therapy-kids-480-01e6529761.avif 480w, /assets/images/panels/aquatic-therapy-kids-800-bba909acad.avif 800w" sizes="(max-width: 768px) calc(100vw - 40px), 352px"><img src="/assets/images/cards/aquatic-therapy-kids-352-88214735.webp" srcset="/assets/images/cards/aquatic-therapy-kids-352-88214735.webp 352w, /assets/images/cards/aquatic-therapy-kids-480-cf6546b4.webp 480w, /assets/images/cards/aquatic-therapy-kids-800-47df664f.webp 800w" sizes="(max-width: 768px) calc(100vw - 40px), 352px" width="352" height="198" alt="" loading="lazy" decoding="async" fetchpriority="low"></picture></span>
           <h3>Therapeutic Benefits</h3>
           <p>Aquatic therapy uses water's unique properties (buoyancy, resistance, hydrostatic pressure) to achieve therapeutic goals. Studies demonstrate that children with cerebral palsy show improved mobility, children with ADHD experience better focus and impulse control, and children with anxiety benefit from the calming effects of warm water immersion.</p>
         </div>
 
         <div class="card">
-          <span class="card-icon"><svg class="wwk-mark" aria-hidden="true" focusable="false" width="1.22em" height="1.22em" viewBox="0 0 48 48" style="vertical-align:middle;flex:none"><circle cx="24" cy="24" r="23" fill="#def5f1"></circle><circle cx="31" cy="16" r="9" fill="#ffca70"></circle><path d="M40 24A16 16 0 1 1 8 24A16 16 0 1 1 40 24ZM31 16L27 27L16 32L21 21ZM21 21L27 27" stroke="#08465a" fill="none" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"></path></svg></span>
+          <span class="wwk-panel panel-adaptive"><picture><source type="image/avif" srcset="/assets/images/panels/water-confidence-challenge-352-881e60e70f.avif 352w, /assets/images/panels/water-confidence-challenge-480-c7f40c827d.avif 480w, /assets/images/panels/water-confidence-challenge-800-c20d2aecd8.avif 800w" sizes="(max-width: 768px) calc(100vw - 40px), 352px"><img src="/assets/images/cards/water-confidence-challenge-352-d756e86a.webp" srcset="/assets/images/cards/water-confidence-challenge-352-d756e86a.webp 352w, /assets/images/cards/water-confidence-challenge-480-c7433acb.webp 480w, /assets/images/cards/water-confidence-challenge-800-e5717f28.webp 800w" sizes="(max-width: 768px) calc(100vw - 40px), 352px" width="352" height="198" alt="" loading="lazy" decoding="async" fetchpriority="low"></picture></span>
           <h3>Independence &amp; Life Skills</h3>
           <p>Swimming lessons build critical water safety skills while fostering independence. Children learn self-care routines (changing, showering), transition skills, and the ability to follow multi-step instructions. These skills transfer to other areas of life, increasing your child's overall independence and quality of life.</p>
         </div>
 
         <div class="card">
-          <span class="card-icon"><svg class="wwk-mark" aria-hidden="true" focusable="false" width="1.22em" height="1.22em" viewBox="0 0 48 48" style="vertical-align:middle;flex:none"><circle cx="24" cy="24" r="23" fill="#def5f1"></circle><circle cx="31" cy="16" r="9" fill="#ffca70"></circle><path d="M37 9Q37 37 18 34C2 25 15 10 37 9ZM11 39L29 19M21 29V20M21 29H29" stroke="#08465a" fill="none" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"></path></svg></span>
+          <span class="wwk-panel panel-adaptive"><picture><source type="image/avif" srcset="/assets/images/panels/swim-lesson-after-class-debrief-checklist-352-fb44e83dfd.avif 352w, /assets/images/panels/swim-lesson-after-class-debrief-checklist-480-d7d368986a.avif 480w, /assets/images/panels/swim-lesson-after-class-debrief-checklist-800-6c2113f299.avif 800w" sizes="(max-width: 768px) calc(100vw - 40px), 352px"><img src="/assets/images/cards/swim-lesson-after-class-debrief-checklist-352-b22bb6b4.webp" srcset="/assets/images/cards/swim-lesson-after-class-debrief-checklist-352-b22bb6b4.webp 352w, /assets/images/cards/swim-lesson-after-class-debrief-checklist-480-49f10ad0.webp 480w, /assets/images/cards/swim-lesson-after-class-debrief-checklist-800-8dd8853b.webp 800w" sizes="(max-width: 768px) calc(100vw - 40px), 352px" width="352" height="198" alt="" loading="lazy" decoding="async" fetchpriority="low"></picture></span>
           <h3>Long-Term Health</h3>
           <p>Water activities combat the higher rates of obesity and inactivity among children with special needs. Swimming is low-impact, accessible, and can be adapted to any ability level. Children who develop positive relationships with water and movement in childhood are more likely to maintain active, healthy lifestyles into adulthood.</p>
         </div>

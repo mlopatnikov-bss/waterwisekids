@@ -90,6 +90,32 @@
 {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.waterwisekids.com/"},{"@type":"ListItem","position":2,"name":"Education","item":"https://www.waterwisekids.com/education/"},{"@type":"ListItem","position":3,"name":"Adult Swimming Lessons","item":"https://www.waterwisekids.com/adult-swimming-lessons.html"}]}
 </script>
 <link rel="stylesheet" href="/assets/css/m-app.css?v=20261009p1" media="(max-width:768px)"><link rel="stylesheet" id="wwk-v4-css" href="/assets/css/wwk-v4.css?v=026care1"><noscript><style>.v4-program-filters{display:none!important}@media(max-width:768px){footer .footer-links{display:flex!important;flex-wrap:wrap;justify-content:center;gap:0 4px;margin:0 0 12px}footer .footer-links a{display:inline-block;min-height:44px;line-height:44px;padding:0 8px}}</style></noscript><script src="/assets/js/wwk-v4.js?v=026care1" defer=""></script>  <link rel="stylesheet" href="/assets/css/section-photo-1ba23c854.css">
+  <style>
+    .wwk-panel { display:block; position:relative; flex:none; overflow:hidden; background:#e3f1f3; border-radius:12px 12px 0 0; margin:calc(-1 * var(--art-pad,2rem)) calc(-1 * var(--art-pad,2rem)) 1.2rem; }
+    .wwk-panel::before { content:""; display:block; padding-top:var(--art-height,56.25%); }
+    .wwk-panel img { display:block; position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
+    @media screen { .defer-panel-art .wwk-panel:not(.panel-ready) img { display:none; } }
+    @media print { .wwk-panel { display:none; } }
+    .panel-lesson { --art-pad:32px; --art-height:44.44%; border-radius:21px 21px 0 0; }
+    .panel-benefit { width:clamp(64px,8vw,88px); margin:0; border-radius:8px; --art-height:75%; }
+  </style>
+  <script>
+    (function () {
+      if (!window.IntersectionObserver) return;
+      // Reserve the frame and let native lazy loading handle nearby artwork.
+      var observer = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          if (!entry.isIntersecting) return;
+          entry.target.classList.add('panel-ready');
+          observer.unobserve(entry.target);
+        });
+      }, {rootMargin:'230px 0px'});
+      document.addEventListener('DOMContentLoaded', function () {
+        document.querySelectorAll('.wwk-panel').forEach(function (box) { observer.observe(box); });
+      });
+      document.documentElement.classList.add('defer-panel-art');
+    })();
+  </script>
 </head>
 <body>
   <!-- Google Tag Manager (noscript) -->
@@ -191,37 +217,37 @@
       <h2 style="color: #0d4d77; font-size: 28px; font-weight: 700; margin: 0 0 40px 0; font-family: inherit; text-align: center;">What Types of Adult Swim Programs Are Available?</h2>
       <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr)); gap: 24px; font-family: inherit;">
         <div style="background: white; border: 1px solid #dbe8f0; border-radius: 22px; padding: 32px;">
-          <div style="font-size: 36px; margin-bottom: 16px;"><svg class="wwk-mark" aria-hidden="true" focusable="false" width="1.22em" height="1.22em" viewBox="0 0 48 48" style="vertical-align:middle;flex:none"><circle cx="24" cy="24" r="23" fill="#def5f1"></circle><circle cx="31" cy="16" r="9" fill="#ffca70"></circle><path d="M13 39V10Q21 6 26 10T38 10V25Q32 29 26 25T13 25M8 39H20" stroke="#08465a" fill="none" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"></path></svg></div>
+          <span class="wwk-panel panel-lesson"><picture><source type="image/avif" srcset="/assets/images/panels/boards-480-a3ed7a91e0.avif 480w, /assets/images/panels/boards-764-0929bcbc74.avif 764w" sizes="(max-width: 655px) calc(100vw - 40px), 352px"><img src="/assets/images/sections/boards-480-3a66c807c.webp" srcset="/assets/images/sections/boards-480-3a66c807c.webp 480w, /assets/images/sections/boards-764-9c34552d4.webp 764w" sizes="(max-width: 655px) calc(100vw - 40px), 352px" width="480" height="173" alt="" loading="lazy" decoding="async" fetchpriority="low"></picture></span>
           <h3 style="color: #0d4d77; font-size: 18px; font-weight: 700; margin: 0 0 12px 0;">Adult Beginner Lessons</h3>
           <p style="color: #13304a; font-size: 14px; line-height: 1.6; margin: 0 0 12px 0;">For those who cannot swim at all or are very uncomfortable in water. Focus on water acclimation, floating, basic kicks, and breathing technique. Small class sizes — typically 4 to 6 students.</p>
           <p style="color: #13304a; font-size: 13px;"><strong>Best for:</strong> Non-swimmers and people with water anxiety</p>
         </div>
         <div style="background: white; border: 1px solid #dbe8f0; border-radius: 22px; padding: 32px;">
-          <div style="font-size: 36px; margin-bottom: 16px;"><svg class="wwk-mark" aria-hidden="true" focusable="false" width="1.22em" height="1.22em" viewBox="0 0 48 48" style="vertical-align:middle;flex:none"><circle cx="24" cy="24" r="23" fill="#def5f1"></circle><circle cx="31" cy="16" r="9" fill="#ffca70"></circle><path d="M21 20Q24 17 27 20M7 17L12 12M41 17L36 12M7 20Q7 16 17 18Q24 19 20 28Q18 33 12 31Q7 30 7 20ZM41 20Q41 16 31 18Q24 19 28 28Q30 33 36 31Q41 30 41 20Z" stroke="#08465a" fill="none" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"></path></svg></div>
+          <span class="wwk-panel panel-lesson"><picture><source type="image/avif" srcset="/assets/images/panels/ropes-480-8871aac213.avif 480w, /assets/images/panels/ropes-764-240bac7b37.avif 764w" sizes="(max-width: 655px) calc(100vw - 40px), 352px"><img src="/assets/images/sections/ropes-480-cdac64e00.webp" srcset="/assets/images/sections/ropes-480-cdac64e00.webp 480w, /assets/images/sections/ropes-764-54b3f5355.webp 764w" sizes="(max-width: 655px) calc(100vw - 40px), 352px" width="480" height="173" alt="" loading="lazy" decoding="async" fetchpriority="low"></picture></span>
           <h3 style="color: #0d4d77; font-size: 18px; font-weight: 700; margin: 0 0 12px 0;">Intermediate Adult Classes</h3>
           <p style="color: #13304a; font-size: 14px; line-height: 1.6; margin: 0 0 12px 0;">For adults who can swim but want to improve stroke technique, efficiency, or endurance. Covers freestyle, backstroke, breaststroke, and proper breathing patterns.</p>
           <p style="color: #13304a; font-size: 13px;"><strong>Best for:</strong> Adults who swim but feel inefficient or tire quickly</p>
         </div>
         <div style="background: white; border: 1px solid #dbe8f0; border-radius: 22px; padding: 32px;">
-          <div style="font-size: 36px; margin-bottom: 16px;">⏱</div>
+          <span class="wwk-panel panel-lesson"><picture><source type="image/avif" srcset="/assets/images/panels/whistle-480-791f1e7217.avif 480w, /assets/images/panels/whistle-764-a69934a945.avif 764w" sizes="(max-width: 655px) calc(100vw - 40px), 352px"><img src="/assets/images/sections/whistle-480-96275e453.webp" srcset="/assets/images/sections/whistle-480-96275e453.webp 480w, /assets/images/sections/whistle-764-b855d0bd3.webp 764w" sizes="(max-width: 655px) calc(100vw - 40px), 352px" width="480" height="173" alt="" loading="lazy" decoding="async" fetchpriority="low"></picture></span>
           <h3 style="color: #0d4d77; font-size: 18px; font-weight: 700; margin: 0 0 12px 0;">Masters Swim (Fitness)</h3>
           <p style="color: #13304a; font-size: 14px; line-height: 1.6; margin: 0 0 12px 0;">Coached workouts for adults who want to swim for fitness, train for triathlons, or improve their times. Masters programs welcome all skill levels and ages — "Masters" just means adult.</p>
           <p style="color: #13304a; font-size: 13px;"><strong>Best for:</strong> Fitness swimmers and triathlon training</p>
         </div>
         <div style="background: white; border: 1px solid #dbe8f0; border-radius: 22px; padding: 32px;">
-          <div style="font-size: 36px; margin-bottom: 16px;"><svg class="wwk-mark" aria-hidden="true" focusable="false" width="1.22em" height="1.22em" viewBox="0 0 48 48" style="vertical-align:middle;flex:none"><circle cx="24" cy="24" r="23" fill="#def5f1"></circle><circle cx="31" cy="16" r="9" fill="#ffca70"></circle><path d="M31 16A7 7 0 1 1 17 16A7 7 0 1 1 31 16ZM11 37Q11 27 24 27T37 37Z" stroke="#08465a" fill="none" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"></path></svg></div>
+          <span class="wwk-panel panel-lesson"><picture><source type="image/avif" srcset="/assets/images/panels/coach-480-dc3824b27f.avif 480w, /assets/images/panels/coach-764-f9ec5c9906.avif 764w" sizes="(max-width: 655px) calc(100vw - 40px), 352px"><img src="/assets/images/sections/coach-480-2f0564a91.webp" srcset="/assets/images/sections/coach-480-2f0564a91.webp 480w, /assets/images/sections/coach-764-84be823a1.webp 764w" sizes="(max-width: 655px) calc(100vw - 40px), 352px" width="480" height="173" alt="" loading="lazy" decoding="async" fetchpriority="low"></picture></span>
           <h3 style="color: #0d4d77; font-size: 18px; font-weight: 700; margin: 0 0 12px 0;">Private Adult Lessons</h3>
           <p style="color: #13304a; font-size: 14px; line-height: 1.6; margin: 0 0 12px 0;">One-on-one instruction tailored entirely to your needs. Ideal for adults with significant anxiety, specific goals (e.g. learn for an upcoming cruise or trip), or those who want the fastest possible progress.</p>
           <p style="color: #13304a; font-size: 13px;"><strong>Best for:</strong> High anxiety, fast track learning, specific goals</p>
         </div>
         <div style="background: white; border: 1px solid #dbe8f0; border-radius: 22px; padding: 32px;">
-          <div style="font-size: 36px; margin-bottom: 16px;"><svg class="wwk-mark" aria-hidden="true" focusable="false" width="1.22em" height="1.22em" viewBox="0 0 48 48" style="vertical-align:middle;flex:none"><circle cx="24" cy="24" r="23" fill="#def5f1"></circle><circle cx="31" cy="16" r="9" fill="#ffca70"></circle><path d="M8 16Q12 11 16 16T24 16T32 16T40 16 M8 25Q12 20 16 25T24 25T32 25T40 25 M8 34Q12 29 16 34T24 34T32 34T40 34" stroke="#08465a" fill="none" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"></path></svg></div>
+          <span class="wwk-panel panel-lesson"><picture><source type="image/avif" srcset="/assets/images/panels/noodles-480-f2b23eee8f.avif 480w, /assets/images/panels/noodles-764-94521a34ef.avif 764w" sizes="(max-width: 655px) calc(100vw - 40px), 352px"><img src="/assets/images/sections/noodles-480-cc046cfc8.webp" srcset="/assets/images/sections/noodles-480-cc046cfc8.webp 480w, /assets/images/sections/noodles-764-3504a8067.webp 764w" sizes="(max-width: 655px) calc(100vw - 40px), 352px" width="480" height="173" alt="" loading="lazy" decoding="async" fetchpriority="low"></picture></span>
           <h3 style="color: #0d4d77; font-size: 18px; font-weight: 700; margin: 0 0 12px 0;">Water Aerobics / Aqua Fitness</h3>
           <p style="color: #13304a; font-size: 14px; line-height: 1.6; margin: 0 0 12px 0;">Group fitness classes in the shallow end. No swimming required. Great for adults with joint problems, those recovering from injury, or those who want water exercise while learning to be comfortable in the pool.</p>
           <p style="color: #13304a; font-size: 13px;"><strong>Best for:</strong> Joint issues, non-swimmers who want water exercise</p>
         </div>
         <div style="background: white; border: 1px solid #dbe8f0; border-radius: 22px; padding: 32px;">
-          <div style="font-size: 36px; margin-bottom: 16px;"><svg class="wwk-mark" aria-hidden="true" focusable="false" width="1.22em" height="1.22em" viewBox="0 0 48 48" style="vertical-align:middle;flex:none"><circle cx="24" cy="24" r="23" fill="#def5f1"></circle><circle cx="31" cy="16" r="9" fill="#ffca70"></circle><path d="M37 9Q37 37 18 34C2 25 15 10 37 9ZM11 39L29 19M21 29V20M21 29H29" stroke="#08465a" fill="none" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"></path></svg></div>
+          <span class="wwk-panel panel-lesson"><picture><source type="image/avif" srcset="/assets/images/panels/ramp-480-4dcb7d41c0.avif 480w, /assets/images/panels/ramp-764-2d20e30a4b.avif 764w" sizes="(max-width: 655px) calc(100vw - 40px), 352px"><img src="/assets/images/sections/ramp-480-35dbf7df6.webp" srcset="/assets/images/sections/ramp-480-35dbf7df6.webp 480w, /assets/images/sections/ramp-764-5260db344.webp 764w" sizes="(max-width: 655px) calc(100vw - 40px), 352px" width="480" height="173" alt="" loading="lazy" decoding="async" fetchpriority="low"></picture></span>
           <h3 style="color: #0d4d77; font-size: 18px; font-weight: 700; margin: 0 0 12px 0;">Fear of Water Programs</h3>
           <p style="color: #13304a; font-size: 14px; line-height: 1.6; margin: 0 0 12px 0;">Specialized programs designed specifically for adults with aquaphobia or significant anxiety. These programs move at a very slow pace, prioritize emotional safety, and often have instructor-to-student ratios of 1:1 or 1:2.</p>
           <p style="color: #13304a; font-size: 13px;"><strong>Best for:</strong> Aquaphobia, trauma-related water fear, severe anxiety</p>
@@ -291,27 +317,27 @@
       <h2 style="color: #0d4d77; font-size: 28px; font-weight: 700; margin: 0 0 24px 0; font-family: inherit; text-align: center;">Why Is Swimming the Best Exercise for Adults?</h2>
       <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr)); gap: 16px; font-family: inherit;">
         <div style="background: white; border: 1px solid #dbe8f0; border-radius: 12px; padding: 20px; display: flex; gap: 12px; align-items: flex-start;">
-          <div style="font-size: 22px;"><svg class="wwk-mark" aria-hidden="true" focusable="false" width="1.22em" height="1.22em" viewBox="0 0 48 48" style="vertical-align:middle;flex:none"><circle cx="24" cy="24" r="23" fill="#def5f1"></circle><circle cx="31" cy="16" r="9" fill="#ffca70"></circle><path d="M8 16Q12 11 16 16T24 16T32 16T40 16 M8 25Q12 20 16 25T24 25T32 25T40 25 M8 34Q12 29 16 34T24 34T32 34T40 34" stroke="#08465a" fill="none" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"></path></svg></div>
+          <span class="wwk-panel panel-benefit"><picture><source type="image/avif" srcset="/assets/images/panels/how-to-teach-treading-water-192-cee91f411f.avif 192w" sizes="(max-width: 768px) calc(100vw - 40px), 352px"><img src="/assets/images/cards/how-to-teach-treading-water-352-8b73eb26.webp" width="352" height="198" alt="" loading="lazy" decoding="async" fetchpriority="low"></picture></span>
           <div><strong style="color: #0d4d77; font-size: 14px;">Zero Joint Impact</strong><p style="color: #13304a; font-size: 13px; margin: 4px 0 0 0; line-height: 1.5;">Water supports 90% of your body weight. Swimming is ideal for adults with arthritis, joint replacements, or injury recovery.</p></div>
         </div>
         <div style="background: white; border: 1px solid #dbe8f0; border-radius: 12px; padding: 20px; display: flex; gap: 12px; align-items: flex-start;">
-          <div style="font-size: 22px;"><svg class="wwk-mark" aria-hidden="true" focusable="false" width="1.22em" height="1.22em" viewBox="0 0 48 48" style="vertical-align:middle;flex:none"><circle cx="24" cy="24" r="23" fill="#def5f1"></circle><circle cx="31" cy="16" r="9" fill="#ffca70"></circle><path d="M24 38L10 24C1 12 17 5 24 16C31 5 47 12 38 24Z M15 24H20L23 20L26 28L29 24H33" stroke="#08465a" fill="none" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"></path></svg></div>
+          <span class="wwk-panel panel-benefit"><picture><source type="image/avif" srcset="/assets/images/panels/thirty-minute-swim-lesson-science-192-3fef085c17.avif 192w" sizes="(max-width: 768px) calc(100vw - 40px), 352px"><img src="/assets/images/cards/thirty-minute-swim-lesson-science-352-dc3caa09.webp" width="352" height="198" alt="" loading="lazy" decoding="async" fetchpriority="low"></picture></span>
           <div><strong style="color: #0d4d77; font-size: 14px;">Full Cardio Workout</strong><p style="color: #13304a; font-size: 13px; margin: 4px 0 0 0; line-height: 1.5;">30 minutes of swimming burns 200–500 calories and provides excellent cardiovascular conditioning comparable to running.</p></div>
         </div>
         <div style="background: white; border: 1px solid #dbe8f0; border-radius: 12px; padding: 20px; display: flex; gap: 12px; align-items: flex-start;">
-          <div style="font-size: 22px;"><svg class="wwk-mark" aria-hidden="true" focusable="false" width="1.22em" height="1.22em" viewBox="0 0 48 48" style="vertical-align:middle;flex:none"><circle cx="24" cy="24" r="23" fill="#def5f1"></circle><circle cx="31" cy="16" r="9" fill="#ffca70"></circle><path d="M9 19H15V30H9ZM33 19H39V30H33ZM15 24H33M6 24H9M39 24H42M15 15H19V34H15ZM29 15H33V34H29Z" stroke="#08465a" fill="none" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"></path></svg></div>
+          <span class="wwk-panel panel-benefit"><picture><source type="image/avif" srcset="/assets/images/panels/six-beat-kick-swim-science-192-8e65ce832d.avif 192w" sizes="(max-width: 768px) calc(100vw - 40px), 352px"><img src="/assets/images/cards/six-beat-kick-swim-science-352-19a96588.webp" width="352" height="198" alt="" loading="lazy" decoding="async" fetchpriority="low"></picture></span>
           <div><strong style="color: #0d4d77; font-size: 14px;">Full-Body Strength</strong><p style="color: #13304a; font-size: 13px; margin: 4px 0 0 0; line-height: 1.5;">Swimming engages arms, shoulders, core, back, and legs simultaneously. It builds lean muscle without heavy weights.</p></div>
         </div>
         <div style="background: white; border: 1px solid #dbe8f0; border-radius: 12px; padding: 20px; display: flex; gap: 12px; align-items: flex-start;">
-          <div style="font-size: 22px;"><svg class="wwk-mark" aria-hidden="true" focusable="false" width="1.22em" height="1.22em" viewBox="0 0 48 48" style="vertical-align:middle;flex:none"><circle cx="24" cy="24" r="23" fill="#def5f1"></circle><circle cx="31" cy="16" r="9" fill="#ffca70"></circle><path d="M37 9Q37 37 18 34C2 25 15 10 37 9ZM11 39L29 19M21 29V20M21 29H29" stroke="#08465a" fill="none" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"></path></svg></div>
+          <span class="wwk-panel panel-benefit"><picture><source type="image/avif" srcset="/assets/images/panels/swimming-muscle-cramps-192-83ee6a0b74.avif 192w" sizes="(max-width: 768px) calc(100vw - 40px), 352px"><img src="/assets/images/cards/swimming-muscle-cramps-352-510b3f6c.webp" width="352" height="198" alt="" loading="lazy" decoding="async" fetchpriority="low"></picture></span>
           <div><strong style="color: #0d4d77; font-size: 14px;">Mental Health Benefits</strong><p style="color: #13304a; font-size: 13px; margin: 4px 0 0 0; line-height: 1.5;">Studies show regular swimming reduces anxiety and depression symptoms. The rhythmic, meditative quality of lap swimming is uniquely calming.</p></div>
         </div>
         <div style="background: white; border: 1px solid #dbe8f0; border-radius: 12px; padding: 20px; display: flex; gap: 12px; align-items: flex-start;">
-          <div style="font-size: 22px;"><svg class="wwk-mark" aria-hidden="true" focusable="false" width="1.22em" height="1.22em" viewBox="0 0 48 48" style="vertical-align:middle;flex:none"><circle cx="24" cy="24" r="23" fill="#def5f1"></circle><circle cx="31" cy="16" r="9" fill="#ffca70"></circle><path d="M32 24A8 8 0 1 1 16 24A8 8 0 1 1 32 24ZM24 7V11M24 37V41M7 24H11M37 24H41M12 12L15 15M33 33L36 36M12 36L15 33M33 15L36 12" stroke="#08465a" fill="none" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"></path></svg></div>
+          <span class="wwk-panel panel-benefit"><picture><source type="image/avif" srcset="/assets/images/panels/ymca-swim-level-names-decoded-192-79e2933418.avif 192w" sizes="(max-width: 768px) calc(100vw - 40px), 352px"><img src="/assets/images/cards/ymca-swim-level-names-decoded-352-fb5a5b96.webp" width="352" height="198" alt="" loading="lazy" decoding="async" fetchpriority="low"></picture></span>
           <div><strong style="color: #0d4d77; font-size: 14px;">Works at Any Age</strong><p style="color: #13304a; font-size: 13px; margin: 4px 0 0 0; line-height: 1.5;">Unlike many sports, swimming improves with age-appropriate training. Masters swimmers compete competitively into their 80s and 90s.</p></div>
         </div>
         <div style="background: white; border: 1px solid #dbe8f0; border-radius: 12px; padding: 20px; display: flex; gap: 12px; align-items: flex-start;">
-          <div style="font-size: 22px;"><svg class="wwk-mark" aria-hidden="true" focusable="false" width="1.22em" height="1.22em" viewBox="0 0 48 48" style="vertical-align:middle;flex:none"><circle cx="24" cy="24" r="23" fill="#def5f1"></circle><circle cx="31" cy="16" r="9" fill="#ffca70"></circle><path d="M24 7Q31 12 38 12V23Q37 33 24 40Q11 33 10 23V12Q17 12 24 7Z M17 23L22 28L31 18" stroke="#08465a" fill="none" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"></path></svg></div>
+          <span class="wwk-panel panel-benefit"><picture><source type="image/avif" srcset="/assets/images/panels/dual-safety-foundation-survival-swim-192-02dcf413e0.avif 192w" sizes="(max-width: 768px) calc(100vw - 40px), 352px"><img src="/assets/images/cards/dual-safety-foundation-survival-swim-352-b99c71e2.webp" width="352" height="198" alt="" loading="lazy" decoding="async" fetchpriority="low"></picture></span>
           <div><strong style="color: #0d4d77; font-size: 14px;">Drowning Prevention</strong><p style="color: #13304a; font-size: 13px; margin: 4px 0 0 0; line-height: 1.5;">Adults who can swim are dramatically less likely to drown — and more able to help in water emergencies involving children or others.</p></div>
         </div>
       </div>

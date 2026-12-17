@@ -113,7 +113,32 @@
 <meta name="twitter:title" content="Water Safety Month Action Plan: 31 Days to a Safer Summer">
 <meta name="twitter:description" content="National Water Safety Month is May. One concrete action per day to build every layer of drowning prevention before summer begins. Free printable calendar.">
 <meta name="twitter:image" content="https://www.waterwisekids.com/assets/images/waterwisekids-og.png">
-<link rel="stylesheet" href="/assets/css/m-app.css?v=20261009p1" media="(max-width:768px)"><link rel="stylesheet" id="wwk-v4-css" href="/assets/css/wwk-v4.css?v=026care1"><noscript><style>.v4-program-filters{display:none!important}@media(max-width:768px){footer .footer-links{display:flex!important;flex-wrap:wrap;justify-content:center;gap:0 4px;margin:0 0 12px}footer .footer-links a{display:inline-block;min-height:44px;line-height:44px;padding:0 8px}}</style></noscript><script src="/assets/js/wwk-v4.js?v=026care1" defer=""></script></head>
+<link rel="stylesheet" href="/assets/css/m-app.css?v=20261009p1" media="(max-width:768px)"><link rel="stylesheet" id="wwk-v4-css" href="/assets/css/wwk-v4.css?v=026care1"><noscript><style>.v4-program-filters{display:none!important}@media(max-width:768px){footer .footer-links{display:flex!important;flex-wrap:wrap;justify-content:center;gap:0 4px;margin:0 0 12px}footer .footer-links a{display:inline-block;min-height:44px;line-height:44px;padding:0 8px}}</style></noscript><script src="/assets/js/wwk-v4.js?v=026care1" defer=""></script>  <style>
+    .wwk-panel { display:block; position:relative; flex:none; overflow:hidden; background:#e3f1f3; border-radius:12px 12px 0 0; margin:calc(-1 * var(--art-pad,2rem)) calc(-1 * var(--art-pad,2rem)) 1.2rem; }
+    .wwk-panel::before { content:""; display:block; padding-top:var(--art-height,56.25%); }
+    .wwk-panel img { display:block; position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
+    @media screen { .defer-panel-art .wwk-panel:not(.panel-ready) img { display:none; } }
+    @media print { .wwk-panel { display:none; } }
+    body a[data-cta^="swim-bag-related-"], body a[data-cta^="wsm-related-"] { display:block!important; } .panel-more { --art-pad:16px; --art-height:50%; border-radius:9px 9px 0 0; margin-bottom:14px; }
+  </style>
+  <script>
+    (function () {
+      if (!window.IntersectionObserver) return;
+      // Reserve the frame and let native lazy loading handle nearby artwork.
+      var observer = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          if (!entry.isIntersecting) return;
+          entry.target.classList.add('panel-ready');
+          observer.unobserve(entry.target);
+        });
+      }, {rootMargin:'230px 0px'});
+      document.addEventListener('DOMContentLoaded', function () {
+        document.querySelectorAll('.wwk-panel').forEach(function (box) { observer.observe(box); });
+      });
+      document.documentElement.classList.add('defer-panel-art');
+    })();
+  </script>
+</head>
 <body>
   <!-- Google Tag Manager (noscript) -->
   <noscript style="--v4-original-order: 0;"><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-5DN8B3QT" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
@@ -399,27 +424,27 @@
     <h2 style="font-size: 1.2rem; font-weight: 700; color: #075985; margin-bottom: 1.25rem;">Related Water Safety Resources</h2>
     <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(min(240px, 100%), 1fr)); gap: 16px;">
       <a href="/education/family-pool-safety-checklist.html" style="display: block; padding: 16px; border: 1px solid #e0f2fe; border-radius: 10px; text-decoration: none; color: #1f2937; background: #f0f9ff; transition: box-shadow 0.15s;" data-cta="wsm-related-pool-checklist">
-        <div style="font-weight: 700; color: #075985; margin-bottom: 4px;">🔒 Family Pool Safety Checklist</div>
+        <span class="wwk-panel panel-more"><picture><source type="image/avif" srcset="/assets/images/panels/family-pool-safety-checklist-352-d870ae0aab.avif 352w, /assets/images/panels/family-pool-safety-checklist-480-5a9f5bf20b.avif 480w, /assets/images/panels/family-pool-safety-checklist-800-2112378256.avif 800w" sizes="(max-width: 544px) calc(100vw - 48px), (max-width: 800px) calc(50vw - 32px), 300px"><img src="/assets/images/cards/family-pool-safety-checklist-352-babec946.webp" srcset="/assets/images/cards/family-pool-safety-checklist-352-babec946.webp 352w, /assets/images/cards/family-pool-safety-checklist-480-4a3dc5d4.webp 480w, /assets/images/cards/family-pool-safety-checklist-800-3d7c70ed.webp 800w" sizes="(max-width: 544px) calc(100vw - 48px), (max-width: 800px) calc(50vw - 32px), 300px" width="352" height="198" alt="" loading="lazy" decoding="async" fetchpriority="low"></picture></span><div style="font-weight: 700; color: #075985; margin-bottom: 4px;">Family Pool Safety Checklist</div>
         <div style="font-size: 0.88rem; color: #475569;">30-minute annual pool safety audit — barriers, alarms, supervision, emergency prep.</div>
       </a>
       <a href="/education/cpr-basics-parents.html" style="display: block; padding: 16px; border: 1px solid #e0f2fe; border-radius: 10px; text-decoration: none; color: #1f2937; background: #f0f9ff; transition: box-shadow 0.15s;" data-cta="wsm-related-cpr">
-        <div style="font-weight: 700; color: #075985; margin-bottom: 4px;">❤️ CPR Basics for Parents</div>
+        <span class="wwk-panel panel-more"><picture><source type="image/avif" srcset="/assets/images/panels/cpr-basics-parents-352-7e24cf259e.avif 352w, /assets/images/panels/cpr-basics-parents-480-4eb913e747.avif 480w, /assets/images/panels/cpr-basics-parents-800-713f4b274f.avif 800w" sizes="(max-width: 544px) calc(100vw - 48px), (max-width: 800px) calc(50vw - 32px), 300px"><img src="/assets/images/cards/cpr-basics-parents-352-12223f5c.webp" srcset="/assets/images/cards/cpr-basics-parents-352-12223f5c.webp 352w, /assets/images/cards/cpr-basics-parents-480-ffe85ec1.webp 480w, /assets/images/cards/cpr-basics-parents-800-91c370d1.webp 800w" sizes="(max-width: 544px) calc(100vw - 48px), (max-width: 800px) calc(50vw - 32px), 300px" width="352" height="198" alt="" loading="lazy" decoding="async" fetchpriority="low"></picture></span><div style="font-weight: 700; color: #075985; margin-bottom: 4px;">CPR Basics for Parents</div>
         <div style="font-size: 0.88rem; color: #475569;">What every pool-family parent needs to know about child and infant CPR.</div>
       </a>
       <a href="/education/life-jacket-guide.html" style="display: block; padding: 16px; border: 1px solid #e0f2fe; border-radius: 10px; text-decoration: none; color: #1f2937; background: #f0f9ff; transition: box-shadow 0.15s;" data-cta="wsm-related-life-jackets">
-        <div style="font-weight: 700; color: #075985; margin-bottom: 4px;">🛟 USCG Life Jacket Guide</div>
+        <span class="wwk-panel panel-more"><picture><source type="image/avif" srcset="/assets/images/panels/life-jacket-guide-352-77ea8f664c.avif 352w, /assets/images/panels/life-jacket-guide-480-4c2d722d50.avif 480w, /assets/images/panels/life-jacket-guide-800-5cdf1394c9.avif 800w" sizes="(max-width: 544px) calc(100vw - 48px), (max-width: 800px) calc(50vw - 32px), 300px"><img src="/assets/images/cards/life-jacket-guide-352-332385e1.webp" srcset="/assets/images/cards/life-jacket-guide-352-332385e1.webp 352w, /assets/images/cards/life-jacket-guide-480-78eca8ed.webp 480w, /assets/images/cards/life-jacket-guide-800-d689b540.webp 800w" sizes="(max-width: 544px) calc(100vw - 48px), (max-width: 800px) calc(50vw - 32px), 300px" width="352" height="198" alt="" loading="lazy" decoding="async" fetchpriority="low"></picture></span><div style="font-weight: 700; color: #075985; margin-bottom: 4px;">USCG Life Jacket Guide</div>
         <div style="font-size: 0.88rem; color: #475569;">How to choose the right life jacket by weight, activity, and age — and why floaties don't qualify.</div>
       </a>
       <a href="/education/teach-child-to-float.html" style="display: block; padding: 16px; border: 1px solid #e0f2fe; border-radius: 10px; text-decoration: none; color: #1f2937; background: #f0f9ff; transition: box-shadow 0.15s;" data-cta="wsm-related-float">
-        <div style="font-weight: 700; color: #075985; margin-bottom: 4px;">🏊 Teach Your Child to Float</div>
+        <span class="wwk-panel panel-more"><picture><img src="/assets/images/cards/teach-child-to-float-352-4db7c932.webp" srcset="/assets/images/cards/teach-child-to-float-352-4db7c932.webp 352w, /assets/images/cards/teach-child-to-float-480-4f4103f9.webp 480w, /assets/images/cards/teach-child-to-float-800-a0da060e.webp 800w" sizes="(max-width: 544px) calc(100vw - 48px), (max-width: 800px) calc(50vw - 32px), 300px" width="352" height="198" alt="" loading="lazy" decoding="async" fetchpriority="low"></picture></span><div style="font-weight: 700; color: #075985; margin-bottom: 4px;">Teach Your Child to Float</div>
         <div style="font-size: 0.88rem; color: #475569;">Step-by-step guide for teaching the back float — the most important survival skill.</div>
       </a>
       <a href="/education/when-to-start-swim-lessons.html" style="display: block; padding: 16px; border: 1px solid #e0f2fe; border-radius: 10px; text-decoration: none; color: #1f2937; background: #f0f9ff; transition: box-shadow 0.15s;" data-cta="wsm-related-lessons">
-        <div style="font-weight: 700; color: #075985; margin-bottom: 4px;">🎓 When to Start Swim Lessons</div>
+        <span class="wwk-panel panel-more"><picture><source type="image/avif" srcset="/assets/images/panels/when-to-start-swim-lessons-352-c77dc440ad.avif 352w, /assets/images/panels/when-to-start-swim-lessons-480-07a518b4a5.avif 480w, /assets/images/panels/when-to-start-swim-lessons-800-bc6914441a.avif 800w" sizes="(max-width: 544px) calc(100vw - 48px), (max-width: 800px) calc(50vw - 32px), 300px"><img src="/assets/images/cards/when-to-start-swim-lessons-352-e92a4130.webp" srcset="/assets/images/cards/when-to-start-swim-lessons-352-e92a4130.webp 352w, /assets/images/cards/when-to-start-swim-lessons-480-73b0e7d1.webp 480w, /assets/images/cards/when-to-start-swim-lessons-800-7c3dc223.webp 800w" sizes="(max-width: 544px) calc(100vw - 48px), (max-width: 800px) calc(50vw - 32px), 300px" width="352" height="198" alt="" loading="lazy" decoding="async" fetchpriority="low"></picture></span><div style="font-weight: 700; color: #075985; margin-bottom: 4px;">When to Start Swim Lessons</div>
         <div style="font-size: 0.88rem; color: #475569;">AAP guidelines and age-by-age swim readiness — when and how to enroll your child.</div>
       </a>
       <a href="/education/family-water-safety-plan.html" style="display: block; padding: 16px; border: 1px solid #e0f2fe; border-radius: 10px; text-decoration: none; color: #1f2937; background: #f0f9ff; transition: box-shadow 0.15s;" data-cta="wsm-related-safety-plan">
-        <div style="font-weight: 700; color: #075985; margin-bottom: 4px;">📋 Family Water Emergency Plan</div>
+        <span class="wwk-panel panel-more"><picture><source type="image/avif" srcset="/assets/images/panels/family-water-safety-plan-352-8c7519c976.avif 352w, /assets/images/panels/family-water-safety-plan-480-50794b2b84.avif 480w, /assets/images/panels/family-water-safety-plan-800-4ee794302c.avif 800w" sizes="(max-width: 544px) calc(100vw - 48px), (max-width: 800px) calc(50vw - 32px), 300px"><img src="/assets/images/cards/family-water-safety-plan-352-9fe128f9.webp" srcset="/assets/images/cards/family-water-safety-plan-352-9fe128f9.webp 352w, /assets/images/cards/family-water-safety-plan-480-dc47e040.webp 480w, /assets/images/cards/family-water-safety-plan-800-50a5a90e.webp 800w" sizes="(max-width: 544px) calc(100vw - 48px), (max-width: 800px) calc(50vw - 32px), 300px" width="352" height="198" alt="" loading="lazy" decoding="async" fetchpriority="low"></picture></span><div style="font-weight: 700; color: #075985; margin-bottom: 4px;">Family Water Emergency Plan</div>
         <div style="font-size: 0.88rem; color: #475569;">Build a complete emergency response plan your whole household can follow in 15 minutes.</div>
       </a>
     </div>
