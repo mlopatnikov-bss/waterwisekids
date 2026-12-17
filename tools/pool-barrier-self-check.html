@@ -292,13 +292,16 @@
         </div>
 
         <div class="pbsc-q" data-q="rails">
-          <p class="pbsc-qt">On a fence with horizontal rails: is the distance between the top edges of the rails 45 inches or more?</p>
-          <p class="pbsc-hint">This single measurement decides your spacing rule. At 45 inches or more the rails are too far apart to climb, and vertical members may be up to 4 inches apart. Under 45 inches, vertical spacing drops to 1¾ inches and the rails must move to the pool side.</p>
+          <p class="pbsc-qt">How far apart are the horizontal rails, and how wide are the openings?</p>
+          <p class="pbsc-hint">Measure from the top edge of the lower rail to the top edge of the upper rail. Under 45 inches, the rails should face the pool and gaps between pickets should be no wider than 1¾ inches. At 45 inches or more, the picket limit is 4 inches. In both cases, check that any decorative cutouts are no wider than 1¾ inches.</p>
           <div class="pbsc-opts">
-            <label><input type="radio" name="rails" value="far"> 45 inches or more apart</label>
-            <label><input type="radio" name="rails" value="near-poolside"> Less than 45 inches, and the rails are on the pool side</label>
-            <label><input type="radio" name="rails" value="near-outside"> Less than 45 inches, and the rails face the yard</label>
-            <label><input type="radio" name="rails" value="na"> Not applicable to my fence</label>
+            <label><input type="radio" name="rails" value="far"> 45 inches or more, with picket gaps and cutouts within those limits</label>
+            <label><input type="radio" name="rails" value="far-wide"> 45 inches or more, with a picket gap over 4 inches or a cutout over 1¾ inches</label>
+            <label><input type="radio" name="rails" value="near-checked"> Under 45 inches, pool side, with all picket gaps and cutouts at or below 1¾ inches</label>
+            <label><input type="radio" name="rails" value="near-wide"> Under 45 inches, pool side, with a picket gap or cutout over 1¾ inches</label>
+            <label><input type="radio" name="rails" value="near-outside"> Under 45 inches, with rails facing the yard</label>
+            <label><input type="radio" name="rails" value="unsure"> I still need to check the rails or measure the openings</label>
+            <label><input type="radio" name="rails" value="na"> My fence has no horizontal rails</label>
           </div>
         </div>
 
@@ -521,8 +524,17 @@
        t:'Close the gap under the barrier.',
        d:'4 inches over a solid surface, 2 inches over grass or gravel because a child can dig, 1 inch for removable mesh.'},
       {q:'rails',band:'soon',fail:['near-outside'],
-       t:'Move the horizontal rails to the pool side, or reduce vertical spacing to 1¾ inches.',
-       d:'With rails less than 45 inches apart on the yard side, the fence is a ladder. Either relocate the rails or bring the vertical members to 1¾ inches, which denies a foothold.'},
+       t:'Move the horizontal rails to the pool side and check every opening.',
+       d:'With rails under 45 inches apart, keep them on the pool side and limit both picket gaps and decorative cutouts to 1¾ inches. Narrow gaps alone still leave a foothold on the yard side.'},
+      {q:'rails',band:'soon',fail:['near-wide'],
+       t:'Narrow the openings between pickets and in decorative cutouts.',
+       d:'Even with the rails on the pool side, when they are under 45 inches apart each opening should be no wider than 1¾ inches.'},
+      {q:'rails',band:'soon',fail:['far-wide'],
+       t:'Reduce oversized picket gaps or cutouts.',
+       d:'For rails 45 inches or more apart, keep picket gaps at or below 4 inches and decorative cutouts at or below 1¾ inches.'},
+      {q:'rails',band:'verify',fail:['unsure','na'],cond:function(a){return a.rails==='unsure'||a.ftype==='picket';},
+       t:'Check the rail position and measure the openings.',
+       d:'Measure rail spacing from top edge to top edge. Under 45 inches, check for pool-side rails and picket gaps no wider than 1¾ inches. At 45 inches or more, check for gaps no wider than 4 inches. Always check decorative cutouts against the 1¾-inch limit.'},
       {q:'outward',band:'soon',fail:['no'],
        t:'Re-hang the gate so it opens outward, away from the pool.',
        d:'An outward-swinging gate means a child pushing on it is pushing it closed.'},
@@ -535,7 +547,7 @@
     ];
 
     var FTYPE={
-      picket:'Vertical picket or panel fence: spacing between vertical members should not exceed 1¾ inches, and decorative cutouts are held to 1¾ inches either way. Where the horizontal rails are 45 inches or more apart, vertical spacing up to 4 inches is acceptable.',
+      picket:'For rails under 45 inches apart, use pool-side rails and keep picket gaps at or below 1¾ inches. For rails 45 inches or more apart, the picket gap limit is 4 inches. The limit for decorative cutouts is always 1¾ inches.',
       chain:'Chain link: mesh openings should not exceed 1¼ inches square. Standard residential chain link is woven near 2 inches and fails as installed — the accepted remedy is slats fastened at the top or bottom that reduce the openings to no more than 1¾ inches.',
       lattice:'Lattice or diagonal members: the maximum opening formed by the diagonals should be no more than 1¾ inches. Most decorative garden lattice is milled well above that.',
       mesh:'Removable mesh: covered by ASTM F2286. Still at least 48 inches tall, support posts extending at least 3 inches below grade and spaced no more than 40 inches apart, and the bottom of the mesh no more than 1 inch above the deck.',
@@ -556,6 +568,12 @@
     }
 
     function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');}
+
+    FORM.addEventListener('change',function(){
+      if(RES.firstChild){
+        RES.textContent='Answers changed. Select “Show my punch list” again before printing.';
+      }
+    });
 
     GO.addEventListener('click',function(){
       var miss=required();
