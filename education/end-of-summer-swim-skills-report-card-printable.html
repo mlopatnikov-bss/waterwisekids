@@ -29,9 +29,9 @@
   "@context": "https://schema.org",
   "@type": "Article",
   "headline": "End-of-Summer Swim Skills Report Card for Kids (Printable)",
-  "description": "A printable report card that scores a child on 10 core water skills across comfort, survival, and competency, with a plan for fall, on one page.",
+  "description": "A printable report card that records ten skills observed in supervised lessons, with a plan for fall, on one page.",
   "datePublished": "2026-07-28",
-  "dateModified": "2026-07-28",
+  "dateModified": "2026-12-20",
   "author": {
     "@type": "Organization",
     "name": "WaterWiseKids Editorial Team"
@@ -90,6 +90,20 @@
     .rc-key.yellow { border-color: #d97706; }
     .rc-key.green { border-color: #16a34a; }
     @media (max-width: 560px) { .info-grid { grid-template-columns: 1fr; } }
+    @media print {
+      @page { margin: 0.4in; }
+      .cl-header { margin-bottom: 8px; padding-bottom: 5px; }
+      .cl-header h1 { font-size: 17pt; margin-bottom: 2px; }
+      .cl-header .cl-brand { margin-top: 2px; }
+      .cl-section { margin-bottom: 8px; }
+      .cl-section-title { margin-bottom: 3px; padding-bottom: 2px; }
+      .rc-item, .cl-item, .info-line { padding: 3px 0; break-inside: avoid; }
+      .rc-legend { gap: 10px; margin-bottom: 6px; }
+      .cl-emergency { padding: 5px 10px; margin-top: 8px; }
+      .cl-emergency-title, .cl-header p { margin-bottom: 2px; }
+      .info-grid { row-gap: 3px; margin-top: 2px; }
+      .cl-footer { margin-top: 8px; padding-top: 5px; }
+    }
   </style>
 <link rel="stylesheet" href="/assets/css/m-app.css?v=20261009p1" media="(max-width:768px)"><link rel="stylesheet" id="wwk-v4-css" href="/assets/css/wwk-v4.css?v=026care1"><noscript><style>.v4-program-filters{display:none!important}@media(max-width:768px){footer .footer-links{display:flex!important;flex-wrap:wrap;justify-content:center;gap:0 4px;margin:0 0 12px}footer .footer-links a{display:inline-block;min-height:44px;line-height:44px;padding:0 8px}}</style></noscript><script src="/assets/js/wwk-v4.js?v=026care1" defer=""></script></head>
 <body>
@@ -144,7 +158,7 @@
 
       <div class="cl-header">
         <h1>End-of-Summer Swim Skills Report Card</h1>
-        <p class="cl-subtitle">Score your child on 10 core water skills before summer ends. Watch each skill, then mark it — the pattern shows your child's true level and exactly what to work on this fall.</p>
+        <p class="cl-subtitle">Record progress from supervised lessons. Leave uncertain skills blank. Leave deep-water assessment to a qualified swim instructor.</p>
         <p class="cl-brand">WaterWiseKids.com — Free water safety education for families</p>
       </div>
 
@@ -160,7 +174,7 @@
       <div class="rc-legend">
         <span><span class="rc-key red"></span> <strong>Not Yet</strong> — can't do it yet</span>
         <span><span class="rc-key yellow"></span> <strong>Getting There</strong> — with help / sometimes</span>
-        <span><span class="rc-key green"></span> <strong>Solid</strong> — reliably, every time</span>
+        <span><span class="rc-key green"></span> <strong>Solid</strong> — consistent in lessons</span>
       </div>
 
       <!-- STAGE 1: COMFORT -->
@@ -182,7 +196,7 @@
 
       <!-- STAGE 3: COMPETENCY -->
       <div class="cl-section">
-        <h2 class="cl-section-title">🏊 Stage 3 — Water Competency (the goal)</h2>
+        <h2 class="cl-section-title">🏊 Stage 3 — Swimming to an Exit</h2>
         <div class="rc-item"><div class="rc-text"><strong>8. Jumps in &amp; returns to the surface.</strong> Enters water over their head and comes back up under control.</div><div class="rc-score"><div class="rc-box red"></div><div class="rc-box yellow"></div><div class="rc-box green"></div></div></div>
         <div class="rc-item"><div class="rc-text"><strong>9. Floats or treads water for 1 minute.</strong> Stays at the surface and breathes for a full 60 seconds.</div><div class="rc-score"><div class="rc-box red"></div><div class="rc-box yellow"></div><div class="rc-box green"></div></div></div>
         <div class="rc-item"><div class="rc-text"><strong>10. Swims ~25 yards &amp; climbs out.</strong> Turns to find an exit, swims to it, and gets out (no ladder, if in a pool).</div><div class="rc-score"><div class="rc-box red"></div><div class="rc-box yellow"></div><div class="rc-box green"></div></div></div>
@@ -190,12 +204,12 @@
 
       <!-- SCORING KEY -->
       <div class="cl-section">
-        <h2 class="cl-section-title">🔍 What Your Scores Mean</h2>
+        <h2 class="cl-section-title">🔍 How to Read Each Skill</h2>
         <ul class="cl-items">
-          <li class="cl-item"><div class="cl-checkbox"></div><span><strong>Mostly red:</strong> your child is a true beginner — focus on comfort and foundational survival skills with a survival-first program. Totally normal for young or new swimmers.</span></li>
-          <li class="cl-item"><div class="cl-checkbox"></div><span><strong>Mix of yellow &amp; green:</strong> real progress — circle the first yellow or red skill and make it this fall's focus.</span></li>
-          <li class="cl-item"><div class="cl-checkbox"></div><span><strong>Mostly green:</strong> water competent for their level — keep practicing so skills don't fade over the break.</span></li>
-          <li class="cl-item"><div class="cl-checkbox"></div><span><strong>Remember:</strong> no child is ever “drown-proof.” Every score still requires constant supervision, barriers, and life jackets for weak swimmers.</span></li>
+          <li class="cl-item"><div class="cl-checkbox"></div><span><strong>Red or yellow</strong> — Ask a qualified swim instructor about each skill that needs help.</span></li>
+          <li class="cl-item"><div class="cl-checkbox"></div><span><strong>Blank</strong> — Ask the instructor to assess it. Leave deep-water skills to the instructor.</span></li>
+          <li class="cl-item"><div class="cl-checkbox"></div><span><strong>Green</strong> — A skill your child has shown. Even ten greens cannot establish water competence.</span></li>
+          <li class="cl-item"><div class="cl-checkbox"></div><span><strong>Always</strong> — Give children close, constant supervision. Keep young or weak swimmers within arm’s reach.</span></li>
         </ul>
       </div>
 
@@ -203,7 +217,7 @@
       <div class="cl-emergency">
         <h2 class="cl-emergency-title">Our Fall Plan — Fill This In</h2>
         <div class="info-grid">
-          <div class="info-line"><strong>Skills solid (green):</strong> ____ of 10</div>
+          <div class="info-line"><strong>Ask the instructor about</strong> __________</div>
           <div class="info-line"><strong>This fall's focus skill:</strong> ___________</div>
           <div class="info-line"><strong>Swim program / instructor:</strong> _________</div>
           <div class="info-line"><strong>Next lesson start date:</strong> ___________</div>
@@ -257,7 +271,7 @@
   <div class="screen-cta" style="--v4-original-order: 5;">
     <div class="screen-cta-card">
       <h2>Fall Is How Kids Keep — and Build — These Skills</h2>
-      <p>Every red and yellow on your report card is a skill a good fall program will close. Formal swim lessons reduce drowning risk by up to 88% for children ages 1–4. Find a survival-first program near you and start the season ahead.</p>
+      <p>Bring the card to a qualified instructor. Ask what your child can practice safely and what support they need. Keep supervising closely at every skill level.</p>
       <a href="/swim-lessons/" data-cta="end-of-summer-swim-skills-report-card-printable-find-lessons">Find Swim Lessons Near You</a>
     </div>
   </div>
