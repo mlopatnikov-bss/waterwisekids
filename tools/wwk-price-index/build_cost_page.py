@@ -124,7 +124,7 @@ def structured_data(data: dict) -> tuple[str, str]:
         "dateModified": data["as_of"],
         "temporalCoverage": data["as_of"],
         "spatialCoverage": [
-            {"@type": "State", "name": state}
+            {"@type": "Place", "name": f"{state}, United States"}
             for state in sorted({row["state"] for row in data["observations"]})
         ],
         "version": f"pilot-{data['as_of']}",
@@ -157,11 +157,14 @@ def replace_jsonld(document: str, article_json: str, dataset_json: str) -> str:
         if kind == "Article" and not article_done:
             replacements.append((match.start(), match.end(), f'<script type="application/ld+json">\n{article_json}\n</script>'))
             article_done = True
-        elif kind in {"FAQPage", "Dataset"} and not dataset_done:
-            replacements.append((match.start(), match.end(), f'<script type="application/ld+json">\n{dataset_json}\n</script>'))
+        elif kind == "Dataset":
+            if value.get("url") != json.loads(dataset_json)["url"]:
+                raise RuntimeError("Unexpected additional dataset")
+            replacement = "" if dataset_done else f'<script type="application/ld+json">\n{dataset_json}\n</script>'
+            replacements.append((match.start(), match.end(), replacement))
             dataset_done = True
     if not article_done or not dataset_done:
-        raise RuntimeError("Could not find Article and FAQPage JSON-LD blocks")
+        raise RuntimeError("Could not find Article and Dataset JSON-LD blocks")
     for start, end, replacement in reversed(replacements):
         document = document[:start] + replacement + document[end:]
     return document
