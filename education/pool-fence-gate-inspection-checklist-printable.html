@@ -27,6 +27,25 @@
 <meta name="twitter:image" content="https://www.waterwisekids.com/assets/images/waterwisekids-og.png">
   <link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,400&amp;display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/assets/css/printable-checklist.css?v=20261012e027">
+  <style>
+    @media print {
+      @page { margin: 0.42in; }
+      body, .checklist-page, .checklist-card { margin:0!important; padding:0!important; display:block!important; }
+      .screen-cta-card, .cl-brand, .cl-cta, .related-articles { display:none!important; }
+      .checklist-card .inspection-columns { display:grid; grid-template-columns:1fr 1fr; column-gap:18pt; grid-template-rows:auto 1fr; align-items:start; }
+      .inspection-columns > div:nth-child(2) { grid-column:2; grid-row:1 / 3; }
+      .checklist-card .cl-header { padding:0 0 5pt; margin:0 0 6pt; }
+      .checklist-card .cl-header h1 { font-size:16pt; margin:0; }
+      .checklist-card .cl-header p, .checklist-card .cl-footer p { font:10pt/1.2 Arial,sans-serif; margin:2pt 0; }
+      .checklist-card .cl-header + div { margin-bottom:4pt!important; gap:4pt!important; }
+      .checklist-card .cl-section, .checklist-card .cl-footer { margin:0; padding:0; }
+      .checklist-card .cl-section-title, .checklist-card .cl-emergency-title { font: bold 11pt/1.18 Arial,sans-serif; margin:6pt 0 4pt; padding:0 0 2pt; }
+      .checklist-card .cl-items { margin:0; padding:0; }
+      .checklist-card .cl-item { margin:0 0 6pt; padding:0; gap:5pt; font:10.5pt/1.2 Arial,sans-serif; }
+      .checklist-card .cl-checkbox { width:9pt; height:9pt; min-width:9pt; margin-top:1pt; }
+      .checklist-card .cl-emergency { margin:5pt 0; padding:0 5pt; }
+    }
+  </style>
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -34,7 +53,7 @@
   "headline": "Printable Pool Fence & Gate Inspection Checklist",
   "description": "Free printable annual pool fence and gate inspection checklist. CPSC-aligned barrier safety audit you can complete in 15 minutes.",
   "datePublished": "2026-04-23",
-  "dateModified": "2026-04-23",
+  "dateModified": "2026-12-27",
   "author": {
     "@type": "Organization",
     "name": "WaterWiseKids Editorial Team"
@@ -122,9 +141,9 @@
 
       <div class="cl-header">
         <h1>Pool Fence &amp; Gate Inspection Checklist</h1>
-        <p class="cl-subtitle">A 15-minute annual audit of your pool's most important safety barrier</p>
+        <p class="cl-subtitle">Keep children away while testing. Block access if any check fails.</p>
         <p class="cl-brand">WaterWiseKids.com — Free water safety education for families</p>
-        <p style="font-size: 0.8rem; color: #6b7280; margin-top: 6px;">Complete before pool season opens, then re-check after any storm, heavy wind, or pool maintenance work.</p>
+        <p>Use CPSC guidance below and confirm local rules, which may be stricter.</p>
       </div>
 
       <!-- POOL INFO FILL-IN -->
@@ -135,82 +154,83 @@
         <div><strong>Next inspection due:</strong> <span style="border-bottom: 1px solid #9ca3af; display: inline-block; width: 55%; min-width: 100px;">&nbsp;</span></div>
       </div>
 
-      <!-- SECTION 1: HEIGHT & COVERAGE -->
+      <div class="inspection-columns"><div>
       <div class="cl-section">
-        <h2 class="cl-section-title">📏 Fence Height &amp; Coverage</h2>
+        <h2 class="cl-section-title">Fence Height &amp; Coverage</h2>
         <ul class="cl-items">
-          <li class="cl-item"><div class="cl-checkbox"></div><span><strong>Fence is at least 48 inches (4 feet) tall</strong> — measured from the ground outside the fence to the top of the barrier. The CPSC minimum; 60 inches is safer.</span></li>
-          <li class="cl-item"><div class="cl-checkbox"></div><span><strong>Four-sided isolation fencing</strong> — the fence separates the pool from the house and yard on all four sides. A three-sided fence using the house as the fourth wall is NOT isolation fencing.</span></li>
-          <li class="cl-item"><div class="cl-checkbox"></div><span><strong>No gap larger than 4 inches under the fence</strong> — walk the full perimeter and check every low spot. Ground erosion, burrowing animals, and pet digging create new gaps over time.</span></li>
-          <li class="cl-item"><div class="cl-checkbox"></div><span><strong>No climbable objects within 36 inches of the outside of the fence</strong> — trash cans, coolers, pool equipment, patio furniture, tree limbs, and planters all become ladders for a determined toddler.</span></li>
-          <li class="cl-item"><div class="cl-checkbox"></div><span><strong>Fence is solid and stable</strong> — push firmly on every section. No loose posts, rotting wood, rusted-through metal, or wobbly segments.</span></li>
+          <li class="cl-item"><div class="cl-checkbox"></div><span><strong>Height at least 48 inches</strong> from the pool-side surface. Check outside for footholds.</span></li>
+          <li class="cl-item"><div class="cl-checkbox"></div><span>Four sides separate the pool from the house and yard.</span></li>
+          <li class="cl-item"><div class="cl-checkbox"></div><span><strong>Under fence and closed gate</strong>, measure outside. Maximum 4 inches over concrete or other solid surfaces, 2 inches over grass, soil or pebbles, 1 inch for removable mesh on any surface.</span></li>
+          <li class="cl-item"><div class="cl-checkbox"></div><span>Keep furniture, bins and ladders away from the fence.</span></li>
+          <li class="cl-item"><div class="cl-checkbox"></div><span>Posts and panels are secure, with no rust holes or rot.</span></li>
         </ul>
       </div>
 
       <!-- SECTION 2: THE FOUR-INCH RULE -->
       <div class="cl-section">
-        <h2 class="cl-section-title">📐 The Four-Inch Rule (Openings &amp; Gaps)</h2>
+        <h2 class="cl-section-title">Openings and fence design</h2>
         <ul class="cl-items">
-          <li class="cl-item"><div class="cl-checkbox"></div><span><strong>Vertical slats are less than 4 inches apart</strong> — use a tape measure or a 4-inch ball. If the ball fits through, a small child's torso can follow.</span></li>
-          <li class="cl-item"><div class="cl-checkbox"></div><span><strong>Decorative cutouts are less than 1¾ inches wide</strong> — lattice, scroll work, or cut-outs that exceed this give a foothold for climbing.</span></li>
-          <li class="cl-item"><div class="cl-checkbox"></div><span><strong>Chain-link mesh is no larger than 1¾ inches</strong> — wider mesh makes an easy ladder. Slat the openings if your mesh is too wide.</span></li>
-          <li class="cl-item"><div class="cl-checkbox"></div><span><strong>Horizontal rails are spaced at least 45 inches apart</strong> — closer horizontal rails create a ladder. If yours are close together, the vertical slats between them must be under 1¾ inches.</span></li>
-          <li class="cl-item"><div class="cl-checkbox"></div><span><strong>No gap between fence sections exceeds 4 inches</strong> — check every seam, corner, and join where the fence meets the house or another structure.</span></li>
+          <li class="cl-item"><div class="cl-checkbox"></div><span>A rigid 4-inch-diameter sphere cannot pass through any opening, including corners and gate edges.</span></li>
+          <li class="cl-item"><div class="cl-checkbox"></div><span>Lattice and decorative cutouts are at most 1¾ inches wide.</span></li>
+          <li class="cl-item"><div class="cl-checkbox"></div><span>Chain link is at most 1¼ inches square, unless slats fastened at the top or bottom reduce openings to 1¾ inches or less.</span></li>
+          <li class="cl-item"><div class="cl-checkbox"></div><span>Measure rail tops vertically. Under 45 inches apart, rails face the pool and picket gaps are at most 1¾ inches.</span></li>
+          <li class="cl-item"><div class="cl-checkbox"></div><span>Over 45 inches apart, picket gaps are at most 4 inches and pass the sphere test. At exactly 45 inches, use the tighter check pending local confirmation.</span></li>
         </ul>
       </div>
 
-      <!-- SECTION 3: GATE & HARDWARE -->
+      </div><div>
       <div class="cl-section">
-        <h2 class="cl-section-title">🔒 Gate &amp; Hardware</h2>
+        <h2 class="cl-section-title">Gate &amp; Hardware</h2>
         <ul class="cl-items">
-          <li class="cl-item"><div class="cl-checkbox"></div><span><strong>Self-closing gate closes from any open position</strong> — open the gate to 6 inches and release; it must swing fully shut and latch on its own. Repeat from 45°, 90°, and fully open.</span></li>
-          <li class="cl-item"><div class="cl-checkbox"></div><span><strong>Self-latching hardware engages every time</strong> — the latch catches automatically when the gate closes. No manual push required.</span></li>
-          <li class="cl-item"><div class="cl-checkbox"></div><span><strong>Latch is at least 54 inches above the ground</strong> — or, if lower, located on the pool side with no opening larger than ½ inch within 18 inches of the latch (prevents reach-through).</span></li>
-          <li class="cl-item"><div class="cl-checkbox"></div><span><strong>Gate opens outward, away from the pool</strong> — an outward-swinging gate resists a child pushing from inside and closes in the direction of gravity if hinges slip.</span></li>
-          <li class="cl-item"><div class="cl-checkbox"></div><span><strong>Hinges are rust-free and tight</strong> — lubricate hinges; tighten loose screws. A sagging gate will not self-close.</span></li>
-          <li class="cl-item"><div class="cl-checkbox"></div><span><strong>No temporary fixes in place</strong> — no bungee cords, zip ties, propping rocks, or duct tape substituting for proper hardware. Replace broken parts immediately.</span></li>
-          <li class="cl-item"><div class="cl-checkbox"></div><span><strong>Every gate is locked when the pool is not in use</strong> — a padlock, keyed lock, or keypad lock confirms the gate cannot be opened by a child or guest.</span></li>
+          <li class="cl-item"><div class="cl-checkbox"></div><span>Pedestrian gate closes and latches unaided from a few inches open, halfway and fully open.</span></li>
+          <li class="cl-item"><div class="cl-checkbox"></div><span>Without touching the release, gently try to open it. The latch holds.</span></li>
+          <li class="cl-item"><div class="cl-checkbox"></div><span><strong>Latch release below 54 inches from the gate bottom?</strong> It is on the pool side, at least 3 inches below the gate top. No opening in the gate or fence exceeds ½ inch within 18 inches of the release.</span></li>
+          <li class="cl-item"><div class="cl-checkbox"></div><span>Pedestrian gate swings away from the pool.</span></li>
+          <li class="cl-item"><div class="cl-checkbox"></div><span>Hinges and latch are secure and move freely.</span></li>
+          <li class="cl-item"><div class="cl-checkbox"></div><span>Nothing props the gate open or substitutes for a latch.</span></li>
+          <li class="cl-item"><div class="cl-checkbox"></div><span>All gates have locks and self-latch. Lock when not in use.</span></li>
         </ul>
       </div>
 
       <!-- SECTION 4: PERIMETER & DRAINAGE -->
       <div class="cl-section">
-        <h2 class="cl-section-title">🌳 Perimeter, Drainage &amp; Surroundings</h2>
+        <h2 class="cl-section-title">Perimeter, Drainage &amp; Surroundings</h2>
         <ul class="cl-items">
-          <li class="cl-item"><div class="cl-checkbox"></div><span><strong>Ground under the fence is level</strong> — fill washouts, ruts, and animal burrows that create openings under the barrier.</span></li>
-          <li class="cl-item"><div class="cl-checkbox"></div><span><strong>No landscaping acts as a step</strong> — retaining walls, raised beds, decorative rocks, and mulch piles next to the fence shorten the effective barrier height.</span></li>
-          <li class="cl-item"><div class="cl-checkbox"></div><span><strong>Tree branches do not overhang the fence</strong> — trim any limb that could be used to climb over or fall onto the fence.</span></li>
-          <li class="cl-item"><div class="cl-checkbox"></div><span><strong>Pool equipment is outside the fenced area</strong> — pumps, heaters, and chemical storage should not sit adjacent to the fence on the outside, where they become climbing aids.</span></li>
-          <li class="cl-item"><div class="cl-checkbox"></div><span><strong>Door alarms on any house-to-pool doors</strong> — if the house wall borders the pool area, every door from the house must have a door alarm (UL 2017 rated) as an additional layer.</span></li>
+          <li class="cl-item"><div class="cl-checkbox"></div><span>Measure at low spots. A 3-inch gap over grass fails.</span></li>
+          <li class="cl-item"><div class="cl-checkbox"></div><span>No retaining walls, raised beds or rocks create steps.</span></li>
+          <li class="cl-item"><div class="cl-checkbox"></div><span>No branch gives a child a route over the fence.</span></li>
+          <li class="cl-item"><div class="cl-checkbox"></div><span>Pool equipment cannot serve as a foothold.</span></li>
+          <li class="cl-item"><div class="cl-checkbox"></div><span>Check direct house access with your local inspector. Test any door alarms and other safeguards.</span></li>
         </ul>
       </div>
 
       <!-- SECTION 5: AFTER-STORM RE-CHECK -->
       <div class="cl-section">
-        <h2 class="cl-section-title">⛈ After-Storm &amp; Seasonal Re-Check</h2>
+        <h2 class="cl-section-title">After-Storm &amp; Seasonal Re-Check</h2>
         <ul class="cl-items">
-          <li class="cl-item"><div class="cl-checkbox"></div><span><strong>Fence posts are plumb and anchored</strong> — high winds can shift posts, especially in sandy or wet soil. Push-test every post after heavy weather.</span></li>
-          <li class="cl-item"><div class="cl-checkbox"></div><span><strong>No debris propping the gate open</strong> — fallen branches, pool toys, outdoor furniture, or mulch can wedge the gate. Clear the gate swing path.</span></li>
-          <li class="cl-item"><div class="cl-checkbox"></div><span><strong>Gate still self-closes after a storm</strong> — wind can bend hinges and move pins. Re-test the self-close and self-latch every time after severe weather.</span></li>
-          <li class="cl-item"><div class="cl-checkbox"></div><span><strong>No new gaps under the fence</strong> — heavy rain causes washouts. Walk the perimeter after every major storm looking for new low points.</span></li>
-          <li class="cl-item"><div class="cl-checkbox"></div><span><strong>Re-inspect after any pool maintenance</strong> — contractors often prop gates open. Confirm every gate is restored to self-closing, self-latching condition when work is done.</span></li>
+          <li class="cl-item"><div class="cl-checkbox"></div><span>Recheck after storms, yard work and pool repairs.</span></li>
+          <li class="cl-item"><div class="cl-checkbox"></div><span>Remove debris from the gate swing path.</span></li>
+          <li class="cl-item"><div class="cl-checkbox"></div><span>Test closing and latching again without a push.</span></li>
+          <li class="cl-item"><div class="cl-checkbox"></div><span>Look for washouts and remeasure ground gaps.</span></li>
+          <li class="cl-item"><div class="cl-checkbox"></div><span>Check for leaning posts and loose panels.</span></li>
         </ul>
       </div>
 
+      </div>
       <!-- CRITICAL REMINDERS -->
       <div class="cl-emergency">
         <h2 class="cl-emergency-title">Critical Reminders</h2>
         <ul class="cl-items">
-          <li class="cl-item"><div class="cl-checkbox"></div><span><strong>A fence is one layer — not the only layer</strong> — four-sided isolation fencing prevents up to 83% of childhood pool drownings (CPSC), but no fence replaces active supervision, swim skills, and rescue readiness.</span></li>
-          <li class="cl-item"><div class="cl-checkbox"></div><span><strong>Fix problems the day you find them</strong> — a gate that does not self-close is not a partial fence. It is an open pool. Close the pool to children until the fence is repaired.</span></li>
-          <li class="cl-item"><div class="cl-checkbox"></div><span><strong>Replace, don't patch, failed hardware</strong> — latches and closers wear out. Outdoor-rated self-closing hinges and magnetic latches typically last 5–10 years; replace on schedule, not just when broken.</span></li>
-          <li class="cl-item"><div class="cl-checkbox"></div><span><strong>Check local code after any major change</strong> — replacing a section, adding a gate, or altering your yard may trigger a permit or code re-inspection. Your municipal code may exceed CPSC minimums.</span></li>
+          <li class="cl-item"><div class="cl-checkbox"></div><span>Watch children closely and without distractions near water, even after swim lessons.</span></li>
+          <li class="cl-item"><div class="cl-checkbox"></div><span>Block access immediately after a failed check. Repair and retest before anyone swims.</span></li>
+          <li class="cl-item"><div class="cl-checkbox"></div><span>Replace broken hardware. Never improvise a latch.</span></li>
+          <li class="cl-item"><div class="cl-checkbox"></div><span>Confirm local code and permit rules before alterations.</span></li>
         </ul>
       </div>
-
+      </div>
       <div class="cl-footer">
         <p>Created by <a href="https://www.waterwisekids.com">WaterWiseKids.com</a> — Free water safety education for families</p>
-        <p style="margin-top: 4px;">Sources: U.S. Consumer Product Safety Commission (CPSC Pub 362), CDC, American Academy of Pediatrics, National <a href="/education/drowning-prevention-guide.html">Drowning Prevention</a> Alliance, ASTM F2286 (safety fencing)</p>
+        <p>Sources include <a href="https://www.cpsc.gov/s3fs-public/SafetyBarrierGuidelinesPub362_0423.pdf">CPSC Publication 362</a> and <a href="https://www.cdc.gov/drowning/risk-factors/index.html">CDC drowning risk factors</a>. See our <a href="/education/drowning-prevention-guide.html">Drowning Prevention</a> guide.</p>
         <p class="cl-cta" style="margin-top: 4px;"><a href="https://www.waterwisekids.com/education/">Browse all free water safety guides</a></p>
       </div>
 
@@ -218,7 +238,7 @@
   </div>
 
     <!-- SCREEN-ONLY: RELATED GUIDES -->
-  <div style="max-width: 700px; margin: 2rem auto; padding: 0px 1rem; --v4-original-order: 4;">
+  <div class="screen-only" style="max-width: 700px; margin: 2rem auto; padding: 0px 1rem; --v4-original-order: 4;">
     <h2 style="font-size:1.3rem;font-weight:700;color:#0c4a6e;margin-bottom:1rem;">Related Water Safety Guides</h2>
     <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(min(200px, 100%),1fr));gap:0.75rem;">
       <a href="/education/backyard-pool-fence-requirements.html" class="related-card" style="display:block;background:#fff;padding:14px 16px;border-radius:8px;text-decoration:none;border:1px solid #e2e8f0;">
@@ -244,7 +264,7 @@
   <div class="screen-cta" style="--v4-original-order: 5;">
     <div class="screen-cta-card">
       <h2>Layer Your Pool Safety With Swim Skills</h2>
-      <p>A strong fence is the first barrier. Swim lessons are the last. Find trusted, safety-first swim programs near you.</p>
+      <p>Swim lessons build skills. Keep barriers in place and supervise children closely.</p>
       <a href="/swim-lessons/" data-cta="fence-inspection-printable-find-lessons">Find Swim Lessons</a>
     </div>
   </div>
