@@ -31,7 +31,7 @@
   "headline": "Pool Water Quality Checklist for Parents (Printable)",
   "description": "A printable parent checklist for judging pool water before kids get in: the 60-second look and smell test, the free chlorine and pH numbers to ask for, red flags that mean do not swim, and what happens during a fecal incident closure.",
   "datePublished": "2026-08-25",
-  "dateModified": "2026-08-25",
+  "dateModified": "2026-12-28",
   "author": {
     "@type": "Organization",
     "name": "WaterWiseKids Editorial Team"
@@ -74,6 +74,23 @@
     .info-line { font-size: 0.85rem; color: #334155; border-bottom: 1.2px dotted #94a3b8; padding: 8px 2px 4px; }
     .info-line strong { color: #0c4a6e; }
     @media (max-width: 560px) { .info-grid { grid-template-columns: 1fr; } }
+    @media print {
+      @page { margin: 0.36in; }
+      body, .checklist-page, .checklist-card { margin:0!important; padding:0!important; display:block!important; }
+      .screen-cta-card, .cl-brand, .cl-cta, .related-articles { display:none!important; }
+      .checklist-card .cl-header { padding:0 0 5pt; margin:0 0 3pt; }
+      .checklist-card .cl-header h1 { font-size:16pt; margin:0; }
+      .checklist-card .cl-header p, .checklist-card .cl-footer p { font:10pt/1.2 Arial,sans-serif; margin:2pt 0; }
+      .checklist-card .cl-section, .checklist-card .cl-footer { margin:0; padding:0; }
+      .checklist-card .cl-section-title, .checklist-card .cl-emergency-title { font: bold 11pt/1.18 Arial,sans-serif; margin:4pt 0 2pt; padding:0 0 2pt; }
+      .checklist-card .cl-items { margin:0; padding:0; }
+      .checklist-card .cl-item { margin:0 0 3pt; padding:0; gap:5pt; font:10pt/1.15 Arial,sans-serif; }
+      .checklist-card .cl-checkbox { width:9pt; height:9pt; min-width:9pt; margin-top:1pt; }
+      .checklist-card .cl-emergency { margin:5pt 0; padding:0 5pt; }
+      .checklist-card .water-columns { display:grid; grid-template-columns:1fr 1fr; gap:16pt; align-items:start; }
+      .checklist-card .info-grid { grid-template-columns:1fr 1fr; gap:1pt 14pt; }
+      .checklist-card .info-line { padding:2pt; font:10pt/1.15 Arial,sans-serif; }
+    }
   </style>
 <link rel="stylesheet" href="/assets/css/m-app.css?v=20261009p1" media="(max-width:768px)"><link rel="stylesheet" id="wwk-v4-css" href="/assets/css/wwk-v4.css?v=026care1"><noscript><style>.v4-program-filters{display:none!important}@media(max-width:768px){footer .footer-links{display:flex!important;flex-wrap:wrap;justify-content:center;gap:0 4px;margin:0 0 12px}footer .footer-links a{display:inline-block;min-height:44px;line-height:44px;padding:0 8px}}</style></noscript><script src="/assets/js/wwk-v4.js?v=026care1" defer=""></script></head>
 <body>
@@ -132,6 +149,7 @@
         <p class="cl-brand">WaterWiseKids.com — Free water safety education for families</p>
       </div>
 
+      <div class="water-columns"><div>
       <!-- SECTION 1 -->
       <div class="cl-section">
         <h2 class="cl-section-title">🔍 The 60-Second Look Test</h2>
@@ -149,8 +167,8 @@
         <h2 class="cl-section-title">👎 The Smell Test — Read It Backwards</h2>
         <ul class="cl-items">
           <li class="cl-item"><div class="cl-checkbox"></div><span><strong>A well-run pool barely smells at all.</strong> Fresh chlorine is close to odorless in water.</span></li>
-          <li class="cl-item"><div class="cl-checkbox"></div><span><strong>A strong “pool smell” is chloramines, not chlorine.</strong> Chloramines form when chlorine reacts with sweat, urine, and body oils — it is a sign of too much contamination, not too much chlorine.</span></li>
-          <li class="cl-item"><div class="cl-checkbox"></div><span><strong>Indoors, that smell plus stinging eyes means poor ventilation.</strong> Chloramine gas collects at the water surface where children breathe.</span></li>
+          <li class="cl-item"><div class="cl-checkbox"></div><span>A strong odor can come from chloramines formed when chlorine reacts with sweat or urine.</span></li>
+          <li class="cl-item"><div class="cl-checkbox"></div><span>Indoors, report strong odors and stinging eyes to staff. Ask about ventilation.</span></li>
           <li class="cl-item"><div class="cl-checkbox"></div><span><strong>Rinse in the shower before swimming.</strong> A one-minute rinse removes the sweat and oils that create chloramines in the first place.</span></li>
         </ul>
       </div>
@@ -159,23 +177,24 @@
       <div class="cl-section">
         <h2 class="cl-section-title">🧪 The Numbers to Ask For (CDC)</h2>
         <ul class="cl-items">
-          <li class="cl-item"><div class="cl-checkbox"></div><span><strong>Free chlorine: at least 1 ppm in pools.</strong> This is the working disinfectant — the number that actually kills germs.</span></li>
-          <li class="cl-item"><div class="cl-checkbox"></div><span><strong>Free chlorine: at least 3 ppm in hot tubs.</strong> Hot water burns off disinfectant far faster than pool water.</span></li>
-          <li class="cl-item"><div class="cl-checkbox"></div><span><strong>pH: 7.0 to 7.8.</strong> Outside that band chlorine works poorly and eyes and skin start to sting.</span></li>
-          <li class="cl-item"><div class="cl-checkbox"></div><span><strong>Ask when the pool was last tested and ask to see the log.</strong> A staffed facility should answer without hesitating; a hotel front desk that cannot is itself the answer.</span></li>
+          <li class="cl-item"><div class="cl-checkbox"></div><span><strong>Home pool free chlorine</strong> — at least 1 ppm without cyanuric acid, at least 2 ppm with it.</span></li>
+          <li class="cl-item"><div class="cl-checkbox"></div><span><strong>Home hot tub</strong> — at least 3 ppm free chlorine. Avoid cyanuric acid.</span></li>
+          <li class="cl-item"><div class="cl-checkbox"></div><span><strong>pH 7.0–7.8.</strong> Higher pH weakens chlorine. Lower pH boosts disinfection but can corrode equipment.</span></li>
+          <li class="cl-item"><div class="cl-checkbox"></div><span><strong>Public pool?</strong> Ask the operator for recent readings and local requirements.</span></li>
           <li class="cl-item"><div class="cl-checkbox"></div><span><strong>Test your own home pool with a DPD kit, not strips.</strong> Test strips work but are noticeably less accurate.</span></li>
         </ul>
       </div>
 
+      </div><div>
       <!-- SECTION 4 -->
       <div class="cl-section">
         <h2 class="cl-section-title">🚩 Red Flags — Do Not Swim</h2>
         <ul class="cl-items">
           <li class="cl-item"><div class="cl-checkbox"></div><span><strong>You cannot see the bottom.</strong> This is a drowning hazard before it is ever a germ hazard.</span></li>
           <li class="cl-item"><div class="cl-checkbox"></div><span><strong>Overpowering chemical smell or immediate eye and throat irritation.</strong> Leave the enclosure rather than waiting it out.</span></li>
-          <li class="cl-item"><div class="cl-checkbox"></div><span><strong>No one can tell you the chlorine and pH readings.</strong> Unmonitored water is unmanaged water.</span></li>
+          <li class="cl-item"><div class="cl-checkbox"></div><span>If readings are unavailable, wait until the operator confirms conditions.</span></li>
           <li class="cl-item"><div class="cl-checkbox"></div><span><strong>The pump is off or the water surface is dead still.</strong> No circulation means no disinfection where it counts.</span></li>
-          <li class="cl-item"><div class="cl-checkbox"></div><span><strong>A closure sign is posted.</strong> A pool that closes itself is a pool being run correctly — respect it and come back later.</span></li>
+          <li class="cl-item"><div class="cl-checkbox"></div><span>Observe closure signs. Return only after staff reopen the pool.</span></li>
         </ul>
       </div>
 
@@ -183,7 +202,7 @@
       <div class="cl-section">
         <h2 class="cl-section-title">🚽 Don't Be the Source</h2>
         <ul class="cl-items">
-          <li class="cl-item"><div class="cl-checkbox"></div><span><strong>Nobody swims with diarrhea — and stay out for 2 full weeks after it stops.</strong> CDC and the American Academy of Pediatrics both advise this, because Crypto keeps shedding after symptoms end.</span></li>
+          <li class="cl-item"><div class="cl-checkbox"></div><span><strong>Stay out with diarrhea.</strong> With Crypto, wait two full weeks after diarrhea stops completely. Follow stricter medical or facility advice.</span></li>
           <li class="cl-item"><div class="cl-checkbox"></div><span><strong>Bathroom break every 60 minutes, whether or not anyone asks.</strong> Set a timer; children will not volunteer.</span></li>
           <li class="cl-item"><div class="cl-checkbox"></div><span><strong>Check swim diapers every 30–60 minutes and change them away from the water.</strong> Swim diapers slow leakage — they do not seal.</span></li>
           <li class="cl-item"><div class="cl-checkbox"></div><span><strong>Teach “don't swallow the water.”</strong> Nearly every recreational water illness starts with a mouthful.</span></li>
@@ -195,15 +214,16 @@
       <div class="cl-section">
         <h2 class="cl-section-title">💩 If the Pool Closes for a “Code Brown”</h2>
         <ul class="cl-items">
-          <li class="cl-item"><div class="cl-checkbox"></div><span><strong>Formed stool: about 30 minutes.</strong> Staff net it out, raise free chlorine to 2 ppm at pH 7.5 or less, and hold it there for 30 minutes.</span></li>
-          <li class="cl-item"><div class="cl-checkbox"></div><span><strong>Diarrhea: hours, not minutes.</strong> A public pool operator raises chlorine very high for hours, because Crypto is extraordinarily chlorine-tolerant.</span></li>
-          <li class="cl-item"><div class="cl-checkbox"></div><span><strong>Why so long? Chlorine is fast for most germs, slow for one.</strong> At 1 ppm: <em>E. coli</em> under 1 minute, hepatitis A about 16 minutes, <em>Giardia</em> about 45 minutes, Crypto about 10.6 days.</span></li>
-          <li class="cl-item"><div class="cl-checkbox"></div><span><strong>Do not ask staff to reopen early.</strong> The clock is a disinfection requirement, not a courtesy delay.</span></li>
-          <li class="cl-item"><div class="cl-checkbox"></div><span><strong>A closure is a good sign.</strong> The pools worth worrying about are the ones that never close.</span></li>
+          <li class="cl-item"><div class="cl-checkbox"></div><span><strong>Formed stool.</strong> Treatment includes 30 minutes at 2 ppm free chlorine and pH 7.5 or less. Closure can last longer.</span></li>
+          <li class="cl-item"><div class="cl-checkbox"></div><span>Diarrhea may require hours of treatment because Crypto resists chlorine.</span></li>
+          <li class="cl-item"><div class="cl-checkbox"></div><span><strong>Example only.</strong> At 1 ppm free chlorine, pH 7.5 or less, 77°F or warmer and no cyanuric acid, Crypto can survive about 10.6 days. Stabilizer slows disinfection.</span></li>
+          <li class="cl-item"><div class="cl-checkbox"></div><span>Wait for staff to reopen the pool. Never rely on a timer.</span></li>
+          <li class="cl-item"><div class="cl-checkbox"></div><span>Ask the operator how the water was treated before reopening.</span></li>
         </ul>
       </div>
 
       <!-- FILL-IN -->
+      </div></div>
       <div class="cl-emergency">
         <h2 class="cl-emergency-title">This Pool, Today — Fill This In</h2>
         <div class="info-grid">
@@ -269,7 +289,7 @@
   <div class="screen-cta" style="--v4-original-order: 5;">
     <div class="screen-cta-card">
       <h2>A Well-Run Pool Is Part of a Well-Run Program</h2>
-      <p>The same operators who test water on a schedule and close the pool when they have to are usually the ones running tight ratios and trained instructors. Water quality is one visible signal of how a facility is managed — and formal swim lessons reduce drowning risk by up to 88% for children ages 1–4.</p>
+      <p>Ask separately about instructor training and how many children are in each class. Even after lessons, supervise children closely and constantly around water.</p>
       <a href="/swim-lessons/" data-cta="pool-water-quality-checklist-printable-find-lessons">Find Swim Lessons Near You</a>
     </div>
   </div>
